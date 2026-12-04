@@ -1,0 +1,106 @@
+{
+ "anios": "2+",
+ "brechas": "Vancouver sin modalidad: fuera de Ontario solo vale remoto. Shopify Hydrogen 🟡. Salario $70–90K. Postulación exigente: carta con preguntas (mayor desafío, últimos 3 libros, por qué busca) y CV + carta en un solo archivo.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: Vancouver, no dice si es remoto",
+  "max": 14,
+  "pct": 93,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contacto",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 13,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "2+ años en desarrollo"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "JavaScript, Node.js y React a fondo"
+   },
+   {
+    "e": "Next.js en Delphi y proyectos propios",
+    "n": 2,
+    "r": "TypeScript y Remix o Next.js"
+   },
+   {
+    "e": "Shopify headless con GraphQL en Claw & Soul; Hydrogen no",
+    "n": 1,
+    "r": "Componentes React registrados en Shopify Hydrogen"
+   },
+   {
+    "e": "davitprado.com con proyectos recientes",
+    "n": 2,
+    "r": "Portafolio variado"
+   },
+   {
+    "e": "Bitbucket; AWS en Kruger y Claw & Soul",
+    "n": 2,
+    "r": "Bitbucket y AWS"
+   },
+   {
+    "e": "Kruger (Datadog, Sentry)",
+    "n": 2,
+    "r": "Resolver bugs"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "contacto": "Charlene Pointer, CPHR (publicó el aviso: ca.linkedin.com/in/charlenepointer)",
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "Sí",
+ "empresa": "AlgaeCal",
+ "encaje": "Muy alto",
+ "estado": "Rechazado",
+ "fechaAplicacion": "2026-11-24",
+ "fechaRespuesta": "2026-11-24",
+ "fechaSenal": "2026-11-24",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493903278",
+ "linkedinId": "4493903278",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 164,
+ "notas": "2026-11-24: run diario. Suplementos de calcio con e-commerce propio. 2026-11-24: aplicado con CV adaptado (1 pág., título Full Stack Developer, ATS 100%) + cover letter en un solo PDF; la carta responde las preguntas del aviso (desafío: mudanza a Canadá; libros: Atomic Habits, Código Sostenible, Fight Club). Brechas declaradas en la carta: Hydrogen y Remix. 2026-11-24 (noche): correo de AlgaeCal Recruitment Team, pasó a Round 2 (video). Aviso en Workable: http://apply.workable.com/j/E4D995E7F2. Ronda 2: video sobre ClawPuzzle enviado. 2026-12-04: rechazo del Talent Acquisition Team tras la ronda 2 (no pasa a la ronda final). El correo dice que la mayoría de postulantes no llama su atención y él sí. Etapa más alta alcanzada: Ronda 2 (video).",
+ "periodo": "año",
+ "porQue": "E-commerce con Shopify Hydrogen: componentes React reutilizables y middleware Node.js, como el Shopify headless de Claw & Soul y ClawPuzzle. JS/TS, React, Next.js y Node en todo el CV; Jest y Figma (bonus). Sirve también para la mudanza a BC.",
+ "prioridad": 1,
+ "proximoPaso": "Enviada (o por enviar) respuesta a Zainab pidiendo feedback breve sobre el video y la aplicación, y dejando abierto el interés en futuras vacantes del equipo de desarrollo. Si responde con feedback, anotarlo aquí.",
+ "publicada": "2026-11-23",
+ "puesto": "Intermediate Full Stack Developer",
+ "salMax": 90000,
+ "salMin": 70000,
+ "salario": "$70,000–90,000/año",
+ "senal": "Respondió",
+ "solicitantes": "93",
+ "stack": "React, JavaScript/TypeScript, Shopify Hydrogen, Remix o Next.js, middleware Node.js; Python, PHP, Figma, Storybook y Jest como bonus",
+ "techDes": [
+  "Python",
+  "PHP",
+  "Figma",
+  "Storybook",
+  "Jest",
+  "AWS"
+ ],
+ "techReq": [
+  "JavaScript",
+  "Node.js",
+  "React",
+  "TypeScript",
+  "Next.js",
+  "Shopify"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Vancouver, BC (modalidad no indicada)",
+ "updatedAt": "2026-12-04T19:15:00Z"
+}
