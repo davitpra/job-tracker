@@ -1,0 +1,37 @@
+{
+ "anios": "8–10",
+ "busqueda": "nucleo",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Northbridge Financial",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4495720437",
+ "linkedinId": "4495720437",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 234,
+ "notas": "2026-12-04: run diario.",
+ "periodo": "año",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Software Engineer - Full Stack",
+ "salMax": 168000,
+ "salMin": 120000,
+ "salario": "CA$120,000–168,000/año",
+ "solicitantes": "62",
+ "stack": "C#, Kubernetes, Managed SQL, APIM",
+ "techDes": [],
+ "techReq": [
+  "C# / .NET",
+  "Kubernetes",
+  "SQL",
+  "Azure"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (hasta 2 días en casa)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

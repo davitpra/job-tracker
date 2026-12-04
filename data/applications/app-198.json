@@ -1,0 +1,80 @@
+{
+ "anios": "2+",
+ "brechas": "200+ solicitantes (pasa la excepción: Muy alto y publicada hace 1 día) → aplicar y escribir hoy a alguien del equipo Link; prioridad −1. Entrevistas exigentes.",
+ "busqueda": "nucleo",
+ "clasif": {
+  "max": 10,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "empresa suma al CV",
+     "v": 1
+    },
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 10,
+  "requisitos": [
+   {
+    "e": "~3,8 años en empresa; React/TS en Delphi, Kruger e Idukay",
+    "n": 2,
+    "r": "2+ años con frontend moderno (HTML/CSS/TypeScript/React)"
+   },
+   {
+    "e": "Migración a Next.js en Delphi; productos propios",
+    "n": 2,
+    "r": "Ownership end to end como frontend"
+   },
+   {
+    "e": "Lighthouse 45→90 en Delphi",
+    "n": 2,
+    "r": "Resolver problemas difíciles midiendo impacto"
+   },
+   {
+    "e": "Equipos distribuidos en Delphi; H&S y RR. HH. en Greenhouse",
+    "n": 2,
+    "r": "Colaboración con varios stakeholders"
+   },
+   {
+    "e": "Equipos en Ecuador, EE.UU. y Canadá",
+    "n": 2,
+    "r": "Trabajo con equipos diversos"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Stripe",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4490040855",
+ "linkedinId": "4490040855",
+ "modalidad": "Híbrido",
+ "n": 198,
+ "notas": "2026-12-04: run diario. Distinto del Full Stack Engineer, Link (app-3).",
+ "porQue": "Pide 2+ años con frontend moderno (HTML/CSS/TypeScript/React) y ownership end to end: React y TypeScript en todo el CV (Delphi, Kruger, Idukay), checkout y flujos de pago con Shopify en Claw & Soul, cobros y conciliación en Kruger.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar hoy en la web de Stripe y escribir a un recruiter o ingeniero de Link.",
+ "publicada": "2026-12-03",
+ "puesto": "Frontend Engineer, Link",
+ "salario": "US$156,800–235,200/año (rango de EE.UU.; el de Canadá se pide en el proceso)",
+ "solicitantes": "200+",
+ "stack": "HTML/CSS, TypeScript, React; checkout y billetera Link; APIs para comercios",
+ "techDes": [],
+ "techReq": [
+  "HTML / CSS",
+  "TypeScript",
+  "React"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (50 % en oficina)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

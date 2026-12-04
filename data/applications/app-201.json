@@ -1,0 +1,100 @@
+{
+ "anios": "4+",
+ "brechas": "200+ solicitantes (pasa la excepción: Alto y publicada hoy) → aplicar y escribir hoy a alguien del equipo Conductor; prioridad −1. Piden 4+ años; en empresa 3,8 → 🟡. Orquestación (Temporal, Step Functions) 🟡. HL7, FHIR y DICOM no figuran.",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 16,
+  "pct": 88,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "base": 1,
+   "final": 2
+  },
+  "pts": 14,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 1,
+    "r": "4+ años"
+   },
+   {
+    "e": "Kruger, Claw & Soul",
+    "n": 2,
+    "r": "Fundamentos full stack: backend, APIs, pipelines e integraciones"
+   },
+   {
+    "e": "TypeScript en todo el CV",
+    "n": 2,
+    "r": "Python y/o TypeScript en producción"
+   },
+   {
+    "e": "Lambda y API Gateway con SAM en Claw & Soul; EC2/S3 en Kruger",
+    "n": 2,
+    "r": "AWS (ECS, Lambda, API Gateway)"
+   },
+   {
+    "e": "Shopify GraphQL, SRI",
+    "n": 2,
+    "r": "Integraciones con APIs de terceros"
+   },
+   {
+    "e": "BullMQ y pg-boss; sin Temporal",
+    "n": 1,
+    "r": "Motores de orquestación de workflows"
+   },
+   {
+    "e": "Claude Code y Codex",
+    "n": 2,
+    "r": "IA a diario para programar"
+   },
+   {
+    "e": "H&S y RR. HH. en Greenhouse",
+    "n": 2,
+    "r": "Comunicación con no técnicos"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "PocketHealth",
+ "encaje": "Alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4490533458",
+ "linkedinId": "4490533458",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "n": 201,
+ "notas": "2026-12-04: run diario. También salió Senior Software Engineer (Conductor) (4474341812, 161 solicitantes), no clasificado.",
+ "periodo": "año",
+ "porQue": "Plataforma agéntica para proveedores de salud: TypeScript en backend e integraciones con APIs de terceros (Shopify, SRI), AWS Lambda y API Gateway con SAM (Claw & Soul), colas con reintentos (BullMQ, pg-boss), Claude Code y Codex a diario, trato directo con usuarios no técnicos (Greenhouse).",
+ "prioridad": 2,
+ "proximoPaso": "Aplicar hoy en la web de PocketHealth y escribir a alguien del equipo Conductor.",
+ "publicada": "2026-12-04",
+ "puesto": "Software Engineer (Conductor)",
+ "salMax": 135000,
+ "salMin": 110000,
+ "salario": "CA$110,000–135,000/año + opciones",
+ "solicitantes": "200+",
+ "stack": "Python y/o TypeScript, AWS (ECS, Lambda, API Gateway), integraciones de salud (HL7, FHIR, DICOM), workflows agénticos (Conductor), orquestación (Temporal, Step Functions)",
+ "techDes": [
+  "Temporal",
+  "FHIR"
+ ],
+ "techReq": [
+  "Python",
+  "TypeScript",
+  "AWS",
+  "REST APIs",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (2 días en oficina)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

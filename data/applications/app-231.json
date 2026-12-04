@@ -1,0 +1,43 @@
+{
+ "anios": "7+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Epsilon Solutions Ltd. (mercados de capitales)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498173968",
+ "linkedinId": "4498173968",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Modalidad no indicada"
+ ],
+ "n": 231,
+ "notas": "2026-12-04: run diario. Halifax sin modalidad: fuera de Ontario solo vale remoto.",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Application Engineer (Full Stack, AI-Enabled)",
+ "salario": "",
+ "solicitantes": "33",
+ "stack": "Java, C#, Python o Node.js; React/Angular/TypeScript; Azure o AWS; desarrollo con IA (Copilot, Claude Code)",
+ "techDes": [
+  "CI/CD",
+  "Docker",
+  "Kubernetes",
+  "Terraform",
+  "MCP",
+  "RAG",
+  "Kafka / colas"
+ ],
+ "techReq": [
+  "Node.js",
+  "React",
+  "TypeScript",
+  "AWS",
+  "Azure",
+  "IA / LLM"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Halifax, NS",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

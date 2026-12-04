@@ -1,0 +1,73 @@
+{
+ "anios": "7+",
+ "brechas": "Piden 7+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. Modalidad no indicada (Coveo es de Quebec). Coveo ya salió en octubre (tracker anterior).",
+ "busqueda": "nucleo",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por 7+ años",
+  "filtro": "Dudoso: Canadá, modalidad no indicada",
+  "max": 8,
+  "pct": 75,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "7+ años",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 3
+  },
+  "pts": 6,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "7+ años en ingeniería o integración"
+   },
+   {
+    "e": "Greenhouse, Claw & Soul",
+    "n": 2,
+    "r": "Prototipos con APIs, pipelines y front/back"
+   },
+   {
+    "e": "Proyectos 0-to-1",
+    "n": 2,
+    "r": "Entornos ambiguos con iteración rápida"
+   },
+   {
+    "e": "Greenhouse: identificó la conectividad como causa",
+    "n": 2,
+    "r": "Resolución de problemas con experimentación"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Coveo",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498235584",
+ "linkedinId": "4498235584",
+ "modalidad": "",
+ "n": 217,
+ "notas": "2026-12-04: run diario.",
+ "porQue": "Prototipos rápidos de punta a punta (APIs, datos, front y back) a partir de necesidades difusas: Greenhouse, Horizon Place, Claw & Soul; trabajo directo con clientes.",
+ "prioridad": 3,
+ "proximoPaso": "Confirmar si es remoto en Ontario; aplicar solo si sobra tiempo.",
+ "publicada": "2026-12-03",
+ "puesto": "Forward Deployed Engineer",
+ "salario": "",
+ "solicitantes": "52",
+ "stack": "Prototipos de APIs, pipelines de datos y front-end/back-end; casos de uso de búsqueda e IA con clientes",
+ "techDes": [
+  "IA / LLM"
+ ],
+ "techReq": [
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canadá (modalidad no indicada)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

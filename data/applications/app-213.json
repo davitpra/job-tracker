@@ -1,0 +1,116 @@
+{
+ "anios": "7+",
+ "brechas": "Título Senior y piden 7+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. Interfaz conversacional (chatbot o copiloto) en producción ❌. Agentes con razonamiento multi-paso y evaluación 🟡.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior y 7+ años",
+  "max": 22,
+  "pct": 73,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 3
+  },
+  "pts": 16,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "7+ años full stack"
+   },
+   {
+    "e": "TypeScript + PostgreSQL en el núcleo",
+    "n": 2,
+    "r": "TypeScript o Python con Postgres"
+   },
+   {
+    "e": "React; tiempo real con Socket.IO",
+    "n": 2,
+    "r": "React/TS con APIs y streaming"
+   },
+   {
+    "e": "Pipeline de fal.ai; servidor MCP",
+    "n": 1,
+    "r": "1+ año con productos LLM o agénticos"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "Interfaz conversacional en producción"
+   },
+   {
+    "e": "Prompting dinámico; sin observabilidad de agentes",
+    "n": 1,
+    "r": "Patrones de LLM, prompts y observabilidad"
+   },
+   {
+    "e": "AKS en Kruger; AWS en Kruger y Claw & Soul",
+    "n": 2,
+    "r": "Kubernetes y AWS"
+   },
+   {
+    "e": "12 ADRs, modular monolith",
+    "n": 2,
+    "r": "Fundamentos y diseño de sistemas"
+   },
+   {
+    "e": "Offline-first con audit logs; paint-by-numbers",
+    "n": 2,
+    "r": "Productos más allá del CRUD"
+   },
+   {
+    "e": "Proyectos propios",
+    "n": 2,
+    "r": "Mentalidad lean"
+   },
+   {
+    "e": "Delphi remoto",
+    "n": 2,
+    "r": "Trabajo remoto colaborativo"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Pebl",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497327150",
+ "linkedinId": "4497327150",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 213,
+ "notas": "2026-12-04: run diario. Plataforma de empleo global (EOR); equipo AI & Knowledge.",
+ "periodo": "año",
+ "porQue": "Full stack TypeScript con PostgreSQL y React; pipeline de IA en producción con visión y prompting dinámico, servidor MCP; AWS (Lambda) y Kubernetes (AKS en Kruger); productos más allá del CRUD (offline-first con audit logs, generador de paint-by-numbers).",
+ "prioridad": 3,
+ "proximoPaso": "Aplicar solo si sobra tiempo o hay contacto en Pebl.",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Software Engineer, AI",
+ "salMax": 180000,
+ "salMin": 122835,
+ "salario": "CA$122,835–180,000/año",
+ "solicitantes": "62",
+ "stack": "TypeScript o Python, Postgres, AWS, Kubernetes, Lambda; React/TypeScript con interfaces conversacionales y streaming; agentes con LLM, tool calling y evaluación (asistente Alfie)",
+ "techDes": [
+  "Python"
+ ],
+ "techReq": [
+  "TypeScript",
+  "PostgreSQL",
+  "React",
+  "AWS",
+  "Kubernetes",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (equipo remoto)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

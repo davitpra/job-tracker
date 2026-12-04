@@ -1,0 +1,108 @@
+{
+ "anios": "3+",
+ "brechas": "Rol muy backend (>70 %). Microservicios en producción 🟡 (modular monolith; servicios en Kruger). Experimentos A/B con Data Science 🟡 (tracking de conversiones, sin A/B formal).",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 16,
+  "pct": 88,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "empresa suma al CV",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 14,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa; NestJS en Kruger",
+    "n": 2,
+    "r": "3+ años con foco en backend"
+   },
+   {
+    "e": "Node.js con NestJS y Express",
+    "n": 2,
+    "r": "Lenguaje y framework de backend moderno"
+   },
+   {
+    "e": "APIs REST con NestJS; modular monolith",
+    "n": 1,
+    "r": "APIs REST o gRPC y microservicios en producción"
+   },
+   {
+    "e": "PostgreSQL, MySQL, Redis, MongoDB",
+    "n": 2,
+    "r": "Bases relacionales y Redis/NoSQL; SQL"
+   },
+   {
+    "e": "Tracking de conversiones; sin A/B formal",
+    "n": 1,
+    "r": "Features guiadas por datos y experimentos"
+   },
+   {
+    "e": "AWS; Docker; AKS en Kruger",
+    "n": 2,
+    "r": "Nube pública y contenedores"
+   },
+   {
+    "e": "Jest, tests de integración en CI; Datadog y Sentry",
+    "n": 2,
+    "r": "Código limpio, debugging y tests"
+   },
+   {
+    "e": "Diploma Fanshawe + experiencia",
+    "n": 2,
+    "r": "Título o experiencia equivalente"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Instacart",
+ "encaje": "Alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498258155",
+ "linkedinId": "4498258155",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 200,
+ "notas": "2026-12-04: run diario. Equipo Growth Lifecycle Incentives (cupones). También salió Senior Software Engineer, Catalog Store (4490043554), no clasificado.",
+ "periodo": "año",
+ "porQue": "Remoto en Canadá. Acepta Node.js/Express como backend; APIs REST, PostgreSQL y Redis (BullMQ), AWS, Docker y Kubernetes (AKS en Kruger); tests unitarios y de integración. React/TypeScript y agentes de código son deseables.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar en la web de Instacart; en el CV, poner primero el backend (NestJS, colas, PostgreSQL, Redis).",
+ "publicada": "2026-12-03",
+ "puesto": "Software Engineer II - Core Experience, Growth",
+ "salMax": 153000,
+ "salMin": 145000,
+ "salario": "CA$145,000–153,000/año + equity",
+ "solicitantes": "98",
+ "stack": "Backend (Go, Python, Java, Ruby o Node.js/Express), APIs REST/gRPC y microservicios, PostgreSQL/MySQL, Redis/DynamoDB, AWS/GCP, Docker/Kubernetes; experimentos A/B; cupones e incentivos",
+ "techDes": [
+  "React",
+  "TypeScript",
+  "Kafka / colas",
+  "React Native",
+  "IA / LLM"
+ ],
+ "techReq": [
+  "Node.js",
+  "Express",
+  "REST APIs",
+  "Microservicios",
+  "SQL",
+  "PostgreSQL",
+  "Redis",
+  "AWS",
+  "Docker",
+  "Kubernetes"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá (ON, AB, BC, NS)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

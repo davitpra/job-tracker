@@ -1,0 +1,94 @@
+{
+ "anios": "No indica",
+ "brechas": "200+ solicitantes (pasa la excepción: Alto y publicada ayer) → escribir hoy a alguien del equipo; prioridad −1. Exigen experiencia en un rol técnico de cara al cliente (FDE, Solutions, Sales Engineering) 🟡. Python básico para APIs 🟡. Modalidad no indicada. ID de aviso viejo: posible republicación.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 14,
+  "pct": 86,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "base": 1,
+   "final": 2
+  },
+  "pts": 12,
+  "requisitos": [
+   {
+    "e": "Proyectos directos con clientes; no FDE formal",
+    "n": 1,
+    "r": "Rol técnico de cara al cliente"
+   },
+   {
+    "e": "Greenhouse, Horizon Place, Kruger",
+    "n": 2,
+    "r": "Resolver problemas de automatización con datos"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "JavaScript fuerte"
+   },
+   {
+    "e": "Python básico",
+    "n": 1,
+    "r": "Python básico (construir y depurar APIs)"
+   },
+   {
+    "e": "H&S y RR. HH. en Greenhouse",
+    "n": 2,
+    "r": "Comunicación con equipos técnicos y no técnicos"
+   },
+   {
+    "e": "Desarrollador único de Greenhouse",
+    "n": 2,
+    "r": "Implementaciones de punta a punta"
+   },
+   {
+    "e": "Cofundador técnico de Claw & Soul",
+    "n": 2,
+    "r": "Startup y ritmo rápido"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Feathery",
+ "encaje": "Alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4465821686",
+ "linkedinId": "4465821686",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 207,
+ "notas": "2026-12-04: run diario. Plataforma de IA para operaciones de instituciones financieras (Series B).",
+ "periodo": "año",
+ "porQue": "FDE de workflows con IA para fintech: JavaScript fuerte, de la necesidad del cliente a la implementación (Greenhouse con H&S y RR. HH., Horizon Place), automatización de procesos manuales y ownership end to end en startups.",
+ "prioridad": 2,
+ "proximoPaso": "Confirmar modalidad; si encaja, aplicar hoy y escribir a alguien del equipo de FDE de Feathery.",
+ "publicada": "2026-12-03",
+ "puesto": "Forward Deployed Engineer",
+ "salMax": 165000,
+ "salMin": 125000,
+ "salario": "CA$125,000–165,000/año (compensación total) + equity",
+ "solicitantes": "200+",
+ "stack": "JavaScript (scripts y lógica de implementación), Python básico (APIs), automatización de workflows y low-code; agente Robin para instituciones financieras",
+ "techDes": [
+  "Low-code / no-code",
+  "IA / LLM"
+ ],
+ "techReq": [
+  "JavaScript",
+  "Python",
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (oficina en downtown; modalidad no indicada)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

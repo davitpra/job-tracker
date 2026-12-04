@@ -1,0 +1,34 @@
+{
+ "anios": "5+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Luxoft",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498217294",
+ "linkedinId": "4498217294",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 223,
+ "notas": "2026-12-04: run diario.",
+ "publicada": "2026-12-03",
+ "puesto": "Full Stack Engineer",
+ "salario": "",
+ "solicitantes": "69",
+ "stack": "Java, Spring Boot, Angular, TypeScript, JPA/Hibernate, SQL; trading de commodities",
+ "techDes": [],
+ "techReq": [
+  "Java",
+  "Angular",
+  "TypeScript",
+  "SQL",
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Calgary, AB",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

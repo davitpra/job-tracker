@@ -1,0 +1,101 @@
+{
+ "anios": "9+ (preferidos)",
+ "brechas": "Prefieren 9+ años (no obligatorio, pero indica un perfil senior). Sistemas distribuidos 🟡. Trabajo en sitio del cliente cuando haga falta; modalidad no indicada.",
+ "busqueda": "contratos",
+ "clasif": {
+  "filtro": "Dudoso: GTA, modalidad no indicada; 9+ años preferidos",
+  "max": 16,
+  "pct": 94,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 15,
+  "requisitos": [
+   {
+    "e": "TypeScript",
+    "n": 2,
+    "r": "Programación fuerte en Python, Java, C# o TypeScript"
+   },
+   {
+    "e": "APIs e integraciones sí; distribuidos parcial",
+    "n": 1,
+    "r": "Arquitectura, sistemas distribuidos, APIs e integración"
+   },
+   {
+    "e": "AWS en Kruger y Claw & Soul; GitHub Actions",
+    "n": 2,
+    "r": "Nube con deploy, CI/CD y troubleshooting"
+   },
+   {
+    "e": "Greenhouse, Horizon Place",
+    "n": 2,
+    "r": "Problemas de negocio ambiguos a soluciones"
+   },
+   {
+    "e": "Logística (Kruger), H&S (Greenhouse)",
+    "n": 2,
+    "r": "Procesos de negocio y dominio"
+   },
+   {
+    "e": "Trato directo con usuarios",
+    "n": 2,
+    "r": "Comunicación con clientes e inglés profesional"
+   },
+   {
+    "e": "Desarrollador único de Greenhouse",
+    "n": 2,
+    "r": "Autonomía y ownership"
+   },
+   {
+    "e": "Vive en Ontario",
+    "n": 2,
+    "r": "Trabajar en sitio con clientes"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "FPT Software",
+ "encaje": "Muy alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498514372",
+ "linkedinId": "4498514372",
+ "modalidad": "",
+ "n": 216,
+ "notas": "2026-12-04: run diario. Consultora global de outsourcing (FPT, Vietnam).",
+ "porQue": "FDE embebido con clientes: acepta TypeScript, integraciones con sistemas empresariales (SRI, Shopify, pagos en Kruger), AWS con CI/CD y troubleshooting en producción, de problemas de negocio ambiguos a soluciones (Greenhouse, Horizon Place). Servidor MCP como plus.",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar modalidad y nivel con FPT; si aceptan ~4 años, aplicar.",
+ "publicada": "2026-12-04",
+ "puesto": "Forward Deployed Engineer (FDE)",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "Python, Java, C# o TypeScript; APIs, integración empresarial, sistemas distribuidos; AWS/Azure/GCP con CI/CD; IA generativa (LLM, RAG, agentes)",
+ "techDes": [
+  "IA / LLM",
+  "RAG",
+  "LangChain",
+  "LangGraph",
+  "MCP",
+  "Databricks",
+  "Snowflake"
+ ],
+ "techReq": [
+  "TypeScript",
+  "REST APIs",
+  "AWS",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "GTA (en sitio del cliente cuando haga falta; modalidad no indicada)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

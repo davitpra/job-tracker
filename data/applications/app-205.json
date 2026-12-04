@@ -1,0 +1,107 @@
+{
+ "anios": "7+",
+ "brechas": "Título Senior y piden 7+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. Azure en producción (Container Apps, Service Bus, Key Vault) 🟡 (AKS en Kruger). React Native y voz (STT/TTS) no figuran. Contratista independiente con intención de pasar a permanente; ~3 días en el GTA desde London.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior y 7+ años",
+  "max": 14,
+  "pct": 79,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contrato",
+     "v": 1
+    },
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 1
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "7+ años full stack con arquitectura propia"
+   },
+   {
+    "e": "12 ADRs en Greenhouse; líder técnico en Kruger",
+    "n": 2,
+    "r": "Diseñar y ser dueño de la arquitectura en producción"
+   },
+   {
+    "e": "AKS en Kruger",
+    "n": 1,
+    "r": "Azure en producción"
+   },
+   {
+    "e": "Núcleo del CV, igual al de Civic Touch",
+    "n": 2,
+    "r": "Full stack en cualquier stack (front, back, datos)"
+   },
+   {
+    "e": "Claude Code y Codex; servidor MCP de Claw Puzzle; OpenSpec",
+    "n": 2,
+    "r": "IA a diario: harness, skills, MCP, spec-driven"
+   },
+   {
+    "e": "Greenhouse, Claw & Soul",
+    "n": 2,
+    "r": "De prototipo a producción con Producto"
+   },
+   {
+    "e": "Interfaces de sus productos",
+    "n": 2,
+    "r": "UI pulida centrada en el usuario"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "contacto": "pdey@civictouch.com (se aplica por email)",
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Civic Touch",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497311156",
+ "linkedinId": "4497311156",
+ "modalidad": "Híbrido",
+ "n": 205,
+ "notas": "2026-12-04: run diario. Startup canadiense de plataforma digital para municipios.",
+ "porQue": "Su stack exacto (TypeScript, React, NestJS, PostgreSQL con Row-Level Security) en una startup de software municipal con IA. Agentes de código a diario con specs, servidor MCP de Claw Puzzle, de prototipo a producción con usuarios (Greenhouse), RLS por sitio y audit logs.",
+ "prioridad": 1,
+ "proximoPaso": "Enviar CV adaptado a pdey@civictouch.com; destacar RLS, el servidor MCP y spec-driven development.",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Full-Stack Engineer (contract-to-hire)",
+ "salario": "",
+ "solicitantes": "46",
+ "stack": "TypeScript, React, React Native, NestJS, PostgreSQL con RLS, Redis; Azure (Container Apps, Service Bus, Key Vault, Entra ID); agentes de código, skills y servidores MCP; RAG, tool calling y voz; GitHub Actions, Bicep",
+ "techDes": [
+  "React Native",
+  "Redis",
+  "OAuth / OIDC",
+  "Terraform",
+  "RAG"
+ ],
+ "techReq": [
+  "TypeScript",
+  "React",
+  "NestJS",
+  "PostgreSQL",
+  "Azure",
+  "IA / LLM",
+  "MCP",
+  "CI/CD"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "GTA (unos 3 días en oficina)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

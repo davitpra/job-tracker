@@ -1,0 +1,98 @@
+{
+ "anios": "5+",
+ "brechas": "Título Senior y piden 5+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. OWASP y Core Web Vitals formales 🟡. CMS headless y GTM/GA4 deseables. Modalidad no indicada. Klick ya salió el 18 nov (app-28, otro puesto).",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior y 5+ años",
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 12,
+  "pct": 83,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 3
+  },
+  "pts": 10,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años de desarrollo web front y server"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "HTML, CSS, JS/TS, APIs y Node.js"
+   },
+   {
+    "e": "Claude Code y Codex con OpenSpec y tests en CI",
+    "n": 2,
+    "r": "Agentes de código con planificación, verificación y revisión"
+   },
+   {
+    "e": "Pipeline de Claw & Soul",
+    "n": 2,
+    "r": "Feature en producción con API de LLM"
+   },
+   {
+    "e": "WCAG y Lighthouse 45→90 en Delphi; SonarQube",
+    "n": 2,
+    "r": "WCAG, seguridad, rendimiento, tests y CI/CD"
+   },
+   {
+    "e": "Líder técnico en Kruger; mentoría",
+    "n": 2,
+    "r": "Liderar entrega, estimar y mentorear"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Klick",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4489037267",
+ "linkedinId": "4489037267",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 214,
+ "notas": "2026-12-04: run diario. Equipo Full Stack + AI de Klick (agencia de salud).",
+ "periodo": "año",
+ "porQue": "Desarrollo web AI-native: agentes de código con specs, verificación y revisión de diffs (Claude Code, Codex, OpenSpec), integración de LLM en producción (Claw & Soul), WCAG y Lighthouse 45→90 (Delphi), tests y CI, liderazgo técnico y mentoría (Kruger).",
+ "prioridad": 3,
+ "proximoPaso": "Confirmar modalidad; aplicar solo si sobra tiempo o hay contacto.",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Web Developer (Full Stack)",
+ "salMax": 130000,
+ "salMin": 100000,
+ "salario": "CA$100,000–130,000/año",
+ "solicitantes": "54",
+ "stack": "HTML, CSS, JavaScript/TypeScript, Node.js, APIs; agentes de código (Claude Code, Cursor, Codex); WCAG 2.2 AA, OWASP, Core Web Vitals; CMS headless, GTM/GA4; ciencias de la vida",
+ "techDes": [
+  "Next.js",
+  "Contentful",
+  "Google Analytics",
+  "AWS",
+  "Docker"
+ ],
+ "techReq": [
+  "HTML / CSS",
+  "JavaScript",
+  "TypeScript",
+  "Node.js",
+  "REST APIs",
+  "IA / LLM",
+  "WCAG",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (modalidad no indicada)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

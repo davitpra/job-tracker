@@ -1,0 +1,91 @@
+{
+ "anios": "3+",
+ "brechas": "200+ solicitantes (pasa la excepción: Muy alto y publicada ayer) → escribir hoy a alguien de ingeniería; prioridad −1. Modalidad no indicada en Toronto. Componentes para React Native 🟡 (deseable).",
+ "busqueda": "nucleo",
+ "clasif": {
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 12,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "base": 1,
+   "final": 2
+  },
+  "pts": 12,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "3+ años de frontend en producción"
+   },
+   {
+    "e": "Núcleo del CV; styled-components y Tailwind",
+    "n": 2,
+    "r": "TypeScript, React y CSS-in-JS"
+   },
+   {
+    "e": "TanStack Query, Redux",
+    "n": 2,
+    "r": "Manejo de estado y data fetching"
+   },
+   {
+    "e": "WCAG en Delphi",
+    "n": 2,
+    "r": "UX, accesibilidad y responsive"
+   },
+   {
+    "e": "Migración WordPress→Next.js; motor heredado de ClawPuzzle",
+    "n": 2,
+    "r": "Código heredado y varias plataformas"
+   },
+   {
+    "e": "Proyectos propios",
+    "n": 2,
+    "r": "Self-starter que aprende rápido"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "US Mobile",
+ "encaje": "Muy alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4494686037",
+ "linkedinId": "4494686037",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 208,
+ "notas": "2026-12-04: run diario. Operador móvil de EE.UU.; el equipo crece de 14 a 24 developers.",
+ "periodo": "año",
+ "porQue": "3+ años de frontend con React, TypeScript y TanStack Query/Redux; accesibilidad (WCAG en Delphi) y rendimiento; código heredado y consistencia entre plataformas (migración en Delphi, motor heredado de ClawPuzzle).",
+ "prioridad": 2,
+ "proximoPaso": "Confirmar la modalidad; si es remoto o híbrido, aplicar hoy y escribir a alguien de ingeniería de US Mobile.",
+ "publicada": "2026-12-03",
+ "puesto": "Frontend Engineer",
+ "salMax": 135000,
+ "salMin": 90000,
+ "salario": "CA$90,000–135,000/año",
+ "solicitantes": "200+",
+ "stack": "React, TypeScript, CSS-in-JS, TanStack Query/Redux/Zustand, UI para React Native, accesibilidad; chatbot con IA agéntica; telecom",
+ "techDes": [
+  "React Native",
+  "Rust"
+ ],
+ "techReq": [
+  "React",
+  "TypeScript",
+  "HTML / CSS",
+  "Redux",
+  "WCAG"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (modalidad no indicada)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

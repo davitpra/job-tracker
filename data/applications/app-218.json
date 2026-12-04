@@ -1,0 +1,42 @@
+{
+ "anios": "5–8",
+ "busqueda": "backend",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Univerus",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498254471",
+ "linkedinId": "4498254471",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 218,
+ "notas": "2026-12-04: run diario. Título Intermediate, pero pide 5–8 años mayormente en C#/.NET y T-SQL fuerte.",
+ "periodo": "año",
+ "publicada": "2026-12-03",
+ "puesto": "Intermediate Software Developer, CIS",
+ "salMax": 130000,
+ "salMin": 110000,
+ "salario": "CA$110,000–130,000/año",
+ "solicitantes": "70",
+ "stack": "C#/.NET, ASP.NET Core, T-SQL avanzado en SQL Server; React y TypeScript en portales; CIS para utilities",
+ "techDes": [
+  "React",
+  "TypeScript",
+  "Playwright"
+ ],
+ "techReq": [
+  "C# / .NET",
+  "SQL",
+  "HTML / CSS",
+  "JavaScript",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá (Ontario o BC)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

@@ -1,0 +1,139 @@
+{
+ "anios": "5",
+ "brechas": "Piden 5 años; en empresa 3,8 → ❌, tope Medio y prioridad −1. React Native ❌. Azure SQL y servicios de Azure 🟡 (AKS en Kruger). Modalidad no indicada en Milton (~1,5 h de London). El mismo puesto salió en Blainville, QC (4495756443).",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por 5 años (el stack TS/NestJS/React es el núcleo)",
+  "filtro": "Dudoso: Milton, modalidad no indicada",
+  "max": 28,
+  "pct": 79,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "5+ años",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 22,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5 años full stack"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "TypeScript, NestJS y React"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "Apps móviles con React Native"
+   },
+   {
+    "e": "Modelo de órdenes y pagos en Kruger",
+    "n": 2,
+    "r": "Modelado SQL y optimización de consultas"
+   },
+   {
+    "e": "PostgreSQL, MySQL/MariaDB",
+    "n": 1,
+    "r": "Azure SQL, MS SQL o similar"
+   },
+   {
+    "e": "AKS en Kruger",
+    "n": 1,
+    "r": "Servicios de Azure"
+   },
+   {
+    "e": "Kruger, Delphi y proyectos propios",
+    "n": 2,
+    "r": "GitHub Actions y CI/CD"
+   },
+   {
+    "e": "Jest, tests de integración en CI",
+    "n": 2,
+    "r": "Tests unitarios e integración"
+   },
+   {
+    "e": "Modular monolith con NestJS",
+    "n": 2,
+    "r": "REST, arquitectura backend y diseño modular"
+   },
+   {
+    "e": "SonarQube, code reviews",
+    "n": 2,
+    "r": "Buenas prácticas (clean code, code review)"
+   },
+   {
+    "e": "Kruger (Datadog, Sentry)",
+    "n": 2,
+    "r": "Debugging y análisis"
+   },
+   {
+    "e": "Delphi remoto desde London",
+    "n": 2,
+    "r": "Trabajo en equipo remoto"
+   },
+   {
+    "e": "Claude Code y Codex con specs",
+    "n": 2,
+    "r": "IA en el SDLC y revisión del código generado"
+   },
+   {
+    "e": "Mentoría en Kruger",
+    "n": 2,
+    "r": "Mentoría a juniors"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Fix Network World",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4496111270",
+ "linkedinId": "4496111270",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 202,
+ "notas": "2026-12-04: run diario. Red de talleres de reparación (collision, vidrio, restauración).",
+ "periodo": "año",
+ "porQue": "Su stack exacto: TypeScript con NestJS en el backend y React en el frontend; modelado SQL, GitHub Actions, tests unitarios y de integración, Claude Code y Codex a diario con revisión del código, mentoría a juniors.",
+ "prioridad": 2,
+ "proximoPaso": "Confirmar modalidad y días en oficina en Milton; si es remoto o poca presencia, aplicar.",
+ "publicada": "2026-12-04",
+ "puesto": "Software Developer",
+ "salMin": 88900,
+ "salario": "Desde CA$88,900/año",
+ "solicitantes": "<25",
+ "stack": "TypeScript, NestJS, React, React Native; Azure SQL/MS SQL; Azure (App Services, Functions, Key Vault); GitHub Actions; agentes de IA (Claude, Codex, Copilot)",
+ "techDes": [
+  "Docker",
+  "OAuth / OIDC"
+ ],
+ "techReq": [
+  "TypeScript",
+  "NestJS",
+  "React",
+  "React Native",
+  "SQL",
+  "Azure",
+  "CI/CD",
+  "REST APIs",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Milton, ON (modalidad no indicada; pide trabajar en equipo remoto)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

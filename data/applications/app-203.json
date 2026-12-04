@@ -1,0 +1,95 @@
+{
+ "anios": "No indica",
+ "brechas": "AG Grid / TanStack Table 🟡 (usa TanStack Query). Librerías de visualización (D3, ECharts, Recharts) ❌. Agencia con cliente bancario no revelado: no aplica el Paso 6.",
+ "busqueda": "nucleo",
+ "clasif": {
+  "ajusteEncaje": "Sube a Alto por stack (React/TS es el núcleo)",
+  "max": 14,
+  "pct": 79,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contacto",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "React en todo el CV; Angular en Kruger",
+    "n": 2,
+    "r": "React 18+ o Angular 16+"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "TypeScript"
+   },
+   {
+    "e": "TanStack Query; tablas no explícitas",
+    "n": 1,
+    "r": "AG Grid Enterprise o TanStack Table"
+   },
+   {
+    "e": "Redux en Kruger, Idukay y Delphi",
+    "n": 2,
+    "r": "Redux Toolkit o NgRx"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "Visualización de datos (D3, ECharts, Recharts)"
+   },
+   {
+    "e": "Socket.IO en Horizon Place",
+    "n": 2,
+    "r": "WebSockets o SSE"
+   },
+   {
+    "e": "Vistas de operaciones en Kruger",
+    "n": 2,
+    "r": "UI empresarial"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "contacto": "Vinoth (VK), publicó el aviso (linkedin.com/in/vinod-vk); CV a mario.i@smartitframe.com",
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Smart IT Frame (cliente bancario no revelado)",
+ "encaje": "Alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497326659",
+ "linkedinId": "4497326659",
+ "modalidad": "Híbrido",
+ "n": 203,
+ "notas": "2026-12-04: run diario. Agencia de staffing; cliente del sector bancario (#BankingJobs).",
+ "porQue": "React y Angular con TypeScript (Kruger, Delphi, Idukay), Redux y TanStack, tiempo real con Socket.IO, UI empresarial de operaciones (Kruger) y reportes (Idukay).",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar por LinkedIn o enviar CV a mario.i@smartitframe.com y escribir a Vinoth (VK).",
+ "publicada": "2026-12-03",
+ "puesto": "Frontend Developer (React / Angular)",
+ "salario": "",
+ "solicitantes": "81",
+ "stack": "React 18+ o Angular 16+, TypeScript, AG Grid/TanStack Table, Redux/NgRx, visualización de datos (D3, ECharts, Recharts), WebSockets/SSE; workforce management y planificación financiera con IA",
+ "techDes": [
+  "IA / LLM",
+  "Cypress",
+  "Playwright"
+ ],
+ "techReq": [
+  "React",
+  "Angular",
+  "TypeScript",
+  "Redux",
+  "WebSockets",
+  "Visualización de datos"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Mississauga, ON (3 días)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

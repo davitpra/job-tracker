@@ -1,0 +1,40 @@
+{
+ "anios": "4+",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Actalent (cliente de robótica espacial)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498277702",
+ "linkedinId": "4498277702",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 220,
+ "notas": "2026-12-04: run diario. Contract-to-hire; exige 4+ años de Angular y C# ASP.NET.",
+ "periodo": "hora",
+ "publicada": "2026-12-04",
+ "puesto": "Full Stack Developer (Intermediate Ground Software Engineer)",
+ "salMax": 65,
+ "salMin": 55,
+ "salario": "CA$55–65/hora",
+ "solicitantes": "<25",
+ "stack": "Angular y C# ASP.NET, tests automatizados (Cucumber, Catch2); software de control para robótica espacial (web y AR/VR)",
+ "techDes": [
+  "React",
+  "Node.js",
+  "Python",
+  "CI/CD"
+ ],
+ "techReq": [
+  "Angular",
+  "C# / .NET",
+  "Testing"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Brampton, ON (3 días)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

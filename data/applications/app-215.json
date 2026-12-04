@@ -1,0 +1,84 @@
+{
+ "anios": "2+",
+ "brechas": "RAG y bases vectoriales ❌. IA en producción sobre GCP 🟡 (usa AWS). Multi-agente y evals (deseables) no figuran. Entrevistas presenciales; modalidad no indicada.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 8,
+  "pct": 63,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "empresa suma al CV",
+     "v": 1
+    }
+   ],
+   "base": 2,
+   "final": 1
+  },
+  "pts": 5,
+  "requisitos": [
+   {
+    "e": "Diploma Fanshawe + experiencia",
+    "n": 2,
+    "r": "Título o experiencia práctica equivalente"
+   },
+   {
+    "e": "TypeScript, ~3,8 años",
+    "n": 2,
+    "r": "2 años con Python o lenguaje similar"
+   },
+   {
+    "e": "Pipeline de fal.ai en AWS; no GCP",
+    "n": 1,
+    "r": "IA en producción de la idea al lanzamiento en la nube"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "Pipelines con bases vectoriales y RAG"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Google",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497523626",
+ "linkedinId": "4497523626",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 215,
+ "notas": "2026-12-04: run diario. Vacante nueva en Google Cloud (Go-To-Market).",
+ "periodo": "año",
+ "porQue": "FDE de IA generativa embebido con clientes: pipeline de IA en producción (fal.ai, visión, prompting dinámico) en AWS, servidor MCP de Claw Puzzle, integración con sistemas existentes (Shopify, SRI) y trato directo con usuarios. Piden 2 años; TypeScript cuenta como lenguaje similar.",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar modalidad; si aplica, destacar el pipeline de IA y el servidor MCP y reconocer la brecha de RAG.",
+ "publicada": "2026-12-04",
+ "puesto": "Forward Deployed Developer II, Generative AI, Google Cloud",
+ "salMax": 153000,
+ "salMin": 150000,
+ "salario": "CA$150,000–153,000/año + 15 % bono + equity",
+ "solicitantes": "<25",
+ "stack": "Python o similar; IA en producción en GCP (Vertex AI, Gemini); RAG y bases vectoriales; sistemas multi-agente, servidores MCP, evaluación y observabilidad",
+ "techDes": [
+  "LangGraph",
+  "MCP"
+ ],
+ "techReq": [
+  "Python",
+  "IA / LLM",
+  "GCP",
+  "RAG"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (modalidad no indicada; entrevistas presenciales)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

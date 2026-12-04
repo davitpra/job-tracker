@@ -1,0 +1,43 @@
+{
+ "anios": "No indica (senior)",
+ "busqueda": "backend",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Okta (Auth0)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4375573938",
+ "linkedinId": "4375573938",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "200+ solicitantes",
+  "Senior o 5+ años"
+ ],
+ "n": 233,
+ "notas": "2026-12-04: run diario. Encaje ~94 % pero título Senior (tope Medio), así que con 200+ no pasa la excepción. ID de aviso viejo (republicado).",
+ "periodo": "año",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Software Engineer, AI Ecosystems",
+ "salMax": 187000,
+ "salMin": 136000,
+ "salario": "CA$136,000–187,000/año",
+ "solicitantes": "200+",
+ "stack": "Node.js con TypeScript, un poco de Go, PostgreSQL/MongoDB; Auth0 para el ecosistema de agentes de IA",
+ "techDes": [
+  "OAuth / OIDC",
+  "IA / LLM",
+  "Datadog"
+ ],
+ "techReq": [
+  "TypeScript",
+  "JavaScript",
+  "Node.js",
+  "SQL",
+  "PostgreSQL",
+  "MongoDB"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

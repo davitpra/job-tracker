@@ -1,0 +1,41 @@
+{
+ "anios": "7+",
+ "busqueda": "nucleo",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Euna Solutions",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4482172931",
+ "linkedinId": "4482172931",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 221,
+ "notas": "2026-12-04: run diario. 7+ años de .NET y 3+ con aplicaciones agénticas.",
+ "periodo": "año",
+ "publicada": "2026-12-04",
+ "puesto": "Senior Developer, Euna Grants",
+ "salMax": 136100,
+ "salMin": 108900,
+ "salario": "CA$108,900–136,100/año",
+ "solicitantes": "80",
+ "stack": ".NET/ASP.NET MVC, C#, APIs REST; IA agéntica (MCP, orquestación de agentes); Knockout/React",
+ "techDes": [
+  "MCP",
+  "LangGraph",
+  "TypeScript",
+  "React"
+ ],
+ "techReq": [
+  "C# / .NET",
+  "REST APIs",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Oakville, ON (3 días)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

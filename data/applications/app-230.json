@@ -1,0 +1,43 @@
+{
+ "anios": "5–10",
+ "busqueda": "backend",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "OXARO Inc.",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4495706922",
+ "linkedinId": "4495706922",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial",
+  "Otro"
+ ],
+ "n": 230,
+ "notas": "2026-12-04: run diario. Exige vivir en Ottawa-Gatineau y habilitación Reliability o Secret.",
+ "periodo": "año",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Full-Stack Developer",
+ "salMax": 120000,
+ "salMin": 80000,
+ "salario": "CA$80,000–120,000/año",
+ "solicitantes": "36",
+ "stack": "JS/TS, Node.js, React, Vue, Angular, Ruby on Rails, PostgreSQL; 5+ años con Python, C#, Java o Ruby; liderar 4+ devs; sector público",
+ "techDes": [
+  "AWS",
+  "OAuth / OIDC"
+ ],
+ "techReq": [
+  "JavaScript",
+  "TypeScript",
+  "Node.js",
+  "React",
+  "PostgreSQL",
+  "Redis"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Ottawa, ON (híbrido u oficina)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

@@ -1,0 +1,35 @@
+{
+ "anios": "7+",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Dawn InfoTek (banco)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497314020",
+ "linkedinId": "4497314020",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 238,
+ "notas": "2026-12-04: run diario.",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Angular UI Developer",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "Angular 14+, Ionic y Capacitor, NgRx, TypeScript; banca móvil",
+ "techDes": [
+  "Java"
+ ],
+ "techReq": [
+  "Angular",
+  "TypeScript",
+  "Ionic",
+  "HTML / CSS"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Downtown Toronto (2 días)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

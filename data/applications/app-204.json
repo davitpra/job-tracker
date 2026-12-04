@@ -1,0 +1,93 @@
+{
+ "anios": "No indica",
+ "brechas": "Agencia sin modalidad: preguntar al reclutador. Título en CS 🟡 (diploma). Dominio de trading (renta fija y FX) nuevo. Aviso casi sin detalle.",
+ "busqueda": "contratos",
+ "clasif": {
+  "filtro": "Agencia sin modalidad: preguntar al reclutador",
+  "max": 12,
+  "pct": 92,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contrato",
+     "v": 1
+    },
+    {
+     "t": "contacto",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "React.js experto"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "JavaScript ES6+, HTML5 y CSS3"
+   },
+   {
+    "e": "Redux en Kruger, Idukay y Delphi",
+    "n": 2,
+    "r": "Manejo de estado (Redux, MobX, Zustand)"
+   },
+   {
+    "e": "Axios y React Query en Delphi",
+    "n": 2,
+    "r": "APIs REST y datos asíncronos"
+   },
+   {
+    "e": "GitHub, Bitbucket",
+    "n": 2,
+    "r": "Git"
+   },
+   {
+    "e": "Diploma Fanshawe",
+    "n": 1,
+    "r": "Título en CS o similar"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "contacto": "Sonia S, publicó el aviso (ca.linkedin.com/in/sonia-r-sonia)",
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Swoon (cliente bancario no revelado)",
+ "encaje": "Muy alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497197956",
+ "linkedinId": "4497197956",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 204,
+ "notas": "2026-12-04: run diario. Agencia: no aplica el Paso 6.",
+ "periodo": "hora",
+ "porQue": "Contrato de React puro con buena tarifa: React, JavaScript, HTML/CSS y Redux en todo el CV; APIs REST asíncronas con Axios y React Query (Delphi); Git.",
+ "prioridad": 1,
+ "proximoPaso": "Escribir a Sonia S: modalidad, duración y cliente; si es remoto o híbrido en Toronto, aplicar.",
+ "publicada": "2026-12-03",
+ "puesto": "React Developer (contrato)",
+ "salMax": 95,
+ "salMin": 85,
+ "salario": "CA$85–95/hora",
+ "solicitantes": "79",
+ "stack": "React, JavaScript ES6+, HTML5, CSS3, Redux/MobX/Zustand, APIs REST; trading de renta fija y FX",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "JavaScript",
+  "HTML / CSS",
+  "Redux",
+  "REST APIs"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON (modalidad no indicada)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

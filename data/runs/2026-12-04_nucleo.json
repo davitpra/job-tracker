@@ -1,0 +1,13 @@
+{
+ "busqueda": "nucleo",
+ "costoUsd": 0.055,
+ "createdAt": "2026-12-04T14:50:00Z",
+ "dataset": "Wkf3IcXkqsYdBVf33",
+ "fecha": "2026-12-04",
+ "limite": 60,
+ "nota": "Viernes temprano: 27 avisos. Útiles: Stripe Frontend Engineer Link (Muy alto, 200+), Smart IT Frame Frontend (Mississauga, Alto), US Mobile Frontend (Muy alto, 200+) y Coveo FDE (Evaluar). El resto: Senior/Staff, Quebec en francés, Java y .NET. Repetida: Supplier.io (app-65). Costo estimado.",
+ "run": "1BhcMiG4bPvfTguCo",
+ "total": 27,
+ "utiles": 4,
+ "utilesFuente": "tracker"
+}

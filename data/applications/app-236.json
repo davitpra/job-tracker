@@ -1,0 +1,40 @@
+{
+ "anios": "4+",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Insight Global (cliente retail B2B)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497333695",
+ "linkedinId": "4497333695",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Híbrido o presencial"
+ ],
+ "n": 236,
+ "notas": "2026-12-04: run diario.",
+ "periodo": "hora",
+ "publicada": "2026-12-03",
+ "puesto": "Intermediate Full Stack Developer (contrato)",
+ "salMax": 54.25,
+ "salMin": 45,
+ "salario": "CA$45–54.25/hora",
+ "solicitantes": "<25",
+ "stack": "Java/Spring Boot, SQL, AWS, Kafka, Splunk/Datadog; soporte de producción de pedidos B2B",
+ "techDes": [
+  "Python"
+ ],
+ "techReq": [
+  "Java",
+  "SQL",
+  "AWS",
+  "Kafka / colas",
+  "REST APIs"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Vancouver, BC (4 días en oficina)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

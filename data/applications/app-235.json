@@ -1,0 +1,34 @@
+{
+ "anios": "3+",
+ "busqueda": "nucleo",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "NAV CANADA",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497192511",
+ "linkedinId": "4497192511",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otro stack como núcleo"
+ ],
+ "n": 235,
+ "notas": "2026-12-04: run diario.",
+ "publicada": "2026-12-03",
+ "puesto": "Software Developer",
+ "salario": "",
+ "solicitantes": "131",
+ "stack": "Java/Spring, Python/Django, C/C++, AngularJS, PHP, MySQL, Linux; observación meteorológica para aviación",
+ "techDes": [],
+ "techReq": [
+  "Java",
+  "Python",
+  "C/C++",
+  "JavaScript",
+  "SQL"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Ottawa, ON (3 días en oficina)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

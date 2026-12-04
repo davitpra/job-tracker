@@ -1,0 +1,83 @@
+{
+ "anios": "No indica (entran como senior+)",
+ "brechas": "Título Founding y entrarían como senior+ → tope Medio y prioridad −1. Azure en producción 🟡. ID de aviso viejo: posible republicación. Motion ya salió en octubre (tracker anterior): revisar si aplicó.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Founding (entran como senior+)",
+  "max": 10,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "Founding",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 3
+  },
+  "pts": 10,
+  "requisitos": [
+   {
+    "e": "Cofundador técnico de Claw & Soul",
+    "n": 2,
+    "r": "Fundador técnico o primer ingeniero que escribió el código"
+   },
+   {
+    "e": "Greenhouse, Claw & Soul, Kruger",
+    "n": 2,
+    "r": "Años entregando producto en equipo chico"
+   },
+   {
+    "e": "12 ADRs en Greenhouse",
+    "n": 2,
+    "r": "Explicar arquitectura y trade-offs"
+   },
+   {
+    "e": "Proyectos 0-to-1 propios",
+    "n": 2,
+    "r": "Construir sin spec"
+   },
+   {
+    "e": "Diploma Fanshawe",
+    "n": 2,
+    "r": "Cualquier formación"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Motion (Creative Analytics)",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4481781631",
+ "linkedinId": "4481781631",
+ "modalidad": "Remoto",
+ "n": 212,
+ "notas": "2026-12-04: run diario. Plataforma de analítica creativa con IA (equipo remoto de 75, Series B).",
+ "porQue": "Buscan exfundadores técnicos o primeros ingenieros que escribieron el código: cofundador técnico de Claw & Soul, desarrollador único de Greenhouse. Su stack (React, Node/TS, GraphQL, PostgreSQL, MongoDB). Postulación corta: unas frases sobre qué construyó y qué fue suyo.",
+ "prioridad": 3,
+ "proximoPaso": "Si hay tiempo: enviar las frases que piden (qué construyó en Claw & Soul, qué fue suyo, qué busca).",
+ "publicada": "2026-12-03",
+ "puesto": "Ex-Technical Founder / Founding Engineer",
+ "salario": "",
+ "solicitantes": "154",
+ "stack": "React, Node.js con Express, TypeScript, GraphQL, PostgreSQL, MongoDB, Azure; agente Runneth y features con IA",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "Node.js",
+  "Express",
+  "TypeScript",
+  "GraphQL",
+  "PostgreSQL",
+  "MongoDB",
+  "Azure",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá (hubs opcionales en Toronto, Montreal y Vancouver)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

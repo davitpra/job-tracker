@@ -1,0 +1,94 @@
+{
+ "anios": "5+",
+ "brechas": "Exige vivir en el GTA (vive en London): preguntar si aceptan a alguien de London. Piden 5+ años y el cuerpo dice Senior; en empresa 3,8 → ❌, tope Medio y prioridad −1. GCP y GitLab CI 🟡.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por 5+ años (el stack es el núcleo)",
+  "filtro": "Dudoso: remoto pero exige vivir en el GTA",
+  "max": 8,
+  "pct": 75,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contrato",
+     "v": 1
+    },
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "5+ años",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 1
+  },
+  "pts": 6,
+  "requisitos": [
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "React"
+   },
+   {
+    "e": "Delphi, proyectos propios",
+    "n": 2,
+    "r": "Next.js"
+   },
+   {
+    "e": "Kruger, Greenhouse, Claw & Soul",
+    "n": 2,
+    "r": "NestJS"
+   },
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años full stack"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Insight Global (cliente de salud digital)",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497185887",
+ "linkedinId": "4497185887",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 206,
+ "notas": "2026-12-04: run diario. Vacante esperada (expected vacancy).",
+ "periodo": "hora",
+ "porQue": "Los tres obligatorios son su núcleo: React, Next.js y NestJS; también Jest, Docker, Kubernetes (AKS en Kruger) y SonarQube. Contrato de 3 meses con extensiones.",
+ "prioridad": 1,
+ "proximoPaso": "Preguntar al reclutador de Insight Global si aceptan a alguien en London; si sí, aplicar.",
+ "publicada": "2026-12-03",
+ "puesto": "Full Stack Engineer (contrato)",
+ "salMax": 65,
+ "salMin": 50,
+ "salario": "CA$50–65/hora",
+ "solicitantes": "<25",
+ "stack": "React, Next.js y NestJS (obligatorios); Node.js, Jest, Docker, Kubernetes, GCP, GitLab CI, SonarQube; salud digital y e-commerce",
+ "techDes": [
+  "Node.js",
+  "Jest",
+  "Docker",
+  "Kubernetes",
+  "GCP",
+  "CI/CD",
+  "REST APIs",
+  "Microservicios"
+ ],
+ "techReq": [
+  "React",
+  "Next.js",
+  "NestJS"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Remoto; exige vivir en el GTA",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

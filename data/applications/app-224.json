@@ -1,0 +1,38 @@
+{
+ "anios": "6+",
+ "busqueda": "nucleo",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "StackAdapt",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4419464697",
+ "linkedinId": "4419464697",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otro stack como núcleo"
+ ],
+ "n": 224,
+ "notas": "2026-12-04: run diario. ID de aviso viejo (republicado).",
+ "periodo": "año",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Full Stack Software Engineer",
+ "salMax": 234300,
+ "salMin": 170400,
+ "salario": "CA$170,400–234,300/año",
+ "solicitantes": "70",
+ "stack": "React, TypeScript, GraphQL, Ruby on Rails y Go; publicidad programática con IA",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "TypeScript",
+  "GraphQL",
+  "Ruby / Rails",
+  "Go"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

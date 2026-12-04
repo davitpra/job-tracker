@@ -1,0 +1,98 @@
+{
+ "anios": "3+",
+ "brechas": "Modalidad no indicada en Toronto: confirmar. Backend en Go/PHP/Python 🟡 (dicen que esperan que el candidato aprenda el lenguaje). Parte del trabajo gira en torno a Salesforce.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 14,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "empresa suma al CV",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 14,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "3+ años"
+   },
+   {
+    "e": "Vistas de operaciones en Kruger; reportes en Idukay",
+    "n": 2,
+    "r": "React y TypeScript con estado complejo e interfaces densas en datos"
+   },
+   {
+    "e": "NestJS; pasó de MERN a NestJS",
+    "n": 2,
+    "r": "Backend sólido y aprender un lenguaje nuevo"
+   },
+   {
+    "e": "PostgreSQL, MongoDB, Redis",
+    "n": 2,
+    "r": "Datos relacionales y no relacionales"
+   },
+   {
+    "e": "Greenhouse, Claw & Soul",
+    "n": 2,
+    "r": "Criterio de producto"
+   },
+   {
+    "e": "Pipeline de fal.ai con visión en Claw & Soul",
+    "n": 2,
+    "r": "Sistemas no deterministas y corrección humana"
+   },
+   {
+    "e": "Proyectos 0-to-1 propios",
+    "n": 2,
+    "r": "Ambigüedad y cerrar sus propias brechas"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Thumbtack",
+ "encaje": "Muy alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498272527",
+ "linkedinId": "4498272527",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 199,
+ "notas": "2026-12-04: run diario. Equipo Business Applications (plataforma interna para trabajo con IA). También salió en Victoria (4498271584, 56 solicitantes).",
+ "periodo": "año",
+ "porQue": "Pide 3+ años, React/TypeScript fuerte con estado complejo e interfaces densas en datos, y criterio de producto con sistemas no deterministas: vistas de operaciones (Kruger) y reportes (Idukay), pipeline de IA en producción con fallas y reintentos (Claw & Soul), herramientas internas con usuarios no técnicos (Greenhouse).",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar la modalidad en la web de Thumbtack; si es remoto o híbrido, aplicar a la versión de Toronto.",
+ "publicada": "2026-12-04",
+ "puesto": "Full-Stack Engineer, AI Platform",
+ "salMax": 200200,
+ "salMin": 154700,
+ "salario": "CA$154,700–200,200/año (compensación total)",
+ "solicitantes": "88",
+ "stack": "React y TypeScript; backend en Go, PHP y Python (esperan que aprendas el lenguaje); Postgres/DynamoDB; plataforma interna para configurar, revisar y evaluar agentes de IA; Salesforce",
+ "techDes": [
+  "Go",
+  "PHP",
+  "Python",
+  "PostgreSQL",
+  "DynamoDB"
+ ],
+ "techReq": [
+  "React",
+  "TypeScript",
+  "SQL",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (modalidad no indicada; también Victoria, BC)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

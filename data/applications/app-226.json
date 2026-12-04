@@ -1,0 +1,42 @@
+{
+ "anios": "8+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Global Technical Talent (TD, MySpend)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4495415060",
+ "linkedinId": "4495415060",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 226,
+ "notas": "2026-12-04: run diario. Pide 8 años de backend y 5 de Node/TS (sin flexibilidad). El mismo contrato lo publicaron Infotek (4495488786, CA$85–88/h) y US Tech Solutions (4497303702, CA$75–80/h).",
+ "periodo": "hora",
+ "publicada": "2026-12-03",
+ "puesto": "Backend Developer (contrato)",
+ "salMax": 90.86,
+ "salMin": 80.86,
+ "salario": "CA$80.86–90.86/hora",
+ "solicitantes": "<25",
+ "stack": "Node.js y TypeScript, Kafka, PostgreSQL, Kubernetes, remediación de CVEs; app de finanzas personales TD MySpend",
+ "techDes": [
+  "Azure",
+  "Redis",
+  "OAuth / OIDC"
+ ],
+ "techReq": [
+  "Node.js",
+  "TypeScript",
+  "Kafka / colas",
+  "PostgreSQL",
+  "Kubernetes",
+  "REST APIs"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON (2 días)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

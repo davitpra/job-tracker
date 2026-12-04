@@ -1,0 +1,42 @@
+{
+ "anios": "10+",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Flynn Group of Companies",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4489245986",
+ "linkedinId": "4489245986",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 219,
+ "notas": "2026-12-04: run diario. 10+ años; aviso para reubicar candidatos del extranjero.",
+ "periodo": "año",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Web Application Developer",
+ "salMax": 135000,
+ "salMin": 120000,
+ "salario": "CA$120,000–135,000/año",
+ "solicitantes": "<25",
+ "stack": ".NET/C#, Entity Framework, Angular, MySQL/SQL Server/MongoDB, AWS y Azure",
+ "techDes": [
+  "IA / LLM"
+ ],
+ "techReq": [
+  "C# / .NET",
+  "Angular",
+  "TypeScript",
+  "SQL",
+  "MongoDB",
+  "Docker",
+  "AWS"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (oficina; aviso para reubicarse a Canadá)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

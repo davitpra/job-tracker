@@ -1,0 +1,44 @@
+{
+ "anios": "5+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "TD",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498262772",
+ "linkedinId": "4498262772",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 232,
+ "notas": "2026-12-04: run diario. Java/Spring fuerte obligatorio.",
+ "periodo": "año",
+ "publicada": "2026-12-03",
+ "puesto": "Software Engineer II (OneView)",
+ "salMax": 115200,
+ "salMin": 81600,
+ "salario": "CA$81,600–115,200/año",
+ "solicitantes": "32",
+ "stack": "Java/Spring Boot, React, Next.js, TypeScript, SQL Server; workflows, Entra ID/OAuth; GitHub Copilot y GenAI",
+ "techDes": [
+  "Next.js",
+  "IA / LLM",
+  "RAG"
+ ],
+ "techReq": [
+  "Java",
+  "React",
+  "TypeScript",
+  "REST APIs",
+  "SQL",
+  "CI/CD",
+  "OAuth / OIDC"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

@@ -1,0 +1,71 @@
+{
+ "anios": "3+",
+ "brechas": "Amazon suele exigir oficina 5 días: probablemente presencial en Toronto → confirmar. SNS/SQS y servicios multi-región a escala 🟡. On-call. Rol muy backend.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: Amazon suele exigir oficina 5 días",
+  "max": 6,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "empresa suma al CV",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 6,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "3+ años de desarrollo profesional"
+   },
+   {
+    "e": "Líder técnico en Kruger; 12 ADRs en Greenhouse",
+    "n": 2,
+    "r": "2+ años de diseño y arquitectura"
+   },
+   {
+    "e": "TypeScript",
+    "n": 2,
+    "r": "Un lenguaje de programación"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Amazon",
+ "encaje": "Muy alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4481790377",
+ "linkedinId": "4481790377",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 209,
+ "notas": "2026-12-04: run diario. Equipo Shipment Data Platform. También salió SDE, Customer Service Technologies en Vancouver (4495746812), no clasificado.",
+ "periodo": "año",
+ "porQue": "Pide 3+ años, 2+ diseñando sistemas y cualquier lenguaje: cumple. Logística de envíos como en Kruger (líder técnico del módulo de órdenes de Urbano, 5.000+ envíos/día), colas y eventos (BullMQ, pg-boss, outbox) y Lambda en AWS (Claw & Soul).",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar días de oficina; si es presencial 5 días, descartar.",
+ "publicada": "2026-12-03",
+ "puesto": "Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Outbound",
+ "salMax": 191800,
+ "salMin": 114800,
+ "salario": "CA$114,800–191,800/año",
+ "solicitantes": "88",
+ "stack": "Servicios backend event-driven en AWS (SNS/SQS, Lambda), migraciones de servicios y datos, on-call; plataforma de datos de envíos",
+ "techDes": [],
+ "techReq": [
+  "AWS",
+  "Microservicios",
+  "Kafka / colas"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (modalidad no indicada; Amazon suele pedir oficina 5 días)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}

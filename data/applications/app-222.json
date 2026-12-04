@@ -1,0 +1,37 @@
+{
+ "anios": "No indica",
+ "busqueda": "nucleo",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Galent",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497197791",
+ "linkedinId": "4497197791",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 222,
+ "notas": "2026-12-04: run diario.",
+ "publicada": "2026-12-03",
+ "puesto": "Full Stack Developer | Developer Designer",
+ "salario": "",
+ "solicitantes": "120",
+ "stack": "Angular (NgRx, RxJS, Signals, Nx), Java/Spring Boot, Node.js, SQL y PL/SQL; integración de datos",
+ "techDes": [
+  "AWS",
+  "CI/CD"
+ ],
+ "techReq": [
+  "Angular",
+  "Java",
+  "Node.js",
+  "SQL",
+  "REST APIs",
+  "Microservicios"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON (híbrido)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

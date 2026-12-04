@@ -1,0 +1,41 @@
+{
+ "anios": "5+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Linamar Corporation",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497318525",
+ "linkedinId": "4497318525",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Python como núcleo",
+  "Senior o 5+ años"
+ ],
+ "n": 225,
+ "notas": "2026-12-04: run diario. Primer ingeniero de software del equipo de IA y robótica, en Guelph (cerca de London) y con usuarios de planta parecidos a Greenhouse, pero el backend debe ser Python o C# y piden 5+ años como líder técnico.",
+ "publicada": "2026-12-03",
+ "puesto": "Senior Software Engineer, AI & Robotics",
+ "salario": "",
+ "solicitantes": "30",
+ "stack": "React y TypeScript; backend en Python o C#, SQL; Azure, Docker; integración con ERP/MES y robots; IA (LLM, agentes, MCP)",
+ "techDes": [
+  "IA / LLM",
+  "MCP",
+  "RAG"
+ ],
+ "techReq": [
+  "React",
+  "TypeScript",
+  "Python",
+  "C# / .NET",
+  "SQL",
+  "Azure",
+  "Docker",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Guelph, ON (modalidad no indicada)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

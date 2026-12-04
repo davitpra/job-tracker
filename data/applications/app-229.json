@@ -1,0 +1,40 @@
+{
+ "anios": "3+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-04T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Spruce InfoTech (Fidelity, Investly)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498537609",
+ "linkedinId": "4498537609",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 229,
+ "notas": "2026-12-04: run diario. Desarrollo en Java obligatorio. Fidelity también publicó Software Developer (4452876031, 200+), no clasificado.",
+ "periodo": "año",
+ "publicada": "2026-12-04",
+ "puesto": "Full Stack Developer",
+ "salMax": 149000,
+ "salMin": 99000,
+ "salario": "CA$99,000–149,000/año (base + bono)",
+ "solicitantes": "<25",
+ "stack": "Java y React (Investly de Fidelity), AWS, MySQL, MQ/SOAP/REST; React Native o móvil nativo",
+ "techDes": [
+  "React Native"
+ ],
+ "techReq": [
+  "Java",
+  "React",
+  "SQL",
+  "REST APIs",
+  "AWS",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (luego Mississauga)",
+ "updatedAt": "2026-12-04T14:50:00Z"
+}

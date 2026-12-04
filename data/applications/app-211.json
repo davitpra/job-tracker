@@ -1,0 +1,104 @@
+{
+ "anios": "5+",
+ "brechas": "Título Senior y piden 5+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. LLM con agent loops y evals 🟡. Sandboxing de código generado y tokens con alcance 🟡. Modalidad no indicada.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior y 5+ años",
+  "filtro": "Dudoso: Canadá, modalidad no indicada",
+  "max": 16,
+  "pct": 75,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 12,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años con frontend y backend del mismo producto"
+   },
+   {
+    "e": "Generador de paint-by-numbers; PWA offline de Greenhouse",
+    "n": 2,
+    "r": "TypeScript y React con UIs complejas y con estado"
+   },
+   {
+    "e": "BullMQ, pg-boss, outbox en Greenhouse",
+    "n": 2,
+    "r": "Backend, APIs y workflows con reintentos e idempotencia"
+   },
+   {
+    "e": "Pipeline de fal.ai; servidor MCP; sin evals",
+    "n": 1,
+    "r": "LLMs en producción (agent loops, tool calling, evals)"
+   },
+   {
+    "e": "RLS y OAuth/OIDC; sin sandboxing",
+    "n": 1,
+    "r": "Seguridad con código no confiable (sandbox, auth delegada)"
+   },
+   {
+    "e": "Claw & Soul, Greenhouse",
+    "n": 2,
+    "r": "Producto 0-to-1 de prototipo a clientes"
+   },
+   {
+    "e": "Greenhouse, Horizon Place",
+    "n": 2,
+    "r": "Instinto de producto para usuarios no técnicos"
+   },
+   {
+    "e": "Claude Code y Codex a diario",
+    "n": 2,
+    "r": "Fluidez con desarrollo asistido por IA"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-04T14:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Apollo.io",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4495755605",
+ "linkedinId": "4495755605",
+ "modalidad": "",
+ "n": 211,
+ "notas": "2026-12-04: run diario. Producto nuevo de Apollo para crear apps de GTM con IA.",
+ "porQue": "Builder Studio genera apps con IA desde lenguaje natural: TypeScript y React con UIs complejas, workflows con colas, reintentos e idempotencia (BullMQ, pg-boss, outbox), pipeline de IA en producción, servidor MCP y producto 0-to-1 con usuarios no técnicos.",
+ "prioridad": 2,
+ "proximoPaso": "Confirmar si es remoto en Canadá; aplicar solo si hay tiempo o contacto.",
+ "publicada": "2026-12-04",
+ "puesto": "Senior Software Engineer, Builder Studio",
+ "salario": "",
+ "solicitantes": "40",
+ "stack": "TypeScript y React (UIs con estado complejo), Node.js y Ruby on Rails, Cloudflare Workers; LLMs con agent loops, tool calling y generación de código; workflows con reintentos e idempotencia; GCP",
+ "techDes": [
+  "Ruby / Rails",
+  "Cloudflare Workers",
+  "Node.js",
+  "Kubernetes",
+  "GCP"
+ ],
+ "techReq": [
+  "TypeScript",
+  "React",
+  "REST APIs",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canadá (modalidad no indicada)",
+ "updatedAt": "2026-12-04T14:45:00Z"
+}
