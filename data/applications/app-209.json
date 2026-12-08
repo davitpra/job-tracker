@@ -40,14 +40,17 @@
  "cvAdaptada": "No",
  "empresa": "Amazon",
  "encaje": "Muy alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4481790377",
  "linkedinId": "4481790377",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Modalidad no indicada"
+ ],
  "n": 209,
- "notas": "2026-12-04: run diario. Equipo Shipment Data Platform. También salió SDE, Customer Service Technologies en Vancouver (4495746812), no clasificado.",
+ "notas": "2026-12-04: run diario. Equipo Shipment Data Platform. También salió SDE, Customer Service Technologies en Vancouver (4495746812), no clasificado.\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "periodo": "año",
  "porQue": "Pide 3+ años, 2+ diseñando sistemas y cualquier lenguaje: cumple. Logística de envíos como en Kruger (líder técnico del módulo de órdenes de Urbano, 5.000+ envíos/día), colas y eventos (BullMQ, pg-boss, outbox) y Lambda en AWS (Claw & Soul).",
  "prioridad": 1,
@@ -67,5 +70,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (modalidad no indicada; Amazon suele pedir oficina 5 días)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

@@ -69,13 +69,16 @@
  "cvAdaptada": "No",
  "empresa": "Civic Touch",
  "encaje": "Medio",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4497311156",
  "linkedinId": "4497311156",
  "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
  "n": 205,
- "notas": "2026-12-04: run diario. Startup canadiense de plataforma digital para municipios.",
+ "notas": "2026-12-04: run diario. Startup canadiense de plataforma digital para municipios.\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "porQue": "Su stack exacto (TypeScript, React, NestJS, PostgreSQL con Row-Level Security) en una startup de software municipal con IA. Agentes de código a diario con specs, servidor MCP de Claw Puzzle, de prototipo a producción con usuarios (Greenhouse), RLS por sitio y audit logs.",
  "prioridad": 1,
  "proximoPaso": "Enviar CV adaptado a pdey@civictouch.com; destacar RLS, el servidor MCP y spec-driven development.",
@@ -103,5 +106,5 @@
  ],
  "tipo": "Contrato",
  "ubicacion": "GTA (unos 3 días en oficina)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

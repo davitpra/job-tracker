@@ -64,14 +64,17 @@
  "cvAdaptada": "No",
  "empresa": "Instacart",
  "encaje": "Alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4498258155",
  "linkedinId": "4498258155",
  "modalidad": "Remoto",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 200,
- "notas": "2026-12-04: run diario. Equipo Growth Lifecycle Incentives (cupones). También salió Senior Software Engineer, Catalog Store (4490043554), no clasificado.",
+ "notas": "2026-12-04: run diario. Equipo Growth Lifecycle Incentives (cupones). También salió Senior Software Engineer, Catalog Store (4490043554), no clasificado.\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "periodo": "año",
  "porQue": "Remoto en Canadá. Acepta Node.js/Express como backend; APIs REST, PostgreSQL y Redis (BullMQ), AWS, Docker y Kubernetes (AKS en Kruger); tests unitarios y de integración. React/TypeScript y agentes de código son deseables.",
  "prioridad": 1,
@@ -104,5 +107,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto en Canadá (ON, AB, BC, NS)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

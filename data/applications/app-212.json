@@ -50,13 +50,16 @@
  "cvAdaptada": "No",
  "empresa": "Motion (Creative Analytics)",
  "encaje": "Medio",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4481781631",
  "linkedinId": "4481781631",
  "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
  "n": 212,
- "notas": "2026-12-04: run diario. Plataforma de analítica creativa con IA (equipo remoto de 75, Series B).",
+ "notas": "2026-12-04: run diario. Plataforma de analítica creativa con IA (equipo remoto de 75, Series B).\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "porQue": "Buscan exfundadores técnicos o primeros ingenieros que escribieron el código: cofundador técnico de Claw & Soul, desarrollador único de Greenhouse. Su stack (React, Node/TS, GraphQL, PostgreSQL, MongoDB). Postulación corta: unas frases sobre qué construyó y qué fue suyo.",
  "prioridad": 3,
  "proximoPaso": "Si hay tiempo: enviar las frases que piden (qué construyó en Claw & Soul, qué fue suyo, qué busca).",
@@ -79,5 +82,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto en Canadá (hubs opcionales en Toronto, Montreal y Vancouver)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

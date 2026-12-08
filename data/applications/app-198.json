@@ -53,13 +53,16 @@
  "cvAdaptada": "No",
  "empresa": "Stripe",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4490040855",
  "linkedinId": "4490040855",
  "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "200+ solicitantes"
+ ],
  "n": 198,
- "notas": "2026-12-04: run diario. Distinto del Full Stack Engineer, Link (app-3).",
+ "notas": "2026-12-04: run diario. Distinto del Full Stack Engineer, Link (app-3).\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "porQue": "Pide 2+ años con frontend moderno (HTML/CSS/TypeScript/React) y ownership end to end: React y TypeScript en todo el CV (Delphi, Kruger, Idukay), checkout y flujos de pago con Shopify en Claw & Soul, cobros y conciliación en Kruger.",
  "prioridad": 1,
  "proximoPaso": "Aplicar hoy en la web de Stripe y escribir a un recruiter o ingeniero de Link.",
@@ -76,5 +79,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (50 % en oficina)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

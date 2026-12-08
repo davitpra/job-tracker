@@ -60,14 +60,18 @@
  "cvAdaptada": "No",
  "empresa": "Feathery",
  "encaje": "Alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4465821686",
  "linkedinId": "4465821686",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "200+ solicitantes",
+  "Modalidad no indicada"
+ ],
  "n": 207,
- "notas": "2026-12-04: run diario. Plataforma de IA para operaciones de instituciones financieras (Series B).",
+ "notas": "2026-12-04: run diario. Plataforma de IA para operaciones de instituciones financieras (Series B).\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "periodo": "año",
  "porQue": "FDE de workflows con IA para fintech: JavaScript fuerte, de la necesidad del cliente a la implementación (Greenhouse con H&S y RR. HH., Horizon Place), automatización de procesos manuales y ownership end to end en startups.",
  "prioridad": 2,
@@ -90,5 +94,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (oficina en downtown; modalidad no indicada)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

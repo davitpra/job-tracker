@@ -60,14 +60,17 @@
  "cvAdaptada": "No",
  "empresa": "Swoon (cliente bancario no revelado)",
  "encaje": "Muy alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4497197956",
  "linkedinId": "4497197956",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Modalidad no indicada"
+ ],
  "n": 204,
- "notas": "2026-12-04: run diario. Agencia: no aplica el Paso 6.",
+ "notas": "2026-12-04: run diario. Agencia: no aplica el Paso 6.\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "periodo": "hora",
  "porQue": "Contrato de React puro con buena tarifa: React, JavaScript, HTML/CSS y Redux en todo el CV; APIs REST asíncronas con Axios y React Query (Delphi); Git.",
  "prioridad": 1,
@@ -89,5 +92,5 @@
  ],
  "tipo": "Contrato",
  "ubicacion": "Toronto, ON (modalidad no indicada)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

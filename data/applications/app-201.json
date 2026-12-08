@@ -64,14 +64,17 @@
  "cvAdaptada": "No",
  "empresa": "PocketHealth",
  "encaje": "Alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4490533458",
  "linkedinId": "4490533458",
  "modalidad": "Híbrido",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "200+ solicitantes"
+ ],
  "n": 201,
- "notas": "2026-12-04: run diario. También salió Senior Software Engineer (Conductor) (4474341812, 161 solicitantes), no clasificado.",
+ "notas": "2026-12-04: run diario. También salió Senior Software Engineer (Conductor) (4474341812, 161 solicitantes), no clasificado.\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "periodo": "año",
  "porQue": "Plataforma agéntica para proveedores de salud: TypeScript en backend e integraciones con APIs de terceros (Shopify, SRI), AWS Lambda y API Gateway con SAM (Claw & Soul), colas con reintentos (BullMQ, pg-boss), Claude Code y Codex a diario, trato directo con usuarios no técnicos (Greenhouse).",
  "prioridad": 2,
@@ -96,5 +99,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (2 días en oficina)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

@@ -56,14 +56,18 @@
  "cvAdaptada": "No",
  "empresa": "Klick",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4489037267",
  "linkedinId": "4489037267",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Modalidad no indicada"
+ ],
  "n": 214,
- "notas": "2026-12-04: run diario. Equipo Full Stack + AI de Klick (agencia de salud).",
+ "notas": "2026-12-04: run diario. Equipo Full Stack + AI de Klick (agencia de salud).\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "periodo": "año",
  "porQue": "Desarrollo web AI-native: agentes de código con specs, verificación y revisión de diffs (Claude Code, Codex, OpenSpec), integración de LLM en producción (Claw & Soul), WCAG y Lighthouse 45→90 (Delphi), tests y CI, liderazgo técnico y mentoría (Kruger).",
  "prioridad": 3,
@@ -94,5 +98,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (modalidad no indicada)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

@@ -61,13 +61,16 @@
  "cvAdaptada": "No",
  "empresa": "Smart IT Frame (cliente bancario no revelado)",
  "encaje": "Alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4497326659",
  "linkedinId": "4497326659",
  "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 203,
- "notas": "2026-12-04: run diario. Agencia de staffing; cliente del sector bancario (#BankingJobs).",
+ "notas": "2026-12-04: run diario. Agencia de staffing; cliente del sector bancario (#BankingJobs).\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "porQue": "React y Angular con TypeScript (Kruger, Delphi, Idukay), Redux y TanStack, tiempo real con Socket.IO, UI empresarial de operaciones (Kruger) y reportes (Idukay).",
  "prioridad": 1,
  "proximoPaso": "Aplicar por LinkedIn o enviar CV a mario.i@smartitframe.com y escribir a Vinoth (VK).",
@@ -91,5 +94,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Mississauga, ON (3 días)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

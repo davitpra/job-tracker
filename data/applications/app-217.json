@@ -46,13 +46,17 @@
  "cvAdaptada": "No",
  "empresa": "Coveo",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4498235584",
  "linkedinId": "4498235584",
  "modalidad": "",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Modalidad no indicada"
+ ],
  "n": 217,
- "notas": "2026-12-04: run diario.",
+ "notas": "2026-12-04: run diario.\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "porQue": "Prototipos rápidos de punta a punta (APIs, datos, front y back) a partir de necesidades difusas: Greenhouse, Horizon Place, Claw & Soul; trabajo directo con clientes.",
  "prioridad": 3,
  "proximoPaso": "Confirmar si es remoto en Ontario; aplicar solo si sobra tiempo.",
@@ -69,5 +73,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Canadá (modalidad no indicada)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

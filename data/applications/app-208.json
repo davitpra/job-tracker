@@ -55,14 +55,18 @@
  "cvAdaptada": "No",
  "empresa": "US Mobile",
  "encaje": "Muy alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4494686037",
  "linkedinId": "4494686037",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "200+ solicitantes",
+  "Modalidad no indicada"
+ ],
  "n": 208,
- "notas": "2026-12-04: run diario. Operador móvil de EE.UU.; el equipo crece de 14 a 24 developers.",
+ "notas": "2026-12-04: run diario. Operador móvil de EE.UU.; el equipo crece de 14 a 24 developers.\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "periodo": "año",
  "porQue": "3+ años de frontend con React, TypeScript y TanStack Query/Redux; accesibilidad (WCAG en Delphi) y rendimiento; código heredado y consistencia entre plataformas (migración en Delphi, motor heredado de ClawPuzzle).",
  "prioridad": 2,
@@ -87,5 +91,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (modalidad no indicada)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

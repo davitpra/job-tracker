@@ -54,14 +54,18 @@
  "cvAdaptada": "No",
  "empresa": "Insight Global (cliente de salud digital)",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4497185887",
  "linkedinId": "4497185887",
  "modalidad": "Remoto",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otro"
+ ],
  "n": 206,
- "notas": "2026-12-04: run diario. Vacante esperada (expected vacancy).",
+ "notas": "2026-12-04: run diario. Vacante esperada (expected vacancy).\n2026-12-08: volvió a salir en el run diario (65 solicitantes).\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "periodo": "hora",
  "porQue": "Los tres obligatorios son su núcleo: React, Next.js y NestJS; también Jest, Docker, Kubernetes (AKS en Kruger) y SonarQube. Contrato de 3 meses con extensiones.",
  "prioridad": 1,
@@ -90,5 +94,5 @@
  ],
  "tipo": "Contrato",
  "ubicacion": "Remoto; exige vivir en el GTA",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

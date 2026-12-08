@@ -70,13 +70,17 @@
  "cvAdaptada": "No",
  "empresa": "Apollo.io",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4495755605",
  "linkedinId": "4495755605",
  "modalidad": "",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Modalidad no indicada"
+ ],
  "n": 211,
- "notas": "2026-12-04: run diario. Producto nuevo de Apollo para crear apps de GTM con IA.",
+ "notas": "2026-12-04: run diario. Producto nuevo de Apollo para crear apps de GTM con IA.\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "porQue": "Builder Studio genera apps con IA desde lenguaje natural: TypeScript y React con UIs complejas, workflows con colas, reintentos e idempotencia (BullMQ, pg-boss, outbox), pipeline de IA en producción, servidor MCP y producto 0-to-1 con usuarios no técnicos.",
  "prioridad": 2,
  "proximoPaso": "Confirmar si es remoto en Canadá; aplicar solo si hay tiempo o contacto.",
@@ -100,5 +104,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Canadá (modalidad no indicada)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

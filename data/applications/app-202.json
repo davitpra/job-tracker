@@ -100,14 +100,18 @@
  "cvAdaptada": "No",
  "empresa": "Fix Network World",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4496111270",
  "linkedinId": "4496111270",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Modalidad no indicada",
+  "Senior o 5+ años"
+ ],
  "n": 202,
- "notas": "2026-12-04: run diario. Red de talleres de reparación (collision, vidrio, restauración).",
+ "notas": "2026-12-04: run diario. Red de talleres de reparación (collision, vidrio, restauración).\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "periodo": "año",
  "porQue": "Su stack exacto: TypeScript con NestJS en el backend y React en el frontend; modelado SQL, GitHub Actions, tests unitarios y de integración, Claude Code y Codex a diario con revisión del código, mentoría a juniors.",
  "prioridad": 2,
@@ -135,5 +139,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Milton, ON (modalidad no indicada; pide trabajar en equipo remoto)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

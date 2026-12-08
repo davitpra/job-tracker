@@ -59,13 +59,16 @@
  "cvAdaptada": "No",
  "empresa": "Iris Software (banco multinacional)",
  "encaje": "Medio",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4497347480",
  "linkedinId": "4497347480",
  "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
  "n": 210,
- "notas": "2026-12-04: run diario. Iris = SSA Infosystems en Canadá.",
+ "notas": "2026-12-04: run diario. Iris = SSA Infosystems en Canadá.\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "porQue": "Next.js y React en producción (Delphi, proyectos propios), backend Node.js con NestJS, MongoDB y Redis (Idukay, Claw & Soul), Kubernetes (AKS en Kruger). Contrato de 24+ meses con un banco.",
  "prioridad": 1,
  "proximoPaso": "Aplicar por LinkedIn y escribir a Neeraj Singh: duración, tarifa y días en oficina.",
@@ -87,5 +90,5 @@
  ],
  "tipo": "Contrato",
  "ubicacion": "Toronto, ON (híbrido)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }

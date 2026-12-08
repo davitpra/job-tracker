@@ -60,14 +60,17 @@
  "cvAdaptada": "No",
  "empresa": "Thumbtack",
  "encaje": "Muy alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4498272527",
  "linkedinId": "4498272527",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Modalidad no indicada"
+ ],
  "n": 199,
- "notas": "2026-12-04: run diario. Equipo Business Applications (plataforma interna para trabajo con IA). También salió en Victoria (4498271584, 56 solicitantes).",
+ "notas": "2026-12-04: run diario. Equipo Business Applications (plataforma interna para trabajo con IA). También salió en Victoria (4498271584, 56 solicitantes).\n2026-12-08: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar del 3 y 4 dic.",
  "periodo": "año",
  "porQue": "Pide 3+ años, React/TypeScript fuerte con estado complejo e interfaces densas en datos, y criterio de producto con sistemas no deterministas: vistas de operaciones (Kruger) y reportes (Idukay), pipeline de IA en producción con fallas y reintentos (Claw & Soul), herramientas internas con usuarios no técnicos (Greenhouse).",
  "prioridad": 1,
@@ -94,5 +97,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (modalidad no indicada; también Victoria, BC)",
- "updatedAt": "2026-12-04T14:45:00Z"
+ "updatedAt": "2026-12-08T15:15:00Z"
 }
