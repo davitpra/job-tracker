@@ -1,0 +1,39 @@
+{
+ "anios": "No indica",
+ "busqueda": "backend",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "TD",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499442911",
+ "linkedinId": "4499442911",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 261,
+ "notas": "2026-12-08: run diario. El puesto migra código de Node.js a Spring Boot.",
+ "periodo": "año",
+ "publicada": "2026-12-07",
+ "puesto": "Software Engineer II - Java/NodeJS API Developer",
+ "salMax": 115200,
+ "salMin": 81600,
+ "salario": "CA$81,600–115,200/año",
+ "solicitantes": "26",
+ "stack": "Java/Spring Boot y Node.js; migrar código de Node a Spring Boot; Kafka/MQ; Oracle/DB2; Azure; Dynatrace",
+ "techDes": [],
+ "techReq": [
+  "Java",
+  "Node.js",
+  "Kafka / colas",
+  "REST APIs",
+  "SQL",
+  "Azure",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

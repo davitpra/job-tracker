@@ -1,0 +1,39 @@
+{
+ "anios": "4+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "RBC",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499431793",
+ "linkedinId": "4499431793",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Python como núcleo",
+  "Senior o 5+ años"
+ ],
+ "n": 270,
+ "notas": "2026-12-08: run diario. ID nuevo, pero el texto dice publicado el 2026-06-12 (republicado).",
+ "publicada": "2026-12-07",
+ "puesto": "Senior Full Stack Developer (Advanced Observability)",
+ "salario": "",
+ "solicitantes": "44",
+ "stack": "React/TypeScript en el front; backend en Python con PostgreSQL; ML/IA; observabilidad de ciberseguridad",
+ "techDes": [
+  "Databricks",
+  "n8n"
+ ],
+ "techReq": [
+  "React",
+  "TypeScript",
+  "HTML / CSS",
+  "Python",
+  "PostgreSQL",
+  "CI/CD",
+  "Machine learning"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (16 York St)",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

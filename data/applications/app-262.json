@@ -1,0 +1,36 @@
+{
+ "anios": "7+",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "CIBC",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499295471",
+ "linkedinId": "4499295471",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 262,
+ "notas": "2026-12-08: run diario.",
+ "publicada": "2026-12-07",
+ "puesto": "Sr. Consultant, Full Stack Developer",
+ "salario": "",
+ "solicitantes": "43",
+ "stack": "Java/Spring Boot, Angular, OpenShift, GitHub Actions; préstamos",
+ "techDes": [
+  "Kubernetes",
+  "Azure"
+ ],
+ "techReq": [
+  "Java",
+  "Angular",
+  "REST APIs",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (81 Bay)",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

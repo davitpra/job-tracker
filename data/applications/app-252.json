@@ -1,0 +1,40 @@
+{
+ "anios": "No indica (Senior)",
+ "busqueda": "backend",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Robertson & Company (cliente público)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4474616840",
+ "linkedinId": "4474616840",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 252,
+ "notas": "2026-12-08: run diario. Dos avisos del mismo puesto (4474616840 y 4474627472). El texto menciona MFIPPA y objetivos de toda la ciudad: el cliente parece municipal, aunque el aviso dice institución financiera.",
+ "periodo": "hora",
+ "publicada": "2026-12-08",
+ "puesto": "Software Developer - Full Stack – Senior (contrato)",
+ "salMin": 80,
+ "salario": "Desde CA$80/hora",
+ "solicitantes": "<25",
+ "stack": "MuleSoft, Apache Camel, Java empresarial, OpenShift/Kubernetes, AWS; integraciones empresariales (CRM, ERP)",
+ "techDes": [
+  "AWS"
+ ],
+ "techReq": [
+  "Java",
+  "MuleSoft",
+  "Kubernetes",
+  "REST APIs",
+  "SQL"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

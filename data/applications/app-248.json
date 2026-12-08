@@ -1,0 +1,99 @@
+{
+ "anios": "6+",
+ "brechas": "Piden 6+ años (aceptan capacidad senior equivalente); en empresa 3,8 → ❌, tope Medio y prioridad −1. AWS (ECS/Fargate, IAM, redes) 🟡: Docker y Kubernetes, sin AWS en el CV. C#/.NET preferido. Modalidad no indicada; LinkedIn lo marca como contrato pero el texto no lo dice.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por 6+ años",
+  "filtro": "Dudoso: Ontario, modalidad no indicada",
+  "max": 14,
+  "pct": 79,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contrato",
+     "v": 1
+    },
+    {
+     "t": "6+ años",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "6+ años en backend de producción (o capacidad senior equivalente)"
+   },
+   {
+    "e": "TypeScript",
+    "n": 2,
+    "r": "C#/.NET o un lenguaje tipado equivalente"
+   },
+   {
+    "e": "PostgreSQL con Drizzle/Prisma y RLS",
+    "n": 2,
+    "r": "PostgreSQL: esquemas, tuning y migraciones seguras"
+   },
+   {
+    "e": "Docker, Kubernetes; sin AWS en el CV",
+    "n": 1,
+    "r": "Infraestructura cloud (AWS ECS/Fargate, redes, IAM)"
+   },
+   {
+    "e": "Shopify GraphQL, SRI",
+    "n": 2,
+    "r": "Integraciones con APIs de terceros"
+   },
+   {
+    "e": "Kruger",
+    "n": 2,
+    "r": "Soporte de aplicaciones en producción"
+   },
+   {
+    "e": "H&S, RR. HH. y gerencia de Horizon Place",
+    "n": 2,
+    "r": "Explicar hallazgos a público no técnico"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "bolt",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499442134",
+ "linkedinId": "4499442134",
+ "modalidad": "",
+ "n": 248,
+ "notas": "2026-12-08: run diario. Insurtech con 35+ mercados.",
+ "porQue": "Integraciones con terceros (Shopify GraphQL, servicios del SRI con manejo de errores); PostgreSQL con migraciones y RLS; soporte de producción en Kruger; prompts y pipelines de IA en Claw & Soul; aceptan un lenguaje tipado equivalente a C#.",
+ "prioridad": 2,
+ "proximoPaso": "Preguntar la modalidad y el tipo de contrato; si es remoto, aplicar.",
+ "publicada": "2026-12-07",
+ "puesto": "Solutions Engineer",
+ "salario": "",
+ "solicitantes": "55",
+ "stack": "Backend de integraciones (APIs REST, archivos, webhooks) para protección de dispositivos; C#/.NET preferido o lenguaje tipado; PostgreSQL; AWS (ECS/Fargate, IAM); soporte de producción; reclamos con IA (prompts, guardrails, RAG)",
+ "techDes": [
+  "C# / .NET",
+  "AWS CDK",
+  "React",
+  "TypeScript",
+  "IA / LLM"
+ ],
+ "techReq": [
+  "PostgreSQL",
+  "AWS",
+  "Docker",
+  "REST APIs"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Ontario, Canadá (modalidad no indicada)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

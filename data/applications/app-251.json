@@ -1,0 +1,84 @@
+{
+ "anios": "5+",
+ "brechas": "Mínimo 5 años; en empresa 3,8 → ❌, tope Medio y prioridad −1. Sistemas de biblioteca (Alma, FOLIO) no figuran. Fuera de Ontario solo vale remoto y el aviso no dice modalidad. Plazo fijo hasta el 31-12-2027.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por 5+ años",
+  "filtro": "Dudoso: Vancouver (fuera de Ontario solo remoto), modalidad no indicada",
+  "max": 6,
+  "pct": 50,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contrato",
+     "v": 1
+    },
+    {
+     "t": "5+ años",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 3,
+  "requisitos": [
+   {
+    "e": "Diploma en desarrollo web",
+    "n": 1,
+    "r": "Título en una disciplina relevante"
+   },
+   {
+    "e": "Greenhouse, Horizon Place, Kruger",
+    "n": 2,
+    "r": "Conocimiento de aplicaciones y requisitos de negocio"
+   },
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "Mínimo 5 años de experiencia relacionada"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "The University of British Columbia",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499444201",
+ "linkedinId": "4499444201",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 251,
+ "notas": "2026-12-08: run diario.",
+ "periodo": "mes",
+ "porQue": "Encaja con la mudanza a BC: apps e integraciones con APIs, PostgreSQL/MySQL, auth e identidad, y desarrollo asistido por IA (Claude Code); Node.js y JavaScript entre los lenguajes aceptados.",
+ "prioridad": 2,
+ "proximoPaso": "Ver la modalidad en la web de UBC (cierra el 20-12-2026); aplicar solo si acepta remoto o si la mudanza a BC ya tiene fecha.",
+ "publicada": "2026-12-07",
+ "puesto": "Programmer Analyst II (plazo fijo, 1 año)",
+ "salMax": 13202.5,
+ "salMin": 8810.92,
+ "salario": "CA$8,810.92–13,202.50/mes",
+ "solicitantes": "39",
+ "stack": "Sistemas de biblioteca (Alma/FOLIO, discovery, repositorios), APIs e integraciones, SSO (SAML, OAuth2, OIDC, LDAP), Python/JS/Node.js/PHP, PostgreSQL/MySQL, Docker, AWS; desarrollo asistido por IA",
+ "techDes": [
+  "Python",
+  "JavaScript",
+  "Node.js",
+  "PHP",
+  "REST APIs",
+  "PostgreSQL",
+  "MySQL",
+  "OAuth / OIDC",
+  "Docker",
+  "Kubernetes",
+  "AWS"
+ ],
+ "techReq": [],
+ "tipo": "Contrato",
+ "ubicacion": "Vancouver, BC (modalidad no indicada)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

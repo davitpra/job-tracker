@@ -1,0 +1,83 @@
+{
+ "anios": "~5",
+ "brechas": "Título Senior y ~5 años → ❌, tope Medio y prioridad −1. Sistemas distribuidos con grandes volúmenes de datos 🟡. Sin dato de modalidad: Coveo contrata remoto, pero el aviso es de Montreal. app-217 (Coveo FDE) también está en Evaluar.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior",
+  "filtro": "Dudoso: Montreal, no dice si es remoto",
+  "max": 8,
+  "pct": 62,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 5,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "~5 años en backend y frontend"
+   },
+   {
+    "e": "Urbano (5.000+ envíos/día); sin sistemas distribuidos grandes",
+    "n": 1,
+    "r": "Apps complejas y escalables o sistemas distribuidos en la nube"
+   },
+   {
+    "e": "Node/NestJS + React/TypeScript",
+    "n": 2,
+    "r": "Backend en Java, Go o comparable + frontend moderno"
+   },
+   {
+    "e": "Kruger, Greenhouse",
+    "n": 2,
+    "r": "Resolución de problemas y colaboración"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Coveo",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4496491157",
+ "linkedinId": "4496491157",
+ "modalidad": "",
+ "n": 250,
+ "notas": "2026-12-08: run diario. En octubre salió \"Coveo Launch\" (tracker anterior).",
+ "porQue": "Shopify a fondo (GraphQL, headless, metaobjects y metafields en Claw & Soul y ClawPuzzle), y el equipo mantiene el conector de Shopify; backend en Node/NestJS (lenguaje comparable) y frontend React/TypeScript.",
+ "prioridad": 2,
+ "proximoPaso": "Confirmar si acepta remoto desde Ontario; si sí, aplicar en la web de Coveo y escribir a alguien del equipo Launch.",
+ "publicada": "2026-12-07",
+ "puesto": "Senior Full Stack Developer, Launch",
+ "salario": "",
+ "solicitantes": "47",
+ "stack": "Ingesta de catálogos de productos: servicios y APIs en Java/Go o similar y frontend moderno (React/TypeScript); conector de Shopify, Data Health; AWS y Kubernetes",
+ "techDes": [
+  "Java",
+  "Go",
+  "React",
+  "TypeScript",
+  "AWS",
+  "Kubernetes",
+  "Shopify"
+ ],
+ "techReq": [
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Gran Montreal (Coveo ofrece presencial, híbrido y remoto; el aviso no dice cuál)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

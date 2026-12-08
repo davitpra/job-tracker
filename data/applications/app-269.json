@@ -1,0 +1,40 @@
+{
+ "anios": "10+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Scotiabank (Global Wealth Engineering)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498484893",
+ "linkedinId": "4498484893",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 269,
+ "notas": "2026-12-08: run diario. 10+ años.",
+ "publicada": "2026-12-07",
+ "puesto": "Senior Full Stack Engineer",
+ "salario": "",
+ "solicitantes": "41",
+ "stack": "React/Next.js, Node.js y Java/Spring Boot, Camunda/PEGA, Kafka, GCP y Azure; liderazgo técnico",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "Next.js",
+  "Node.js",
+  "Java",
+  "Kafka / colas",
+  "GCP",
+  "Azure",
+  "Terraform",
+  "Redis",
+  "PostgreSQL",
+  "MongoDB"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

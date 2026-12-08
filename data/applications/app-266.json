@@ -1,0 +1,39 @@
+{
+ "anios": "No indica",
+ "busqueda": "backend",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Quantum World Technologies",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499265624",
+ "linkedinId": "4499265624",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Python como núcleo",
+  "Otra brecha técnica"
+ ],
+ "n": 266,
+ "notas": "2026-12-08: run diario.",
+ "publicada": "2026-12-07",
+ "puesto": "AI Engineer (contrato)",
+ "salario": "",
+ "solicitantes": "106",
+ "stack": "LLMs y fine-tuning, LangChain/LlamaIndex, Bedrock, RAG/grafos, bases vectoriales y de grafos, Airflow, AWS amplio, Terraform; Python (NumPy, Pandas) + Next.js/React/TS",
+ "techDes": [],
+ "techReq": [
+  "Python",
+  "IA / LLM",
+  "RAG",
+  "LangChain",
+  "AWS",
+  "Terraform",
+  "Docker",
+  "Next.js",
+  "React",
+  "TypeScript"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

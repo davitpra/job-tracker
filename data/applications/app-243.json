@@ -1,0 +1,92 @@
+{
+ "anios": "No indica",
+ "brechas": "200+ solicitantes (pasa la excepción: Muy alto y publicada hoy) → prioridad −1 y escribir hoy a alguien del equipo. Publicar paquetes versionados con ESM y semver 🟡. Vue 3 no figura (aceptan React). Incluye guardia Tier 2.",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 16,
+  "pct": 94,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "base": 1,
+   "final": 2
+  },
+  "pts": 15,
+  "requisitos": [
+   {
+    "e": "NestJS en Kruger, Greenhouse y Claw & Soul",
+    "n": 2,
+    "r": "TypeScript en front y back, servicios Node.js"
+   },
+   {
+    "e": "Monorepos con pnpm; sin publicar paquetes",
+    "n": 1,
+    "r": "Build y empaquetado: monorepos, ESM, dependencias"
+   },
+   {
+    "e": "React",
+    "n": 2,
+    "r": "Vue 3 o frontend por componentes"
+   },
+   {
+    "e": "APIs REST y GraphQL",
+    "n": 2,
+    "r": "Diseñar APIs que usan otros"
+   },
+   {
+    "e": "Next.js SSR/SSG; PWA con Service Workers",
+    "n": 2,
+    "r": "Código que corre en Node y en el navegador"
+   },
+   {
+    "e": "RLS, audit logs; Lighthouse 45→90",
+    "n": 2,
+    "r": "Seguridad (credenciales) y performance"
+   },
+   {
+    "e": "ADRs",
+    "n": 2,
+    "r": "Comunicación escrita y asíncrona"
+   },
+   {
+    "e": "2 años independiente; Delphi remoto",
+    "n": 2,
+    "r": "Automotivación en una organización remota"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "GitLab",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4482431799",
+ "linkedinId": "4482431799",
+ "modalidad": "Remoto",
+ "n": 243,
+ "notas": "2026-12-08: run diario. Jobgether republica la misma oferta (4496863701, <25 solicitantes).",
+ "porQue": "TypeScript en front y back con Node.js (NestJS en Kruger, Greenhouse y Claw & Soul); APIs que usan otros; código que corre en servidor y navegador (Next.js SSR/SSG, PWA offline con Service Workers); monorepos con pnpm (unió dos repos en ClawPuzzle); seguridad con RLS y audit logs encadenados.",
+ "prioridad": 2,
+ "proximoPaso": "Aplicar hoy en la web de GitLab y escribir el mismo día a alguien del equipo Duo Client SDK.",
+ "publicada": "2026-12-08",
+ "puesto": "Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK",
+ "salario": "",
+ "solicitantes": "200+",
+ "stack": "TypeScript en front y back; SDK en Node.js con paquetes versionados (ESM, monorepo); Vue 3 en Duo Chat web; APIs públicas, semver, manejo de credenciales; guardia Tier 2",
+ "techDes": [],
+ "techReq": [
+  "TypeScript",
+  "Node.js",
+  "Vue",
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto global (Canadá)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

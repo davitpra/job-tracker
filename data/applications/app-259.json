@@ -1,0 +1,36 @@
+{
+ "anios": "2–5",
+ "busqueda": "backend",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Warner Music Group",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4480181632",
+ "linkedinId": "4480181632",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "200+ solicitantes"
+ ],
+ "n": 259,
+ "notas": "2026-12-08: run diario.",
+ "periodo": "año",
+ "publicada": "2026-12-07",
+ "puesto": "Software Engineer, Global Licensing",
+ "salMax": 130000,
+ "salMin": 80000,
+ "salario": "CA$80,000–130,000/año",
+ "solicitantes": "200+",
+ "stack": "Java full stack; derechos, contratos y regalías de música",
+ "techDes": [
+  "AWS"
+ ],
+ "techReq": [
+  "Java"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Ontario, Canadá",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

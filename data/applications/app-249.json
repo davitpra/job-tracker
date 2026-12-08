@@ -1,0 +1,99 @@
+{
+ "anios": "3–6",
+ "brechas": "Título Senior → tope Medio y prioridad −1. Piden título B.E./B.Tech en CS 🟡 (diploma). Modalidad no indicada (oficina en Toronto).",
+ "busqueda": "contratos",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior",
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 14,
+  "pct": 93,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 13,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "3–6 años construyendo UI"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "JavaScript o TypeScript, HTML5 y CSS3"
+   },
+   {
+    "e": "React",
+    "n": 2,
+    "r": "Vue.js o React"
+   },
+   {
+    "e": "APIs REST; integraciones con Shopify",
+    "n": 2,
+    "r": "REST y webhooks"
+   },
+   {
+    "e": "Jest, Cypress",
+    "n": 2,
+    "r": "Testing (Jest, Cypress, etc.)"
+   },
+   {
+    "e": "Vite, webpack",
+    "n": 2,
+    "r": "Compilación, empaquetado y distribución de UI"
+   },
+   {
+    "e": "Diploma Fanshawe",
+    "n": 1,
+    "r": "B.E./B.Tech en CS"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Netomi",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499828291",
+ "linkedinId": "4499828291",
+ "modalidad": "",
+ "n": 249,
+ "notas": "2026-12-08: run diario. Respaldada por Y Combinator.",
+ "porQue": "Piden 3–6 años construyendo UI (cumple el mínimo); React y TypeScript; APIs REST e integraciones; Jest y Cypress; Vite y webpack; Node.js como backend (NestJS).",
+ "prioridad": 2,
+ "proximoPaso": "Confirmar la modalidad; si es remoto o híbrido en Toronto, aplicar en la web de Netomi.",
+ "publicada": "2026-12-08",
+ "puesto": "Senior Frontend Developer",
+ "salario": "",
+ "solicitantes": "36",
+ "stack": "UI de una plataforma B2B SaaS de agentes de IA para CX: JavaScript/TypeScript, React o Vue, HTML/CSS; REST y webhooks; Jest/Cypress; build y empaquetado; Node.js deseable",
+ "techDes": [
+  "Node.js"
+ ],
+ "techReq": [
+  "JavaScript",
+  "TypeScript",
+  "HTML / CSS",
+  "React",
+  "Vue",
+  "REST APIs",
+  "Jest",
+  "Cypress"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (modalidad no indicada)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

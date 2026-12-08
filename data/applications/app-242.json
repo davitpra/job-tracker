@@ -1,0 +1,98 @@
+{
+ "anios": "No indica",
+ "brechas": "200+ solicitantes (pasa la excepción: Muy alto y publicada hoy) → prioridad −1 y escribir hoy a alguien del equipo. Playwright 🟡 (usa Cypress). WebRTC no figura (deseable).",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 14,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "base": 1,
+   "final": 2
+  },
+  "pts": 14,
+  "requisitos": [
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "React y TypeScript"
+   },
+   {
+    "e": "Shopify GraphQL; modelos de datos en Kruger y Greenhouse",
+    "n": 2,
+    "r": "Flujo de datos backend→frontend: GraphQL, esquemas, diseño de BD"
+   },
+   {
+    "e": "Jest, Cypress, integración en CI",
+    "n": 2,
+    "r": "Escribe sus propios tests (Playwright), unitarios e integración"
+   },
+   {
+    "e": "Lighthouse 45→90 y WCAG en Delphi",
+    "n": 2,
+    "r": "Algo de performance web, observabilidad y accesibilidad"
+   },
+   {
+    "e": "Productos propios end to end",
+    "n": 2,
+    "r": "Ownership y comunicación"
+   },
+   {
+    "e": "Delphi remoto; 2 años independiente",
+    "n": 2,
+    "r": "Proactivo en un equipo 100 % remoto"
+   },
+   {
+    "e": "Claude Code y Codex",
+    "n": 2,
+    "r": "Usa IA a fondo en el día a día"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Quo",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498888122",
+ "linkedinId": "4498888122",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 242,
+ "notas": "2026-12-08: run diario.",
+ "periodo": "año",
+ "porQue": "React y TypeScript en todo el CV; GraphQL con Shopify y modelos de datos en Kruger y Greenhouse; tests de integración en CI y E2E con Cypress; performance (Lighthouse 45→90) y WCAG en Delphi; tiempo real con Socket.IO en Horizon Place; agentes de código a diario.",
+ "prioridad": 2,
+ "proximoPaso": "Aplicar hoy en la web de Quo y escribir el mismo día a un ingeniero o recruiter del squad Communication.",
+ "publicada": "2026-12-08",
+ "puesto": "Frontend Engineer",
+ "salMax": 183000,
+ "salMin": 156000,
+ "salario": "CA$156,000–183,000/año + equity",
+ "solicitantes": "200+",
+ "stack": "SPA en React + TypeScript con GraphQL; monorepo pnpm/Turborepo; Storybook, Vanilla Extract, React Aria; Vitest y Playwright; WebSockets y WebRTC para llamadas y mensajes",
+ "techDes": [
+  "WebSockets",
+  "WebRTC",
+  "CI/CD",
+  "Storybook",
+  "Vitest",
+  "IA / LLM"
+ ],
+ "techReq": [
+  "React",
+  "TypeScript",
+  "GraphQL",
+  "Playwright"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto (Ontario, Canadá)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

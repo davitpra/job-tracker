@@ -1,0 +1,45 @@
+{
+ "anios": "No indica (Senior)",
+ "busqueda": "backend",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "AutoTrader.ca (CMS)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4419077158",
+ "linkedinId": "4419077158",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 267,
+ "notas": "2026-12-08: run diario. El mismo equipo publicó Senior SE, CMS (Auto Repossession & Remarketing) (4419079025).",
+ "periodo": "año",
+ "publicada": "2026-12-07",
+ "puesto": "Senior Software Engineer, CMS (Modernization of Registry)",
+ "salMax": 190000,
+ "salMin": 140000,
+ "salario": "CA$140,000–190,000/año",
+ "solicitantes": "34",
+ "stack": ".NET/C#, Angular, TypeScript, AWS, SQL Server; modernización del registro de gravámenes",
+ "techDes": [
+  "Docker",
+  "Terraform",
+  "Kubernetes",
+  "Playwright",
+  "Cypress"
+ ],
+ "techReq": [
+  "C# / .NET",
+  "AWS",
+  "Angular",
+  "TypeScript",
+  "REST APIs",
+  "SQL"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

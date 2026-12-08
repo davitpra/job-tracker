@@ -1,0 +1,37 @@
+{
+ "anios": "10+",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "A.T. Consulting (Gobierno de Ontario)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498662303",
+ "linkedinId": "4498662303",
+ "modalidad": "Presencial",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años",
+  "Híbrido o presencial"
+ ],
+ "n": 258,
+ "notas": "2026-12-08: run diario. El mismo RQ lo publicaron S M Software (4499483707) y CCI (4499836858). Cierra el 09-12-2026.",
+ "publicada": "2026-12-07",
+ "puesto": "RQ11996 - Software Developer - Senior",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "Java/JEE, Spring, AKS; Power Automate RPA, Power Apps, AI Builder; React/Angular",
+ "techDes": [],
+ "techReq": [
+  "Java",
+  "Docker",
+  "Kubernetes",
+  "Azure",
+  "Power Automate",
+  "React",
+  "Angular"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON (222 Jarvis St.)",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

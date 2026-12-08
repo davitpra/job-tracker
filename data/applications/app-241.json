@@ -1,0 +1,110 @@
+{
+ "anios": "4–6",
+ "brechas": "Piden 4–6 años; en empresa 3,8 → 🟡. Visualización de datos con librerías (ECharts, D3, Recharts) 🟡: hizo reportes y vistas de cobros sin librería de gráficos en el CV. Embeds en sitios de terceros (deseable) no figura.",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 18,
+  "pct": 89,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 16,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa (piden 4)",
+    "n": 1,
+    "r": "4–6 años con React en producción"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "TypeScript a diario, incluido tipar datos en runtime"
+   },
+   {
+    "e": "Delphi (SSR/SSG), ClawPuzzle, Claw & Soul",
+    "n": 2,
+    "r": "Next.js App Router o framework con SSR"
+   },
+   {
+    "e": "Urbano en Kruger; migración en Delphi",
+    "n": 2,
+    "r": "Codebase grande con historia"
+   },
+   {
+    "e": "Tailwind, Sass",
+    "n": 2,
+    "r": "CSS a escala (Tailwind o CSS-in-JS) con tokens o temas"
+   },
+   {
+    "e": "WCAG en Delphi",
+    "n": 2,
+    "r": "UI accesible (teclado, ARIA, WCAG)"
+   },
+   {
+    "e": "Reportes en Idukay y vistas de cobros en Kruger, sin librería de gráficos",
+    "n": 1,
+    "r": "Visualización de datos (ECharts, D3, Recharts)"
+   },
+   {
+    "e": "Jest, Cypress, integración en CI",
+    "n": 2,
+    "r": "Tests junto con las features"
+   },
+   {
+    "e": "ADRs; 2 años independiente",
+    "n": 2,
+    "r": "Comunicación escrita y trabajo sin supervisión"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Knotch",
+ "encaje": "Alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499857693",
+ "linkedinId": "4499857693",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 241,
+ "notas": "2026-12-08: run diario. Knotch ya había salido en octubre (Sr FE remoto, tracker anterior).",
+ "periodo": "año",
+ "porQue": "React, TypeScript y Next.js son su núcleo (migración a Next.js SSR/SSG en Delphi; ClawPuzzle y Claw & Soul); Tailwind, WCAG y Lighthouse 45→90 en Delphi; trabajo autónomo documentado con ADRs; Claude Code y Codex a diario.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar hoy en la web de Knotch; en el CV, poner primero Next.js App Router, TypeScript y accesibilidad.",
+ "publicada": "2026-12-08",
+ "puesto": "Front End Engineer",
+ "salMax": 160000,
+ "salMin": 135000,
+ "salario": "CA$135,000–160,000/año",
+ "solicitantes": "<25",
+ "stack": "Next.js App Router y TypeScript (UI generada por IA en streaming), React + Redux + GraphQL + styled-components, visualización de datos, theming multi-tenant, embeds en sitios de clientes",
+ "techDes": [
+  "Redux",
+  "GraphQL",
+  "Zod",
+  "Turborepo",
+  "WebSockets"
+ ],
+ "techReq": [
+  "React",
+  "TypeScript",
+  "Next.js",
+  "Tailwind",
+  "HTML / CSS",
+  "Jest",
+  "Visualización de datos"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá (EST preferido; vía employer of record)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

@@ -1,0 +1,39 @@
+{
+ "anios": "5–8",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Manulife",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4490949739",
+ "linkedinId": "4490949739",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 268,
+ "notas": "2026-12-08: run diario.",
+ "periodo": "año",
+ "publicada": "2026-12-08",
+ "puesto": "Senior Full-Stack Software Engineer (Wealth & Asset Management)",
+ "salMax": 163000,
+ "salMin": 113000,
+ "salario": "CA$113,000–163,000/año",
+ "solicitantes": "114",
+ "stack": "Java/Spring Boot, React, AKS, Databricks, SQL Server; riesgo de crédito e inversiones",
+ "techDes": [],
+ "techReq": [
+  "Java",
+  "React",
+  "Kubernetes",
+  "SQL",
+  "Azure",
+  "Microservicios"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (250 Bloor St E)",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

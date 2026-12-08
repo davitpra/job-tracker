@@ -1,0 +1,90 @@
+{
+ "anios": "No indica",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 16,
+  "pct": 75,
+  "prioridad": {
+   "ajustes": [],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 12,
+  "requisitos": [
+   {
+    "e": "Apps web; sin Ruby",
+    "n": 1,
+    "r": "Apps web a escala y Ruby on Rails"
+   },
+   {
+    "e": "Varios stacks y dominios",
+    "n": 2,
+    "r": "Aprender tecnologías nuevas rápido"
+   },
+   {
+    "e": "Mentoría; sin SaaS grande",
+    "n": 1,
+    "r": "Mentoría en Agile con SaaS grandes"
+   },
+   {
+    "e": "PostgreSQL; sin tuning a escala en el CV",
+    "n": 1,
+    "r": "Optimización de bases de datos"
+   },
+   {
+    "e": "Urbano (5.000+ envíos/día)",
+    "n": 1,
+    "r": "Sistemas de gran escala"
+   },
+   {
+    "e": "Claude Code y Codex",
+    "n": 2,
+    "r": "Interés en mejorar el oficio con IA"
+   },
+   {
+    "e": "davitprado.com; productos propios",
+    "n": 2,
+    "r": "Portafolio de proyectos"
+   },
+   {
+    "e": "Clientes y stakeholders",
+    "n": 2,
+    "r": "Comunicación"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Clio",
+ "encaje": "Medio",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4437940223",
+ "linkedinId": "4437940223",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "200+ solicitantes",
+  "Otro stack como núcleo"
+ ],
+ "n": 260,
+ "notas": "2026-12-08: run diario. ID viejo (republicado).",
+ "periodo": "año",
+ "publicada": "2026-12-08",
+ "puesto": "Software Developer (Toronto)",
+ "salMax": 151500,
+ "salMin": 112000,
+ "salario": "CA$112,000–151,500/año",
+ "solicitantes": "200+",
+ "stack": "Ruby on Rails (enseñan Ruby al entrar); SaaS legal con IA",
+ "techDes": [
+  "SQL"
+ ],
+ "techReq": [
+  "Ruby / Rails"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (2 días)",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

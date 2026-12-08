@@ -1,0 +1,125 @@
+{
+ "anios": "5+",
+ "brechas": "Piden 5+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. Java/Spring Boot 🟡 (comparte el backend con Node). Kafka 🟡 (colas con BullMQ); GCP/Azure y Splunk/Dynatrace ❌. Modalidad no indicada.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por 5+ años",
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 24,
+  "pct": 54,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "5+ años",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 3
+  },
+  "pts": 13,
+  "requisitos": [
+   {
+    "e": "Diploma Fanshawe",
+    "n": 1,
+    "r": "Título en CS o Ingeniería"
+   },
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años full stack"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "Front: React, Next.js, Redux, Webpack, TypeScript"
+   },
+   {
+    "e": "Node/NestJS; sin Java",
+    "n": 1,
+    "r": "Back: Node.js y Java/Spring Boot"
+   },
+   {
+    "e": "Servicios NestJS; modular monolith",
+    "n": 1,
+    "r": "Microservicios y BFF"
+   },
+   {
+    "e": "Colas con BullMQ y pg-boss",
+    "n": 1,
+    "r": "Kafka o Google Pub/Sub"
+   },
+   {
+    "e": "No figuran",
+    "n": 0,
+    "r": "GCP y Azure"
+   },
+   {
+    "e": "Docker, Kubernetes, CI/CD; sin Terraform",
+    "n": 1,
+    "r": "CI/CD, Docker, Kubernetes, Terraform"
+   },
+   {
+    "e": "Auth, RLS",
+    "n": 2,
+    "r": "Seguridad (OAuth2, JWT, TLS)"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "Observabilidad (Splunk, Dynatrace)"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "PostgreSQL y MongoDB"
+   },
+   {
+    "e": "Scrum",
+    "n": 2,
+    "r": "Agile"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Scotiabank (Global Wealth Engineering)",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498643806",
+ "linkedinId": "4498643806",
+ "modalidad": "",
+ "n": 246,
+ "notas": "2026-12-08: run diario. Mismo equipo que el Senior Full Stack Engineer (app-269, 10+ años, descartado).",
+ "porQue": "React, Next.js y TypeScript con Node.js (NestJS) y PostgreSQL/MongoDB son su núcleo; seguridad con auth y RLS; Agile.",
+ "prioridad": 3,
+ "proximoPaso": "Confirmar los días de oficina en la web de Scotiabank; aplicar solo si sobra tiempo.",
+ "publicada": "2026-12-07",
+ "puesto": "Full Stack Engineer",
+ "salario": "",
+ "solicitantes": "46",
+ "stack": "React, Next.js, Redux, TypeScript; Node.js y Java/Spring Boot (microservicios y BFF); Kafka/Pub-Sub; GCP y Azure; Terraform; Splunk/Dynatrace; PostgreSQL y MongoDB; onboarding de clientes de Wealth",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "Next.js",
+  "Redux",
+  "TypeScript",
+  "Node.js",
+  "Java",
+  "Microservicios",
+  "Kafka / colas",
+  "GCP",
+  "Azure",
+  "Docker",
+  "Kubernetes",
+  "Terraform",
+  "PostgreSQL",
+  "MongoDB"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (modalidad no indicada)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

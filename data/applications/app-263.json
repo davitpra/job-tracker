@@ -1,0 +1,40 @@
+{
+ "anios": "~3",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Canada's Drug Agency",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498493000",
+ "linkedinId": "4498493000",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Otro stack como núcleo"
+ ],
+ "n": 263,
+ "notas": "2026-12-08: run diario. Dos avisos (Ottawa 4498493000 y Toronto 4498488200, 128 solicitantes). Cierra el 21-12-2026.",
+ "periodo": "año",
+ "publicada": "2026-12-07",
+ "puesto": "Web Developer (12 meses)",
+ "salMax": 98250,
+ "salMin": 80390,
+ "salario": "CA$80,390–98,250/año",
+ "solicitantes": "87",
+ "stack": "Drupal 10+, PHP, Composer/Drush, Twig; búsqueda con IA; APIs REST",
+ "techDes": [
+  "Azure",
+  "Cloudflare"
+ ],
+ "techReq": [
+  "PHP",
+  "Drupal",
+  "REST APIs",
+  "CI/CD",
+  "IA / LLM"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Ottawa o Toronto, ON (2 días)",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

@@ -1,0 +1,33 @@
+{
+ "anios": "No indica (intermedio)",
+ "busqueda": "backend",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Softchoice",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497578867",
+ "linkedinId": "4497578867",
+ "modalidad": "",
+ "motivoDescarte": [
+  "200+ solicitantes",
+  "Falta información"
+ ],
+ "n": 265,
+ "notas": "2026-12-08: run diario. El aviso no lista requisitos, solo responsabilidades: no se puede confirmar un encaje Alto para la excepción de 200+.",
+ "publicada": "2026-12-07",
+ "puesto": "Software Engineer, AI",
+ "salario": "",
+ "solicitantes": "200+",
+ "stack": "Apps de IA en producción: LLMs, RAG, búsqueda semántica, agentes; APIs e integraciones; CI/CD, IaC, LLMOps",
+ "techDes": [],
+ "techReq": [
+  "IA / LLM",
+  "RAG",
+  "REST APIs",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "GTA (modalidad no indicada)",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

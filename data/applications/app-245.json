@@ -1,0 +1,132 @@
+{
+ "anios": "7+",
+ "brechas": "Piden 7+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. Python fuerte 🟡 (básico). Microsoft Foundry y frameworks de ML ❌. RAG, embeddings, pgvector y evals 🟡. Gobierno de costos y tokens ❌. Salario bajo para el nivel.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por 7+ años",
+  "max": 26,
+  "pct": 50,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "7+ años",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 3
+  },
+  "pts": 13,
+  "requisitos": [
+   {
+    "e": "Diploma Fanshawe",
+    "n": 1,
+    "r": "Título en CS o afín (o equivalente)"
+   },
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "7+ años, con entregas de IA o automatización"
+   },
+   {
+    "e": "TS/Node núcleo; Python básico",
+    "n": 1,
+    "r": "Python y TypeScript/Node.js, tests, APIs y SQL"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "Microsoft Foundry"
+   },
+   {
+    "e": "Integra APIs de modelos (fal.ai, visión); Claude como agente de código",
+    "n": 1,
+    "r": "Claude Messages API: tool use, salidas estructuradas, caché"
+   },
+   {
+    "e": "Prompting dinámico y visión en Claw & Soul; sin RAG en producción",
+    "n": 1,
+    "r": "LLM APIs, embeddings, RAG, agentes, MCP y evals"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "Comparar modelos y gobernar costos y tokens"
+   },
+   {
+    "e": "No figuran",
+    "n": 0,
+    "r": "Frameworks de ML/IA (PyTorch, LangChain, Semantic Kernel)"
+   },
+   {
+    "e": "Docker, Kubernetes, CI/CD",
+    "n": 2,
+    "r": "Despliegue con contenedores, CI/CD y monitoreo"
+   },
+   {
+    "e": "RLS por sitio y audit logs encadenados (OHSA) en Greenhouse",
+    "n": 2,
+    "r": "Privacidad, seguridad y gobierno de datos"
+   },
+   {
+    "e": "ADRs, Scrum",
+    "n": 2,
+    "r": "Comunicación y trabajo en Agile"
+   },
+   {
+    "e": "Claude Code y Codex; OpenSpec",
+    "n": 2,
+    "r": "Desarrollo agéntico: instrucciones de repo, comandos, skills, hooks, spec-driven"
+   },
+   {
+    "e": "React/Next.js y PostgreSQL; sin pgvector",
+    "n": 1,
+    "r": "Full stack React/Next.js y PostgreSQL (pgvector)"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "SE Health",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499460163",
+ "linkedinId": "4499460163",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "n": 245,
+ "notas": "2026-12-08: run diario. Puesto nuevo.",
+ "periodo": "año",
+ "porQue": "Pide casi su forma de trabajar: agentes de código (Claude Code, Codex), archivos de instrucciones, specs antes del código (OpenSpec) y tests en CI; full stack con React/Next.js y PostgreSQL con RLS y audit trails inmutables (Greenhouse); pipelines de IA en producción (Claw & Soul).",
+ "prioridad": 3,
+ "proximoPaso": "Aplicar si sobra tiempo; en el CV, destacar el flujo spec-driven con agentes y la seguridad de datos de Greenhouse.",
+ "publicada": "2026-12-07",
+ "puesto": "Applied AI Software Engineer",
+ "salMax": 108000,
+ "salMin": 87000,
+ "salario": "CA$87,000–108,000/año (compensación total objetivo)",
+ "solicitantes": "41",
+ "stack": "Python y TypeScript/Node.js; React/Next.js; RAG, agentes, MCP y evals; Microsoft Foundry y Claude API; PostgreSQL con pgvector y RLS; Claude Code, CLAUDE.md y desarrollo spec-driven",
+ "techDes": [
+  "LangChain"
+ ],
+ "techReq": [
+  "Python",
+  "TypeScript",
+  "Node.js",
+  "React",
+  "Next.js",
+  "PostgreSQL",
+  "IA / LLM",
+  "RAG",
+  "MCP",
+  "Azure",
+  "Docker",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Markham, ON (híbrido)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

@@ -1,0 +1,133 @@
+{
+ "anios": "5+",
+ "brechas": "Título Senior y 5+ años → ❌, tope Medio y prioridad −1. Contentful y Ninetailed 🟡 (Strapi). SQL Server 🟡 (PostgreSQL, MySQL). SOAP 🟡 (servicios XML del SRI). TFS/Jenkins 🟡. Modalidad no indicada. Salario bajo para Senior.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior y 5+ años",
+  "filtro": "Dudoso: Vaughan, modalidad no indicada",
+  "max": 26,
+  "pct": 77,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 3
+  },
+  "pts": 20,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años de desarrollo (3 en apps empresariales)"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "Fundamentos de JavaScript"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "React y Node.js"
+   },
+   {
+    "e": "Strapi",
+    "n": 1,
+    "r": "CMS (Contentful) y personalización (Ninetailed)"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "HTML y CSS"
+   },
+   {
+    "e": "Tailwind",
+    "n": 2,
+    "r": "CSS frameworks (Styled Components, Tailwind, Emotion)"
+   },
+   {
+    "e": "Material UI",
+    "n": 2,
+    "r": "Librerías de UI (MUI)"
+   },
+   {
+    "e": "REST; servicios XML del SRI",
+    "n": 1,
+    "r": "Servicios REST y SOAP"
+   },
+   {
+    "e": "PostgreSQL, MySQL",
+    "n": 1,
+    "r": "SQL en MS SQL Server"
+   },
+   {
+    "e": "Scrum en Delphi",
+    "n": 2,
+    "r": "Agile"
+   },
+   {
+    "e": "Presentación a la gerencia de Horizon Place",
+    "n": 2,
+    "r": "Explicar temas técnicos a no técnicos"
+   },
+   {
+    "e": "CI/CD con GitHub",
+    "n": 1,
+    "r": "DevOps (TFS, Jenkins, automatización de builds)"
+   },
+   {
+    "e": "Líder técnico en Kruger",
+    "n": 2,
+    "r": "Liderar discusiones técnicas"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "CAA Club Group",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4496486314",
+ "linkedinId": "4496486314",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 247,
+ "notas": "2026-12-08: run diario. El AI Developer de CAA volvió a salir (4496489242, 160 solicitantes); es el mismo de app-165, que se descartó por la modalidad.",
+ "periodo": "año",
+ "porQue": "React y Node.js con fundamentos sólidos de JavaScript; Tailwind y Material UI; CMS headless (Strapi); integración de APIs REST; liderazgo técnico del módulo de órdenes en Kruger.",
+ "prioridad": 3,
+ "proximoPaso": "Confirmar la modalidad en la web de CAA; aplicar solo si sobra tiempo.",
+ "publicada": "2026-12-07",
+ "puesto": "Senior React Developer",
+ "salMax": 101500,
+ "salMin": 59500,
+ "salario": "CA$59,500–101,500/año",
+ "solicitantes": "63",
+ "stack": "React y Node.js, JavaScript; Contentful y Ninetailed; Tailwind/Styled Components/Emotion, MUI; REST y SOAP; SQL Server; TFS/Jenkins; arquitectura y liderazgo técnico",
+ "techDes": [
+  "C# / .NET",
+  "Angular",
+  "Auth0"
+ ],
+ "techReq": [
+  "JavaScript",
+  "React",
+  "Node.js",
+  "HTML / CSS",
+  "Tailwind",
+  "Material UI",
+  "REST APIs",
+  "SQL",
+  "CI/CD",
+  "Contentful"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Vaughan, ON (GTA; modalidad no indicada)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

@@ -1,0 +1,93 @@
+{
+ "anios": "No indica",
+ "brechas": "Rol de GTM (herramientas para Ventas), no de producto. Sin experiencia con CRM ni sistemas de ventas (deseable, no requerido). El salario (CA$192–240K) sugiere nivel senior aunque el título no lo diga.",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 14,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 14,
+  "requisitos": [
+   {
+    "e": "Greenhouse (~30 usuarios), Horizon Place (60+ residentes)",
+    "n": 2,
+    "r": "Software o automatización que usan otros, con ownership después del lanzamiento"
+   },
+   {
+    "e": "PostgreSQL en Kruger, Greenhouse y Claw & Soul",
+    "n": 2,
+    "r": "SQL práctico (joins, agregaciones, datos faltantes)"
+   },
+   {
+    "e": "TypeScript/Node; BullMQ, Shopify GraphQL, servicios del SRI",
+    "n": 2,
+    "r": "APIs, automatización de flujos y Python o JavaScript"
+   },
+   {
+    "e": "Claude Code y Codex a diario, con specs y tests en CI",
+    "n": 2,
+    "r": "Dirigir agentes de código y revisar lo que generan"
+   },
+   {
+    "e": "Deploys propios (Railway, VPS); soporte de producción en Kruger",
+    "n": 2,
+    "r": "Operar sistemas en producción"
+   },
+   {
+    "e": "Cofundador técnico de Claw & Soul",
+    "n": 2,
+    "r": "Interés en el negocio y en resultados de ingresos"
+   },
+   {
+    "e": "ADRs; requisitos con H&S y RR. HH.",
+    "n": 2,
+    "r": "Comunicación clara y seguimiento"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Tailscale",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4496836075",
+ "linkedinId": "4496836075",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 240,
+ "notas": "2026-12-08: run diario. Distinto de app-117 (Software Engineer, Strategic Projects, descartado).",
+ "periodo": "año",
+ "porQue": "Construye herramientas que otros usan y las mantiene después del lanzamiento (Greenhouse con ~30 usuarios, Horizon Place); SQL con PostgreSQL; APIs y automatización en TypeScript/Node (pipelines con BullMQ, Shopify GraphQL); agentes de código a diario (Claude Code, Codex); cerca del negocio como cofundador técnico de Claw & Soul.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar hoy en la web de Tailscale; en el CV, destacar herramientas internas, automatización y operación en producción.",
+ "publicada": "2026-12-08",
+ "puesto": "GTM Engineer",
+ "salMax": 239860,
+ "salMin": 191620,
+ "salario": "CA$191,620–239,860/año",
+ "solicitantes": "42",
+ "stack": "Herramientas internas para Ventas: SQL, APIs, plataformas de automatización, Python o JavaScript; agentes de código; operar la plataforma (deploys, monitoreo, recuperación)",
+ "techDes": [
+  "Python",
+  "CRM"
+ ],
+ "techReq": [
+  "SQL",
+  "REST APIs",
+  "JavaScript"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

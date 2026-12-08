@@ -1,0 +1,99 @@
+{
+ "anios": "No indica (Senior)",
+ "brechas": "Título Senior → tope Medio y prioridad −1. Su stack es Ruby on Rails (no figura en el CV; dicen que pesa más la evidencia que el stack). Evals y guardrails de IA de cara al cliente 🟡. Proceso con take-home de 3 h.",
+ "busqueda": "nucleo",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior",
+  "max": 14,
+  "pct": 93,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 13,
+  "requisitos": [
+   {
+    "e": "Claw & Soul, Greenhouse, Horizon Place",
+    "n": 2,
+    "r": "Construyó algo end to end y respondió por el resultado"
+   },
+   {
+    "e": "NestJS + React en todo el CV",
+    "n": 2,
+    "r": "Oficio full stack fuerte (backend y frontend)"
+   },
+   {
+    "e": "Líder técnico en Kruger; mentoría",
+    "n": 2,
+    "r": "Eleva el nivel del equipo: mentoría y code reviews"
+   },
+   {
+    "e": "Agentes a diario; sin evals formales",
+    "n": 1,
+    "r": "Construye con IA a diario; IA de cara al cliente con grounding, evals y guardrails"
+   },
+   {
+    "e": "Detectó y resolvió problemas reales (Greenhouse, Horizon Place)",
+    "n": 2,
+    "r": "Mentalidad de producto"
+   },
+   {
+    "e": "2 años independiente con socios y usuarios",
+    "n": 2,
+    "r": "Colaboración con alta autonomía"
+   },
+   {
+    "e": "Cobros, contra entrega y conciliación en Kruger",
+    "n": 2,
+    "r": "Rigor financiero: ledgers, conciliación, pagos"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-08T12:45:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Jobber",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4496847927",
+ "linkedinId": "4496847927",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 244,
+ "notas": "2026-12-08: run diario. Salió en dos avisos (Kitchener 4496847927 y Edmonton 4496868348), la misma oferta.",
+ "periodo": "año",
+ "porQue": "Construyó productos de punta a punta y respondió por el resultado (Claw & Soul, Greenhouse, Horizon Place); full stack real; rigor financiero: cobros, contra entrega y conciliación en Kruger; agentes de código a diario con specs y tests; foco en el producto y el cliente.",
+ "prioridad": 2,
+ "proximoPaso": "Aplicar en la web de Jobber (remoto desde London); en el CV, destacar la conciliación de pagos de Kruger y los productos propios end to end.",
+ "publicada": "2026-12-08",
+ "puesto": "Senior Software Engineer, Payroll",
+ "salMax": 170100,
+ "salMin": 125800,
+ "salario": "CA$125,800–170,100/año",
+ "solicitantes": "<25",
+ "stack": "Ruby on Rails (monolito modular), GraphQL, React, React Native y TypeScript; nómina, ledgers y conciliación; agentes de código; IA de cara al cliente con grounding y evals",
+ "techDes": [
+  "Ruby / Rails",
+  "GraphQL",
+  "React",
+  "TypeScript",
+  "React Native"
+ ],
+ "techReq": [
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá (híbrido 1 día solo en Edmonton, Toronto, Vancouver o Kitchener-Waterloo)",
+ "updatedAt": "2026-12-08T12:45:00Z"
+}

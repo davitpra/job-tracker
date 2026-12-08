@@ -1,0 +1,36 @@
+{
+ "anios": "No indica",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "J&M Group",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499287493",
+ "linkedinId": "4499287493",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 257,
+ "notas": "2026-12-08: run diario. Millennium Software publicó el mismo texto (4498662083, presencial en Toronto, 12 meses).",
+ "publicada": "2026-12-07",
+ "puesto": "Full Stack Developer (contrato)",
+ "salario": "",
+ "solicitantes": "69",
+ "stack": "Java/Spring Boot, Angular 12+, Kafka, microservicios, OpenShift",
+ "techDes": [],
+ "techReq": [
+  "Java",
+  "Angular",
+  "TypeScript",
+  "Kafka / colas",
+  "Microservicios",
+  "REST APIs",
+  "Docker",
+  "Kubernetes"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

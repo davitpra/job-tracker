@@ -1,0 +1,35 @@
+{
+ "anios": "4+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Humankind Global Recruitment",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4464109586",
+ "linkedinId": "4464109586",
+ "modalidad": "Remoto",
+ "motivoDescarte": [
+  "200+ solicitantes",
+  "Otro"
+ ],
+ "n": 264,
+ "notas": "2026-12-08: run diario. Exige vivir en Halifax.",
+ "publicada": "2026-12-07",
+ "puesto": "Full Stack Developer",
+ "salario": "",
+ "solicitantes": "200+",
+ "stack": "Lenguajes modernos, AWS/Azure/GCP, Docker y Kubernetes, APIs, microservicios, DDD, CI/CD",
+ "techDes": [],
+ "techReq": [
+  "Docker",
+  "Kubernetes",
+  "REST APIs",
+  "Microservicios",
+  "CI/CD",
+  "AWS"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto; exige vivir en Halifax, NS",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

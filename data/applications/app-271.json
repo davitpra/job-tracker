@@ -1,0 +1,42 @@
+{
+ "anios": "3+ (intermedio)",
+ "busqueda": "backend",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Xanadu",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4496468995",
+ "linkedinId": "4496468995",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Otro stack como núcleo"
+ ],
+ "n": 271,
+ "notas": "2026-12-08: run diario.",
+ "periodo": "año",
+ "publicada": "2026-12-07",
+ "puesto": "Software Developer - Backend (Intermediate to Senior)",
+ "salMax": 140000,
+ "salMin": 100000,
+ "salario": "CA$100,000–140,000/año (intermedio)",
+ "solicitantes": "98",
+ "stack": "Python, Go o Rust; PostgreSQL; Docker, IaC, AWS/GCP; ecosistema pennylane.ai",
+ "techDes": [
+  "Next.js",
+  "React",
+  "Terraform"
+ ],
+ "techReq": [
+  "Python",
+  "Go",
+  "Rust",
+  "PostgreSQL",
+  "Docker",
+  "AWS"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

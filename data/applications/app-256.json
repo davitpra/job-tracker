@@ -1,0 +1,43 @@
+{
+ "anios": "5+",
+ "busqueda": "nucleo",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Fidelity Canada",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4354094258",
+ "linkedinId": "4354094258",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años",
+  "200+ solicitantes"
+ ],
+ "n": 256,
+ "notas": "2026-12-08: run diario. ID viejo (republicado).",
+ "periodo": "año",
+ "publicada": "2026-12-08",
+ "puesto": "Full Stack Developer FCC",
+ "salMax": 152000,
+ "salMin": 123000,
+ "salario": "CA$123,000–152,000/año",
+ "solicitantes": "200+",
+ "stack": "Angular (TypeScript), Java/Spring Boot, Hibernate, microservicios; Appian/RPA; Oracle/SQL Server",
+ "techDes": [
+  "AWS"
+ ],
+ "techReq": [
+  "Angular",
+  "TypeScript",
+  "Java",
+  "REST APIs",
+  "Microservicios",
+  "SQL",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto (Toronto)",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}

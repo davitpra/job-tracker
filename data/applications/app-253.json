@@ -1,0 +1,38 @@
+{
+ "anios": "10+",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-08T12:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Highspring (cliente agrícola)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4495509341",
+ "linkedinId": "4495509341",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años",
+  "Híbrido o presencial",
+  "Francés"
+ ],
+ "n": 253,
+ "notas": "2026-12-08: run diario.",
+ "publicada": "2026-12-07",
+ "puesto": "Full Stack Developer (sénior .NET/Angular)",
+ "salario": "",
+ "solicitantes": "154",
+ "stack": "C#/.NET, Angular 19+, TypeScript, Azure, Bicep, CI/CD en YAML",
+ "techDes": [],
+ "techReq": [
+  "C# / .NET",
+  "Angular",
+  "TypeScript",
+  "HTML / CSS",
+  "REST APIs",
+  "CI/CD",
+  "Azure"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Montreal, QC (4 días en oficina)",
+ "updatedAt": "2026-12-08T12:50:00Z"
+}
