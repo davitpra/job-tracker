@@ -1,0 +1,130 @@
+{
+ "anios": "5+",
+ "brechas": "Título Senior y 5+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. MongoDB a escala 🟡. React Native ❌ (familiaridad).",
+ "busqueda": "contratos",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior y 5+ años",
+  "max": 26,
+  "pct": 81,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 21,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa; MERN en Idukay",
+    "n": 0,
+    "r": "5+ años full stack MERN"
+   },
+   {
+    "e": "Diploma Fanshawe + experiencia",
+    "n": 2,
+    "r": "Título o experiencia equivalente"
+   },
+   {
+    "e": "Kruger, Idukay, Delphi",
+    "n": 2,
+    "r": "JavaScript, React y Redux experto"
+   },
+   {
+    "e": "Idukay; NestJS",
+    "n": 2,
+    "r": "Node.js y Express, APIs REST"
+   },
+   {
+    "e": "Idukay; sin escala grande",
+    "n": 1,
+    "r": "MongoDB y Mongoose a escala"
+   },
+   {
+    "e": "Jest, Cypress, integración en CI",
+    "n": 2,
+    "r": "Tests unitarios, integración y UI"
+   },
+   {
+    "e": "Kruger, Delphi",
+    "n": 2,
+    "r": "Git y estándares de code review"
+   },
+   {
+    "e": "12 ADRs en Greenhouse",
+    "n": 2,
+    "r": "Criterio de arquitectura y autonomía"
+   },
+   {
+    "e": "Claude Code y Codex",
+    "n": 2,
+    "r": "Herramientas de IA para desarrollar"
+   },
+   {
+    "e": "BullMQ/Redis en Claw & Soul",
+    "n": 2,
+    "r": "Redis y caching"
+   },
+   {
+    "e": "Líder técnico en Kruger",
+    "n": 2,
+    "r": "Mentoría y dirección técnica"
+   },
+   {
+    "e": "Scrum en Delphi",
+    "n": 2,
+    "r": "Agile"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "React Native"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "MissionPerform",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4500272495",
+ "linkedinId": "4500272495",
+ "modalidad": "Híbrido",
+ "n": 279,
+ "notas": "2026-12-09: run diario. Consultora de performance; apps web y móviles para clientes.",
+ "porQue": "MERN en producción (Idukay), React con Redux (Kruger, Idukay, Delphi), Node/Express y APIs REST, Redis con BullMQ, Jest y Cypress, mentoría y liderazgo técnico (Kruger), agentes de IA a diario.",
+ "prioridad": 2,
+ "proximoPaso": "Aplicar en la web de MissionPerform; en el CV, poner primero MERN (Idukay), Redux y Redis.",
+ "publicada": "2026-12-09",
+ "puesto": "Developer (Full Stack), Senior",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "MERN (MongoDB/Mongoose, Express, React con Redux, Node.js) y React Native; Redis; Jest y Playwright/Selenium; IA para desarrollar; consultora",
+ "techDes": [
+  "React Native"
+ ],
+ "techReq": [
+  "JavaScript",
+  "React",
+  "Redux",
+  "Node.js",
+  "Express",
+  "REST APIs",
+  "MongoDB",
+  "Jest",
+  "Playwright",
+  "Redis"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Mississauga, ON (3 días en oficina)",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

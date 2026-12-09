@@ -1,0 +1,31 @@
+{
+ "anios": "2+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Microsoft",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499894588",
+ "linkedinId": "4499894588",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Modalidad no indicada"
+ ],
+ "n": 304,
+ "notas": "2026-12-09: run diario. Vancouver: fuera de Ontario solo vale remoto.",
+ "publicada": "2026-12-08",
+ "puesto": "Software Engineer II - Full Stack (OneLake)",
+ "salario": "",
+ "solicitantes": "105",
+ "stack": "C, C++, C#, Java, JavaScript o Python; servicios de Microsoft Fabric/OneLake; habilitación de seguridad",
+ "techDes": [],
+ "techReq": [
+  "C# / .NET",
+  "JavaScript",
+  "Azure"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Vancouver, BC",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

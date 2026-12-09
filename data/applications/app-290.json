@@ -1,0 +1,35 @@
+{
+ "anios": "5+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Element Fleet Management",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4491706804",
+ "linkedinId": "4491706804",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 290,
+ "notas": "2026-12-09: run diario.",
+ "publicada": "2026-12-09",
+ "puesto": "Senior API / Backend Developer",
+ "salario": "",
+ "solicitantes": "144",
+ "stack": "Java y Spring Boot (obligatorio), TypeScript y Node.js; APIs, integraciones y microservicios",
+ "techDes": [
+  "TypeScript",
+  "Node.js"
+ ],
+ "techReq": [
+  "Java",
+  "REST APIs",
+  "Microservicios"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

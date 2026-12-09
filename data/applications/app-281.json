@@ -1,0 +1,98 @@
+{
+ "anios": "5–8",
+ "brechas": "Piden 5–8 años; en empresa 3,8 → ❌, tope Medio y prioridad −1. RAG, multi-agente y A2A 🟡. Azure y M365 🟡. Modalidad no indicada.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por 5–8 años",
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 12,
+  "pct": 58,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contrato",
+     "v": 1
+    },
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "5+ años",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 1
+  },
+  "pts": 7,
+  "requisitos": [
+   {
+    "e": "Diploma Fanshawe",
+    "n": 2,
+    "r": "Educación en CS o afín"
+   },
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5–8 años, 1–2 con LLMs"
+   },
+   {
+    "e": "Pipeline de Claw & Soul; sin agentes en producción",
+    "n": 1,
+    "r": "Agentes y workflows agénticos en negocio"
+   },
+   {
+    "e": "Servidor MCP de ClawPuzzle; sin RAG",
+    "n": 1,
+    "r": "GenAI, RAG, multi-agente, MCP y A2A"
+   },
+   {
+    "e": "AKS en Kruger",
+    "n": 1,
+    "r": "Azure y Microsoft 365"
+   },
+   {
+    "e": "Greenhouse, Horizon Place; mentoría en Kruger",
+    "n": 2,
+    "r": "Negocio, stakeholders y coaching"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "KingSett Capital",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4500003258",
+ "linkedinId": "4500003258",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 281,
+ "notas": "2026-12-09: run diario.",
+ "periodo": "hora",
+ "porQue": "FDE interno: detectar procesos repetitivos con equipos de negocio y automatizarlos (Greenhouse, Horizon Place); pipeline de IA en producción y servidor MCP; revisión del código generado por IA; muy buena tarifa.",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar modalidad y si aceptan ~4 años con IA en producción; si sí, aplicar.",
+ "publicada": "2026-12-08",
+ "puesto": "Forward Deployed Engineer (contrato 4–6 meses)",
+ "salMax": 160,
+ "salMin": 140,
+ "salario": "CA$140–160/hora",
+ "solicitantes": "<25",
+ "stack": "Soluciones de IA y automatización para equipos de negocio (inversión inmobiliaria): LLMs, agentes, RAG, MCP y A2A; Claude y Copilot; Azure y Microsoft 365",
+ "techDes": [
+  "Microsoft 365"
+ ],
+ "techReq": [
+  "IA / LLM",
+  "RAG",
+  "MCP",
+  "Azure"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON (modalidad no indicada)",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

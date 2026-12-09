@@ -1,0 +1,37 @@
+{
+ "anios": "No indica (Senior)",
+ "busqueda": "nucleo",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Jobgether (cliente no revelado)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499078590",
+ "linkedinId": "4499078590",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 285,
+ "notas": "2026-12-09: run diario. Exige experiencia con aplicaciones de voz en tiempo real (no figura).",
+ "periodo": "año",
+ "publicada": "2026-12-09",
+ "puesto": "Senior Full-Stack Software Developer - AI Customer Support (Voice)",
+ "salMax": 200000,
+ "salMin": 160000,
+ "salario": "CA$160,000–200,000/año",
+ "solicitantes": "<25",
+ "stack": "Canal de voz con IA: telefonía, audio en tiempo real, speech-to-text, LLM y text-to-speech; WebRTC/IVR",
+ "techDes": [
+  "WebRTC"
+ ],
+ "techReq": [
+  "IA / LLM",
+  "Voz en tiempo real"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

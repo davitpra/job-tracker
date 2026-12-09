@@ -1,0 +1,75 @@
+{
+ "anios": "5+",
+ "brechas": "Título Senior y 5+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. Liderar iniciativas de growth 🟡. Backend Kotlin/Java si fuera el lado backend.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior",
+  "max": 6,
+  "pct": 50,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 3
+  },
+  "pts": 3,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "Frontend React/TypeScript (o backend Kotlin/Java)"
+   },
+   {
+    "e": "Afiliados y conversiones en Claw & Soul; conversiones en Delphi",
+    "n": 1,
+    "r": "Liderar iniciativas de growth"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Faire",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499024306",
+ "linkedinId": "4499024306",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "n": 280,
+ "notas": "2026-12-09: run diario.",
+ "periodo": "año",
+ "porQue": "Acepta perfil frontend con React y TypeScript; growth y conversión: tracking de conversiones y programa de afiliados en Claw & Soul, conversiones en Delphi.",
+ "prioridad": 3,
+ "proximoPaso": "Aplicar solo si sobra tiempo o hay contacto en Faire.",
+ "publicada": "2026-12-08",
+ "puesto": "Senior Product Engineer - Growth",
+ "salMax": 220000,
+ "salMin": 160000,
+ "salario": "CA$160,000–220,000/año + equity",
+ "solicitantes": "56",
+ "stack": "Growth de retailers (onboarding, primer pedido); frontend React/TypeScript o backend Kotlin/Java, MySQL, AWS",
+ "techDes": [
+  "Kotlin",
+  "Java",
+  "MySQL",
+  "AWS"
+ ],
+ "techReq": [
+  "React",
+  "TypeScript"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (3 días en oficina)",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

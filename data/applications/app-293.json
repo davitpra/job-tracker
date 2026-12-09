@@ -1,0 +1,34 @@
+{
+ "anios": "4+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Thomson Reuters",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499098500",
+ "linkedinId": "4499098500",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Python como núcleo",
+  "Senior o 5+ años"
+ ],
+ "n": 293,
+ "notas": "2026-12-09: run diario.",
+ "publicada": "2026-12-09",
+ "puesto": "Senior Software Engineer - AI, CoCounsel International",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "Python, FastAPI y PostgreSQL en AWS; agentes de IA para CoCounsel",
+ "techDes": [],
+ "techReq": [
+  "Python",
+  "FastAPI",
+  "PostgreSQL",
+  "AWS",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (híbrido)",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

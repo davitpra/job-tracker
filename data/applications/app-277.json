@@ -1,0 +1,93 @@
+{
+ "anios": "5+",
+ "brechas": "Título Senior y 5+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. Limpieza y normalización de datos 🟡.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior y 5+ años",
+  "max": 12,
+  "pct": 75,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 9,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años con Python, JavaScript o Go"
+   },
+   {
+    "e": "TypeScript/JavaScript",
+    "n": 2,
+    "r": "Python, JavaScript o Go"
+   },
+   {
+    "e": "PostgreSQL en Kruger y Greenhouse",
+    "n": 2,
+    "r": "Consultas SQL en Postgres u otra base"
+   },
+   {
+    "e": "XML del SRI, migraciones; sin rol de datos",
+    "n": 1,
+    "r": "Limpieza, normalización y calidad de datos"
+   },
+   {
+    "e": "NestJS; SRI, Shopify",
+    "n": 2,
+    "r": "Crear y consumir APIs REST"
+   },
+   {
+    "e": "AWS en Kruger y Claw & Soul",
+    "n": 2,
+    "r": "GCP o AWS"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Counterpart Health",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499094623",
+ "linkedinId": "4499094623",
+ "modalidad": "Remoto",
+ "n": 277,
+ "notas": "2026-12-09: run diario. El mismo aviso salió como Clover Health (4499312267, <25 solicitantes).",
+ "porQue": "Acepta JavaScript como lenguaje; SQL en PostgreSQL; APIs REST e integraciones con terceros (SRI, Shopify); AWS (Kruger, Claw & Soul). Interoperabilidad de datos de salud, cerca de su experiencia en la cocina clínica.",
+ "prioridad": 2,
+ "proximoPaso": "Aplicar en la web de Counterpart Health si hay tiempo; destacar integraciones e interés en salud.",
+ "publicada": "2026-12-09",
+ "puesto": "Senior Software Developer, Interoperability",
+ "salario": "",
+ "solicitantes": "31",
+ "stack": "Python, JavaScript o Go; SQL (Postgres, BigQuery, Snowflake); limpieza y normalización de datos de salud; APIs REST (gRPC deseable); GCP o AWS",
+ "techDes": [
+  "Python",
+  "Go",
+  "GCP",
+  "gRPC"
+ ],
+ "techReq": [
+  "JavaScript",
+  "SQL",
+  "PostgreSQL",
+  "REST APIs",
+  "AWS"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canadá (remote-first)",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

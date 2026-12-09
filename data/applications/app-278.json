@@ -1,0 +1,80 @@
+{
+ "anios": "5+",
+ "brechas": "Exige .NET fuerte ❌ (junto con Node/TS, no como único núcleo). Azure 🟡 (AKS en Kruger). Piden 5+ años como requisito; en empresa 3,8 → ❌ y prioridad −1.",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 8,
+  "pct": 38,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "5+ años",
+     "v": -1
+    }
+   ],
+   "base": 3,
+   "final": 3
+  },
+  "pts": 3,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años"
+   },
+   {
+    "e": "AKS en Kruger",
+    "n": 1,
+    "r": "Plataforma Azure"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": ".NET fuerte"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "Node.js y TypeScript fuertes"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Deloitte",
+ "encaje": "Bajo",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4500066764",
+ "linkedinId": "4500066764",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "n": 278,
+ "notas": "2026-12-09: run diario. Mismo puesto (ref. 136023) en Kitchener (4500076291).",
+ "periodo": "año",
+ "porQue": "Node.js y TypeScript son su núcleo; título Mid-Level.",
+ "prioridad": 3,
+ "proximoPaso": "Aplicar solo si sobra tiempo.",
+ "publicada": "2026-12-08",
+ "puesto": "Software Engineer (Mid-Level)",
+ "salMax": 114000,
+ "salMin": 69000,
+ "salario": "CA$69,000–114,000/año + bono",
+ "solicitantes": "36",
+ "stack": ".NET, Node.js y TypeScript; Azure; herramientas internas de Deloitte Technology",
+ "techDes": [],
+ "techReq": [
+  "C# / .NET",
+  "Node.js",
+  "TypeScript",
+  "Azure"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Burlington o Kitchener, ON (híbrido)",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

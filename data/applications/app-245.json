@@ -90,7 +90,7 @@
  "cvAdaptada": "No",
  "empresa": "SE Health",
  "encaje": "Medio",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4499460163",
  "linkedinId": "4499460163",
@@ -128,5 +128,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Markham, ON (híbrido)",
- "updatedAt": "2026-12-08T12:45:00Z"
+ "updatedAt": "2026-12-08T15:24:44.817Z"
 }

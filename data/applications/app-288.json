@@ -1,0 +1,36 @@
+{
+ "anios": "No indica",
+ "busqueda": "backend",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "StackAdapt",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4490929257",
+ "linkedinId": "4490929257",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Otro stack como núcleo"
+ ],
+ "n": 288,
+ "notas": "2026-12-09: run diario. También salió Senior Software Engineer, Inventory (4490683691, Go, 5+ años).",
+ "periodo": "año",
+ "publicada": "2026-12-08",
+ "puesto": "Software Engineer, Identity",
+ "salMax": 192500,
+ "salMin": 140000,
+ "salario": "CA$140,000–192,500/año",
+ "solicitantes": "37",
+ "stack": "Go, Java, Python o C++; sistemas distribuidos de identidad en tiempo real a gran escala",
+ "techDes": [],
+ "techReq": [
+  "Go",
+  "Java",
+  "Python",
+  "Microservicios"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

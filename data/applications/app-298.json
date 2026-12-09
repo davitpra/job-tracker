@@ -1,0 +1,33 @@
+{
+ "anios": "No indica",
+ "busqueda": "contratos",
+ "contacto": "Mohamed Raffik, publicó el aviso (in.linkedin.com/in/mohamed-raffik-69a552151)",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "SoTalent (cliente no revelado)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497483086",
+ "linkedinId": "4497483086",
+ "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Duplicada o ya aplicaste en la empresa"
+ ],
+ "n": 298,
+ "notas": "2026-12-09: run diario. Es el mismo puesto que GitLab Duo Client SDK (app-243, descartada el 8 dic) reescrito por una agencia.",
+ "publicada": "2026-12-08",
+ "puesto": "Fullsatck Engineer",
+ "salario": "",
+ "solicitantes": "94",
+ "stack": "TypeScript en front y back, Node.js, SDKs y paquetes, APIs públicas, Vue/React",
+ "techDes": [],
+ "techReq": [
+  "TypeScript",
+  "Node.js",
+  "Vue",
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

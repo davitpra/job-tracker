@@ -64,7 +64,7 @@
  "cvAdaptada": "No",
  "empresa": "GitLab",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4482431799",
  "linkedinId": "4482431799",
@@ -88,5 +88,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto global (Canadá)",
- "updatedAt": "2026-12-08T12:45:00Z"
+ "updatedAt": "2026-12-08T15:24:10.017Z"
 }

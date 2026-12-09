@@ -1,0 +1,79 @@
+{
+ "anios": "5+",
+ "brechas": "Título Senior y 5+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. AWS serverless avanzado 🟡 (sin SQS/SNS ni DynamoDB). Fuera de Ontario solo vale remoto y el aviso no dice modalidad.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior y 5+ años",
+  "filtro": "Dudoso: Vancouver (fuera de Ontario), modalidad no indicada",
+  "max": 8,
+  "pct": 63,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 5,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años de backend"
+   },
+   {
+    "e": "TypeScript con NestJS",
+    "n": 2,
+    "r": "Un lenguaje backend (Java, TS, Python, Go…)"
+   },
+   {
+    "e": "Lambda, API Gateway y S3 con SAM en Claw & Soul",
+    "n": 1,
+    "r": "AWS serverless avanzado (Lambda, SQS/SNS, API GW, DynamoDB)"
+   },
+   {
+    "e": "Líder técnico y mentoría en Kruger; ADRs",
+    "n": 2,
+    "r": "Comunicación, mentoría y design reviews"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Autodesk",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499312241",
+ "linkedinId": "4499312241",
+ "modalidad": "",
+ "n": 283,
+ "notas": "2026-12-09: run diario. Mismo aviso en Fairview, AB (4499026161, 38 solicitantes).",
+ "porQue": "Acepta TypeScript como lenguaje backend; Lambda y API Gateway con AWS SAM, S3 y webhooks de Shopify (Claw & Soul); e-commerce (Claw & Soul, ClawPuzzle); mentoría y code review (Kruger).",
+ "prioridad": 2,
+ "proximoPaso": "Confirmar en la web de Autodesk si acepta remoto en Canadá; si sí, aplicar.",
+ "publicada": "2026-12-09",
+ "puesto": "Senior Software Developer (Ecommerce platform)",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "Servicios backend y APIs REST en AWS serverless y event-driven (Lambda, SQS/SNS, API Gateway, DynamoDB, S3, IAM); Java, TypeScript, Python, Go o Ruby; plataforma de e-commerce",
+ "techDes": [
+  "DynamoDB"
+ ],
+ "techReq": [
+  "AWS",
+  "REST APIs",
+  "TypeScript"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Gran Vancouver, BC (modalidad no indicada)",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

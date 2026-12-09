@@ -1,0 +1,31 @@
+{
+ "anios": "2–4",
+ "busqueda": "nucleo",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Guidewire Software",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4439358919",
+ "linkedinId": "4439358919",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "200+ solicitantes"
+ ],
+ "n": 306,
+ "notas": "2026-12-09: run diario. ID viejo (republicado).",
+ "periodo": "año",
+ "publicada": "2026-12-09",
+ "puesto": "Consultant Developer (Software Developer) - Industry Innovation & Co-Development Group",
+ "salMax": 89000,
+ "salMin": 71000,
+ "salario": "CA$71,000–89,000/año",
+ "solicitantes": "200+",
+ "stack": "Consultoría y desarrollo de soluciones para seguros P&C con clientes",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

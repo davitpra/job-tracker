@@ -1,0 +1,95 @@
+{
+ "anios": "No indica",
+ "brechas": "LangGraph/LangChain multi-agente en producción ❌. Java ❌ (en la lista con TS/Node). FastAPI 🟡. Modalidad no indicada. Agencia: no aplica el Paso 6.",
+ "busqueda": "contratos",
+ "clasif": {
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 12,
+  "pct": 58,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contrato",
+     "v": 1
+    },
+    {
+     "t": "contacto",
+     "v": 1
+    }
+   ],
+   "base": 2,
+   "final": 1
+  },
+  "pts": 7,
+  "requisitos": [
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "Full stack sólido"
+   },
+   {
+    "e": "Todo menos Java",
+    "n": 1,
+    "r": "TypeScript, JavaScript, Node.js, Java y React"
+   },
+   {
+    "e": "REST con NestJS; Socket.IO; sin FastAPI",
+    "n": 1,
+    "r": "FastAPI, REST y WebSockets"
+   },
+   {
+    "e": "BullMQ, pg-boss, outbox",
+    "n": 2,
+    "r": "Sistemas distribuidos y event-driven"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "LangGraph/LangChain multi-agente en producción"
+   },
+   {
+    "e": "Servidor MCP; sin observabilidad de agentes",
+    "n": 1,
+    "r": "MCP, tool calling, streaming y observabilidad de agentes"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "contacto": "Mandeep Vohra, publicó el aviso (linkedin.com/in/mandeep-singh-vohra)",
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Centraprise (cliente no revelado)",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499011068",
+ "linkedinId": "4499011068",
+ "modalidad": "",
+ "n": 282,
+ "notas": "2026-12-09: run diario.",
+ "porQue": "Apps full stack en TypeScript/Node/React sobre una plataforma agéntica; colas y eventos (BullMQ, pg-boss, outbox), tiempo real con Socket.IO, servidor MCP de ClawPuzzle.",
+ "prioridad": 1,
+ "proximoPaso": "Escribir a Mandeep Vohra: modalidad, duración, tarifa y si LangGraph es excluyente.",
+ "publicada": "2026-12-08",
+ "puesto": "Full Stack Engineer - Agentic AI (contrato)",
+ "salario": "",
+ "solicitantes": "166",
+ "stack": "TypeScript, JavaScript, Node.js, Java, Python y React; FastAPI, REST y WebSockets; eventos y colas (Pub/Sub, SQS); LangGraph/LangChain multi-agente; MCP, tool calling, streaming y observabilidad de agentes",
+ "techDes": [],
+ "techReq": [
+  "TypeScript",
+  "JavaScript",
+  "Node.js",
+  "Java",
+  "React",
+  "FastAPI",
+  "REST APIs",
+  "WebSockets",
+  "LangGraph",
+  "MCP",
+  "IA / LLM"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON (modalidad no indicada)",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

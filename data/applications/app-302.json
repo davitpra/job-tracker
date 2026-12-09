@@ -1,0 +1,33 @@
+{
+ "anios": "3–6",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Daisy Intelligence",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497973535",
+ "linkedinId": "4497973535",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Otro stack como núcleo"
+ ],
+ "n": 302,
+ "notas": "2026-12-09: run diario. Backend en PHP.",
+ "publicada": "2026-12-09",
+ "puesto": "Full Stack Engineer - HTML, CSS, JavaScript, PHP, Snowflake, SQL (contrato)",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "HTML, CSS, JavaScript; PHP y SQL en el backend; Snowflake",
+ "techDes": [],
+ "techReq": [
+  "HTML / CSS",
+  "JavaScript",
+  "PHP",
+  "SQL",
+  "Snowflake"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Mississauga, ON (híbrido)",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

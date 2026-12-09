@@ -1,0 +1,71 @@
+{
+ "anios": "No indica",
+ "brechas": "Empresa sin datos y aviso muy genérico (\"Easy Apply, 15 min\"): Crewlia publicó 4 avisos iguales el mismo día. Verificar que sea una empresa real antes de aplicar.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: empresa sin información, posible agencia de captación",
+  "max": 6,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 6,
+  "requisitos": [
+   {
+    "e": "Proyectos propios 2024–2026",
+    "n": 2,
+    "r": "Full stack con entregas recientes"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "Node.js, React, Next.js, PostgreSQL, AWS, REST, Git, CI/CD"
+   },
+   {
+    "e": "ADRs; clientes",
+    "n": 2,
+    "r": "Comunicación clara"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Crewlia",
+ "encaje": "Muy alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4500279867",
+ "linkedinId": "4500279867",
+ "modalidad": "Remoto",
+ "n": 284,
+ "notas": "2026-12-09: run diario. Otros avisos de Crewlia el mismo día con el mismo formato: Software Engineer, Product Engineering (4500278943), Senior Full-Stack Software Engineer contrato (4500282876) y Senior Fullstack Engineer contrato (4500291659).",
+ "porQue": "Los requisitos son exactamente su stack: Node.js, React, Next.js, PostgreSQL, AWS, REST y CI/CD.",
+ "prioridad": 1,
+ "proximoPaso": "Buscar Crewlia en LinkedIn y en la web; si es real, aplicar por Easy Apply.",
+ "publicada": "2026-12-09",
+ "puesto": "Software Engineer, Financial Platform (Remote)",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "Node.js, React, Next.js, PostgreSQL, AWS, REST, Git, CI/CD; plataforma fintech",
+ "techDes": [],
+ "techReq": [
+  "Node.js",
+  "React",
+  "Next.js",
+  "PostgreSQL",
+  "AWS",
+  "REST APIs",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

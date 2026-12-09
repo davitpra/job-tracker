@@ -1,0 +1,39 @@
+{
+ "anios": "5+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Priceline",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4490932753",
+ "linkedinId": "4490932753",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 291,
+ "notas": "2026-12-09: run diario.",
+ "periodo": "año",
+ "publicada": "2026-12-08",
+ "puesto": "Senior Software Developer",
+ "salMax": 140000,
+ "salMin": 120000,
+ "salario": "CA$120,000–140,000/año",
+ "solicitantes": "194",
+ "stack": "Core Java y Node.js en el servidor; GCP y AWS",
+ "techDes": [
+  "GCP",
+  "AWS"
+ ],
+ "techReq": [
+  "Java",
+  "Node.js",
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (2 días)",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

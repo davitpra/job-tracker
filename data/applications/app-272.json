@@ -1,0 +1,103 @@
+{
+ "anios": "3+",
+ "brechas": "200+ solicitantes (pasa la excepción: Alto y publicada ayer) → prioridad −1 y escribir hoy a alguien del equipo de Web Development. Librería de componentes compartida 🟡. Chequeos automáticos de accesibilidad en tests 🟡 (Jest y Cypress).",
+ "busqueda": "nucleo",
+ "clasif": {
+  "ajusteEncaje": "Stack React/TS/Next.js es el núcleo (ya en Alto; Muy alto exige 90 %)",
+  "max": 18,
+  "pct": 89,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "base": 1,
+   "final": 2
+  },
+  "pts": 16,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa; TypeScript en todo el CV",
+    "n": 2,
+    "r": "3+ años con React y TypeScript strict en producción"
+   },
+   {
+    "e": "Delphi (SSR/SSG), ClawPuzzle, Claw & Soul",
+    "n": 2,
+    "r": "Next.js App Router (server/client components, caching)"
+   },
+   {
+    "e": "Strapi; Shopify headless con GraphQL",
+    "n": 2,
+    "r": "CMS headless o contenido por API con GraphQL"
+   },
+   {
+    "e": "Tailwind, Sass",
+    "n": 2,
+    "r": "CSS fuerte con framework utility-first"
+   },
+   {
+    "e": "Material UI y design systems; sin ser dueño de una librería",
+    "n": 1,
+    "r": "Trabajo en una librería de componentes compartida"
+   },
+   {
+    "e": "Lighthouse 45→90 en Delphi",
+    "n": 2,
+    "r": "Medir y mejorar performance front-end"
+   },
+   {
+    "e": "Jest y Cypress; sin chequeos automáticos de a11y",
+    "n": 1,
+    "r": "Tests de componentes y E2E con chequeos de accesibilidad"
+   },
+   {
+    "e": "WCAG en Delphi",
+    "n": 2,
+    "r": "Accesibilidad (semántica, foco, teclado)"
+   },
+   {
+    "e": "Interfaces de sus productos (Claw & Soul, ClawPuzzle)",
+    "n": 2,
+    "r": "Criterio visual y Figma"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "BeyondTrust",
+ "encaje": "Alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4491538846",
+ "linkedinId": "4491538846",
+ "modalidad": "Remoto",
+ "n": 272,
+ "notas": "2026-12-09: run diario. Equipo Web Development dentro de Brand.",
+ "porQue": "Rol de nivel intermedio para el sitio de marketing (beyondtrust.com): React, TypeScript y Next.js son su núcleo; migración de WordPress a Next.js con Lighthouse 45→90, SEO técnico y conversiones en Delphi; WCAG; CMS headless (Strapi) y GraphQL (Shopify headless); Tailwind; usan Claude Code a diario, como él.",
+ "prioridad": 2,
+ "proximoPaso": "Aplicar hoy en la web de BeyondTrust y escribir el mismo día a alguien del equipo de Web Development (reporta al Sr. Manager, UX/UI & Digital Experience).",
+ "publicada": "2026-12-08",
+ "puesto": "Front-End Engineer, UX/UI (Remote)",
+ "salario": "",
+ "solicitantes": "200+",
+ "stack": "React, TypeScript strict y Next.js App Router; CMS headless con GraphQL; CSS utility-first; librería de componentes; Core Web Vitals; WCAG 2.1 AA; tests de componentes y E2E; Claude y Claude Code; búsqueda conversacional y personalización con IA",
+ "techDes": [
+  "IA / LLM"
+ ],
+ "techReq": [
+  "React",
+  "TypeScript",
+  "Next.js",
+  "GraphQL",
+  "Tailwind",
+  "HTML / CSS",
+  "WCAG"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

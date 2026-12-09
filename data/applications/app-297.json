@@ -1,0 +1,38 @@
+{
+ "anios": "7+",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Huxley (cliente B2B SaaS)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499305870",
+ "linkedinId": "4499305870",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otro"
+ ],
+ "n": 297,
+ "notas": "2026-12-09: run diario. Su stack exacto, pero es Senior con 7+ años y piden trabajar en la ubicación del cliente o reubicarse (probablemente fuera de Canadá).",
+ "publicada": "2026-12-09",
+ "puesto": "Full Stack Engineer (TS/NodeJS/React)",
+ "salario": "",
+ "solicitantes": "41",
+ "stack": "TypeScript, Node.js, NestJS, Prisma, PostgreSQL, Redis; React, Next.js, React Native (Expo); AWS (EKS, S3, Lambda)",
+ "techDes": [
+  "NestJS",
+  "Prisma",
+  "PostgreSQL",
+  "AWS",
+  "Docker"
+ ],
+ "techReq": [
+  "TypeScript",
+  "Node.js",
+  "React"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Ubicación principal no indicada (ofrecen reubicación y visa)",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

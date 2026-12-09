@@ -1,0 +1,35 @@
+{
+ "anios": "No indica (Senior)",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "BusPlanner",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497490453",
+ "linkedinId": "4497490453",
+ "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 301,
+ "notas": "2026-12-09: run diario. Pide definir un pipeline AI-first (specs a agentes), muy cerca de su forma de trabajar, pero el backend es C#/.NET.",
+ "publicada": "2026-12-08",
+ "puesto": "Senior Full Stack Developer",
+ "salario": "",
+ "solicitantes": "90",
+ "stack": "C#/ASP.NET Core, React y TypeScript; pipeline de ingeniería AI-first con agentes; Azure DevOps/GitHub Actions",
+ "techDes": [
+  "IA / LLM"
+ ],
+ "techReq": [
+  "C# / .NET",
+  "React",
+  "TypeScript",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá (horario del Este)",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

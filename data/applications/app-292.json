@@ -1,0 +1,39 @@
+{
+ "anios": "6+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Guidepoint",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4475873939",
+ "linkedinId": "4475873939",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 292,
+ "notas": "2026-12-09: run diario. 6+ años, 2+ con productos LLM en producción.",
+ "periodo": "año",
+ "publicada": "2026-12-09",
+ "puesto": "Senior AI Engineer",
+ "salMax": 210000,
+ "salMin": 175000,
+ "salario": "CA$175,000–210,000/año",
+ "solicitantes": "149",
+ "stack": "TypeScript o Python; agentes de voz y chat en tiempo real; RAG, salidas estructuradas y evals; Kubernetes/Azure",
+ "techDes": [
+  "Azure"
+ ],
+ "techReq": [
+  "TypeScript",
+  "Python",
+  "IA / LLM",
+  "RAG",
+  "Kubernetes"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (híbrido)",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

@@ -56,21 +56,238 @@
   "rubrica": "2026-11-19"
  },
  "createdAt": "2026-12-08T12:45:00Z",
- "cvAdaptada": "No",
+ "cvAdaptada": "Sí",
+ "cvVersiones": [
+  {
+   "archivo": "Resume - David Prado - Tailscale.pdf",
+   "assetId": "fd7cae88096376e9d5fe1c0dc51d4d80",
+   "base": "Resume - David Prado Master EN NUEVO",
+   "cambios": [
+    {
+     "s": "HEADER",
+     "t": "h"
+    },
+    {
+     "s": "Title: Senior Full-Stack Developer",
+     "t": "-"
+    },
+    {
+     "s": "Title: Full-Stack Engineer · GTM Tooling & Workflow Automation",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL SUMMARY",
+     "t": "h"
+    },
+    {
+     "s": "Senior Full-Stack Developer with 6+ years of experience, almost 4 of them on company teams. For the last 2, I’ve worked independently: I talk to the users, make the technical decisions and ship to production myself. That covers the architecture, data model, APIs and branded interfaces; I document why each solution is chosen, define specs before writing code, and ensure quality with automated tests. I work with TypeScript, React, Next.js, NestJS and PostgreSQL, plus generative AI pipelines. I’ve digitized manual processes across different domains: health and safety inspections with auditable offline records, meal management at a care residence, and automated image generation for e-commerce. Technical lead for the order module of a logistics platform processing 5,000+ shipments per day.",
+     "t": "-"
+    },
+    {
+     "s": "Full-Stack Engineer with 6+ years of experience, almost 4 of them on company teams. For the last 2, I’ve worked independently: I talk to the users, make the technical decisions and ship to production myself. I build internal tools, integrations and workflow automation with SQL, APIs, JavaScript and Python. I direct coding agents (Claude Code, Codex) daily, with specs and tests keeping the output reviewable.",
+     "t": "+"
+    },
+    {
+     "s": "TECHNICAL SKILLS",
+     "t": "h"
+    },
+    {
+     "s": "**Core stack:** TypeScript, JavaScript, React, Next.js (SSR/SSG), Node.js, NestJS, PostgreSQL",
+     "t": "-"
+    },
+    {
+     "s": "**Frontend:** Vite, React Query / TanStack, PWA, Service Workers (Serwist), IndexedDB (Dexie), Tailwind, HTML5, CSS, Sass, Axios, webpack",
+     "t": "-"
+    },
+    {
+     "s": "**Backend & data:** REST APIs, GraphQL, Express, Prisma, Drizzle, MongoDB, Strapi, Socket.IO, Redis, BullMQ, pg-boss, Row-Level Security",
+     "t": "-"
+    },
+    {
+     "s": "**Architecture:** Offline-first (outbox pattern), modular monolith, monorepos (pnpm), immutable audit trails, Strategy pattern",
+     "t": "-"
+    },
+    {
+     "s": "**AI & e-commerce:** Generative AI integration, fal.ai, vision models, dynamic prompting, Shopify (GraphQL APIs, headless, metaobjects and metafields)",
+     "t": "-"
+    },
+    {
+     "s": "**AI-assisted development:** Claude Code, Codex, agentic coding workflows, spec-driven development",
+     "t": "-"
+    },
+    {
+     "s": "**Testing:** Jest, Cypress, integration testing",
+     "t": "-"
+    },
+    {
+     "s": "**DevOps & cloud:** Docker, Kubernetes, CI/CD, Git, GitHub, Bitbucket, Vercel, Railway, Render, Linux VPS",
+     "t": "-"
+    },
+    {
+     "s": "**Quality & practices:** WCAG, technical SEO, web performance (Lighthouse), Agile/Scrum, ADRs, Jira",
+     "t": "-"
+    },
+    {
+     "s": "**Data & languages:** SQL, PostgreSQL, Prisma, Drizzle, JavaScript, TypeScript, Python",
+     "t": "+"
+    },
+    {
+     "s": "**APIs & automation:** REST APIs, GraphQL, webhooks, Shopify APIs, BullMQ, AWS Lambda, Apify",
+     "t": "+"
+    },
+    {
+     "s": "**Production operations:** Datadog, Sentry, CloudWatch, CI/CD (GitHub Actions, Jenkins), Docker, AWS",
+     "t": "+"
+    },
+    {
+     "s": "**AI-assisted development:** Claude Code, Codex, coding agents (skills, hooks, subagents), specs",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL EXPERIENCE",
+     "t": "h"
+    },
+    {
+     "s": "Custom web systems and AI-powered products for small businesses and my own ventures, mostly replacing paper-based or manual workflows. Spec-driven delivery with AI coding agents (Claude Code, Codex) used daily: architecture decisions recorded as ADRs, specs before code, and integration tests in CI.",
+     "t": "-"
+    },
+    {
+     "s": "Internal tools and integrations for small businesses and my own ventures, documented with ADRs and specs.",
+     "t": "+"
+    },
+    {
+     "s": "#### ClawPuzzle · AI personalization platform for Puzzle Salvaje, Ecuador (proyecto completo quitado)",
+     "t": "-"
+    },
+    {
+     "s": "Meal Ordering System: 3 bullets",
+     "t": "-"
+    },
+    {
+     "s": "Meal Ordering System (ahora primero): - Spotted the need in the dietary department and built an app replacing paper meal orders for **60+ residents**.",
+     "t": "+"
+    },
+    {
+     "s": "- Removed order errors, saved **10–20 minutes per service**, and won approval from the manager and regional coordinator with per-shift consumption logs.",
+     "t": "+"
+    },
+    {
+     "s": "Claw & Soul: 4 bullets (Fanshawe program, pipeline con Strategy pattern, metaobjects, paint-by-numbers)",
+     "t": "-"
+    },
+    {
+     "s": "Claw & Soul: - Built an asynchronous AI workflow with BullMQ/Redis and fal.ai, plus Shopify webhooks on AWS Lambda.",
+     "t": "+"
+    },
+    {
+     "s": "- Integrated headless Shopify through its GraphQL APIs and added affiliate and conversion tracking.",
+     "t": "+"
+    },
+    {
+     "s": "Offline Inspection System: 4 bullets (requisitos, PWA ~30 usuarios, outbox/RLS/audit logs, 12 ADRs)",
+     "t": "-"
+    },
+    {
+     "s": "Offline Inspection System: - Gathered requirements with Health & Safety and HR, found why the previous tool was abandoned, and built an offline-first PWA piloted with **~30 users**, with Sentry alerts in production.",
+     "t": "+"
+    },
+    {
+     "s": "Delphi: - Migrated pages and components from WordPress to Next.js with SSR and SSG, as part of a migration that raised Lighthouse Performance from **45 to 90**, along with technical SEO and accessibility improvements. (+2 bullets de API y tests)",
+     "t": "-"
+    },
+    {
+     "s": "Delphi: - Migrated pages from WordPress to Next.js in a migration that raised Lighthouse from **45 to 90**; added conversion tracking, CDN caching and technical SEO fixes.",
+     "t": "+"
+    },
+    {
+     "s": "- Integrated REST APIs with React Query for the parts catalog and store locator, tested with Jest and Cypress.",
+     "t": "+"
+    },
+    {
+     "s": "Kruger: 3 bullets (ciclo de vida completo, servicios y vistas, arquitectura y soporte de deploys)",
+     "t": "-"
+    },
+    {
+     "s": "Kruger: - Technical lead for the order module of Urbano (**5,000+ daily shipments**): order, payment and cash-on-delivery reconciliation services with NestJS and PostgreSQL, plus internal views for per-order success rate.",
+     "t": "+"
+    },
+    {
+     "s": "- Supported production deployments on AWS (EC2, S3) through Jenkins CI/CD, monitored with Datadog, Sentry, CloudWatch, health checks and alerts, and used Kibana logs for troubleshooting.",
+     "t": "+"
+    },
+    {
+     "s": "Idukay: 2 bullets (SRI e-invoicing y módulo de reportes)",
+     "t": "-"
+    },
+    {
+     "s": "Idukay: - Integrated the web services of the SRI, Ecuador’s tax authority, for electronic invoicing: XML generation, status and error handling, and automatic delivery for **60–70 invoices per month**.",
+     "t": "+"
+    },
+    {
+     "s": "EDUCATION",
+     "t": "h"
+    },
+    {
+     "s": "### Entrepreneurship & Innovation Program and LeapIN Business Accelerator | Apr 2025 – Aug 2025",
+     "t": "-"
+    },
+    {
+     "s": "### Full Stack Developer with JavaScript · React Front-end Developer | 2019 – 2023 (Platzi)",
+     "t": "-"
+    }
+   ],
+   "resumen": "1 página. Título Full-Stack Engineer · GTM Tooling & Workflow Automation. Resumen hacia herramientas internas, integraciones y automatización (SQL, APIs, JavaScript, Python) y agentes de código. Skills en 4 líneas (datos, APIs y automatización, operación en producción, IA). Proyectos: Meal Ordering, Claw & Soul y Greenhouse; fuera ClawPuzzle, programa de Fanshawe y Platzi. Kruger con deploys, monitoreo y troubleshooting. ATS 100% (15/15).",
+   "subidoEl": "2026-12-08T16:05:00Z"
+  },
+  {
+   "archivo": "Cover Letter - David Prado - Tailscale.pdf",
+   "assetId": "a6fc44af8559d9fb2220ef44d0a307b8",
+   "base": "Plantilla CoverLetter - David",
+   "cambios": [
+    {
+     "s": "Texto de la carta",
+     "t": "h"
+    },
+    {
+     "s": "I'm applying for the GTM Engineer role. The part of the posting that caught me was working next to the people who use what I build, deciding with them what's worth building, and staying on after launch to see if it helped. That's how I've worked for the last two years as an independent full-stack developer.",
+     "t": "+"
+    },
+    {
+     "s": "The clearest example started at my own part-time job. In the dietary department of a care residence, meal orders were still taken on paper, and mistakes with allergies and diets kept happening. I built a web app to replace that process and piloted it with 60+ residents over two shifts. It saved 10 to 20 minutes per service. I then took the per-shift consumption logs to the manager and the regional coordinator, and they approved it. Most of the work wasn't code. It was understanding how the team actually ran a service.",
+     "t": "+"
+    },
+    {
+     "s": "Before going independent I spent almost four years on company teams. At Kruger I led the order module of a logistics platform handling 5,000+ shipments a day. I built the payment collection and cash-on-delivery reconciliation services in NestJS and PostgreSQL, which meant matching every payment to the right order. I supported deployments on AWS through Jenkins, watched Datadog and Sentry, and went through Kibana logs when something broke.",
+     "t": "+"
+    },
+    {
+     "s": "Today I direct Claude Code and Codex every day. I write the spec first, read what the agent produces, and let tests keep the output reviewable. I've also set up my own skills, hooks and subagents for these tools. On the integration side, I connected headless Shopify through its GraphQL APIs, ran webhooks on AWS Lambda, and added affiliate and conversion tracking to an e-commerce project I co-founded. I haven't worked inside a CRM like Salesforce or HubSpot yet. I'd expect to learn the one your sales team uses quickly, since the job underneath is the same: clean data and clear logic.",
+     "t": "+"
+    },
+    {
+     "s": "I'm based in London, Ontario, and I'd be glad to talk about how I could help your sales team.",
+     "t": "+"
+    }
+   ],
+   "resumen": "Cover letter, título David Prado – GTM Engineer. Historia de la app de comidas (60+ residentes, 10–20 min por servicio), Kruger (conciliación de pagos, deploys, Datadog/Sentry/Kibana), agentes de código e integraciones; brecha de CRM declarada. li-human 79 PASS.",
+   "subidoEl": "2026-12-08T16:05:00Z"
+  }
+ ],
  "empresa": "Tailscale",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Aplicado",
+ "fechaAplicacion": "2026-12-08",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4496836075",
  "linkedinId": "4496836075",
  "modalidad": "Remoto",
  "moneda": "CAD",
  "n": 240,
- "notas": "2026-12-08: run diario. Distinto de app-117 (Software Engineer, Strategic Projects, descartado).",
+ "notas": "2026-12-08: run diario. Distinto de app-117 (Software Engineer, Strategic Projects, descartado).\n2026-12-08: aplicado con CV adaptado (1 pág., título Full-Stack Engineer · GTM Tooling & Workflow Automation, ATS 100%; Python sin \"(basic)\" a pedido de David) y cover letter (li-human 79 PASS). Brechas: CRM (declarada en la carta), plataformas de automatización tipo Zapier/n8n, scoring/enriquecimiento, growth experiments. Respuestas del formulario: sistema en producción (Kruger: deploys en AWS con Jenkins, Datadog/Sentry/CloudWatch, Kibana), herramienta para un equipo de negocio (app de inspecciones de Greenhouse) y por qué Tailscale (crecimiento bottom-up y señales de uso para Ventas; app de comidas de 2024).",
  "periodo": "año",
  "porQue": "Construye herramientas que otros usan y las mantiene después del lanzamiento (Greenhouse con ~30 usuarios, Horizon Place); SQL con PostgreSQL; APIs y automatización en TypeScript/Node (pipelines con BullMQ, Shopify GraphQL); agentes de código a diario (Claude Code, Codex); cerca del negocio como cofundador técnico de Claw & Soul.",
  "prioridad": 1,
- "proximoPaso": "Aplicar hoy en la web de Tailscale; en el CV, destacar herramientas internas, automatización y operación en producción.",
+ "proximoPaso": "Revisar el portal o el correo a los 7 días (15 dic) y a los 14 (22 dic). Si hay contacto en el equipo de Sales/RevOps, escribirle hoy.",
  "publicada": "2026-12-08",
  "puesto": "GTM Engineer",
  "salMax": 239860,
@@ -89,5 +306,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto en Canadá",
- "updatedAt": "2026-12-08T12:45:00Z"
+ "updatedAt": "2026-12-08T16:05:00Z"
 }

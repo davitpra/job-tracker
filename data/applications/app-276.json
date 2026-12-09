@@ -1,0 +1,109 @@
+{
+ "anios": "5+",
+ "brechas": "Piden 5+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1 (encaje real 90 %). Agencia con cliente no revelado: no aplica el Paso 6.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por 5+ años (encaje real 90 %)",
+  "max": 20,
+  "pct": 90,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "5+ años",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 18,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años de backend con TypeScript y Node.js"
+   },
+   {
+    "e": "PostgreSQL en Kruger, Greenhouse y Claw & Soul",
+    "n": 2,
+    "r": "SQL fuerte, PostgreSQL"
+   },
+   {
+    "e": "Claude Code y Codex con skills, hooks y subagentes",
+    "n": 2,
+    "r": "Agentes de código: varios a la vez, instrucciones y revisión"
+   },
+   {
+    "e": "Specs y tests en CI con agentes",
+    "n": 2,
+    "r": "Mostrar cómo la IA mejoró su productividad"
+   },
+   {
+    "e": "Urbano (5.000+ envíos/día), Kibana",
+    "n": 2,
+    "r": "Troubleshooting de sistemas de alto volumen"
+   },
+   {
+    "e": "BullMQ, pg-boss, outbox en Greenhouse",
+    "n": 2,
+    "r": "Concurrencia, idempotencia, reintentos, colas"
+   },
+   {
+    "e": "Datadog, Sentry, CloudWatch",
+    "n": 2,
+    "r": "Observabilidad (logs, métricas, trazas)"
+   },
+   {
+    "e": "Kruger, Greenhouse",
+    "n": 2,
+    "r": "Ownership y prevenir incidentes repetidos"
+   },
+   {
+    "e": "ADRs; Delphi remoto",
+    "n": 2,
+    "r": "Comunicación escrita y asíncrona remota"
+   },
+   {
+    "e": "Conciliación de cobros en Kruger",
+    "n": 2,
+    "r": "Explicar incidentes técnicos y financieros"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Jobgether (cliente fintech no revelado)",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499098673",
+ "linkedinId": "4499098673",
+ "modalidad": "Remoto",
+ "n": 276,
+ "notas": "2026-12-09: run diario.",
+ "porQue": "Fuera de los años, encaja en casi todo: TypeScript/Node con PostgreSQL, agentes de código a diario con skills, hooks y subagentes, colas con reintentos e idempotencia (BullMQ, pg-boss, outbox), soporte de producción de alto volumen con Datadog, Sentry y Kibana (Urbano, 5.000+ envíos/día) y conciliación de pagos (Kruger).",
+ "prioridad": 2,
+ "proximoPaso": "Aplicar por Jobgether; en el CV, poner primero colas, reintentos, observabilidad y agentes de código.",
+ "publicada": "2026-12-09",
+ "puesto": "Backend Engineer, Fintech Excellence",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "TypeScript y Node.js; PostgreSQL; agentes de código (varios agentes, instrucciones, revisión); incidentes en sistemas de alto volumen; concurrencia, idempotencia, reintentos, colas; observabilidad",
+ "techDes": [],
+ "techReq": [
+  "TypeScript",
+  "Node.js",
+  "SQL",
+  "PostgreSQL",
+  "IA / LLM",
+  "Kafka / colas"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto (zona horaria UTC-4 a UTC-9)",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

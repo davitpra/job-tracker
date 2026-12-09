@@ -1,0 +1,38 @@
+{
+ "anios": "5+",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "American Express",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499063891",
+ "linkedinId": "4499063891",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Modalidad no indicada"
+ ],
+ "n": 303,
+ "notas": "2026-12-09: run diario. Stack moderno muy cercano al suyo, pero Senior con 5+ años y en Calgary (Amex trabaja híbrido; fuera de Ontario solo vale remoto).",
+ "periodo": "año",
+ "publicada": "2026-12-09",
+ "puesto": "Senior Software Engineer II - Global Commercial Services Technology",
+ "salMax": 170000,
+ "salMin": 120000,
+ "salario": "CA$120,000–170,000/año",
+ "solicitantes": "36",
+ "stack": "React 19 y TypeScript, Next.js App Router, React Native (Expo), TanStack Query, Zustand, tRPC, Tailwind",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "TypeScript",
+  "Next.js",
+  "React Native",
+  "Tailwind"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Calgary, AB",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

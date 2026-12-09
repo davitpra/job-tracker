@@ -1,0 +1,83 @@
+{
+ "anios": "No indica",
+ "brechas": "Modalidad no indicada: confirmar si es remoto. Python sólido 🟡 (básico). 169 solicitantes.",
+ "busqueda": "contratos",
+ "clasif": {
+  "ajusteEncaje": "Stack TS/React es el núcleo (ya en Alto)",
+  "filtro": "Dudoso: Canadá, modalidad no indicada",
+  "max": 8,
+  "pct": 88,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contacto",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 7,
+  "requisitos": [
+   {
+    "e": "TypeScript núcleo; Python básico",
+    "n": 1,
+    "r": "Fundamentos sólidos en Python y TypeScript"
+   },
+   {
+    "e": "Vistas de operaciones en Kruger; reportes en Idukay",
+    "n": 2,
+    "r": "Interfaces React rápidas con muchos datos"
+   },
+   {
+    "e": "Greenhouse, Claw & Soul",
+    "n": 2,
+    "r": "Full stack de problema a software"
+   },
+   {
+    "e": "Greenhouse: causa del abandono de la herramienta anterior",
+    "n": 2,
+    "r": "Honestidad intelectual y validar resultados"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "contacto": "Anne Iarocci, publicó el aviso (ca.linkedin.com/in/anne-iarocci-8484304)",
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Fortech Engineering Ltd.",
+ "encaje": "Alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499030850",
+ "linkedinId": "4499030850",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 274,
+ "notas": "2026-12-09: run diario.",
+ "periodo": "año",
+ "porQue": "Interfaces React rápidas para muchos datos (vistas de operaciones en Kruger, reportes en Idukay), full stack de un problema a software en producción (Greenhouse, Claw & Soul), y validar resultados con los usuarios (Greenhouse: encontró por qué se abandonó la herramienta anterior). Software para ingenieros de edificios.",
+ "prioridad": 1,
+ "proximoPaso": "Preguntar a Anne Iarocci si el puesto es remoto; si sí, aplicar.",
+ "publicada": "2026-12-08",
+ "puesto": "Full-Stack Software Developer",
+ "salMax": 120000,
+ "salMin": 100000,
+ "salario": "CA$100,000–120,000/año + 10–20 % por desempeño",
+ "solicitantes": "169",
+ "stack": "Python y TypeScript; React para interfaces con muchos datos (AG Grid); PostgreSQL, Docker, Three.js; herramientas para ingeniería de edificios (HVAC, plomería, electricidad)",
+ "techDes": [
+  "PostgreSQL",
+  "Docker",
+  "Three.js",
+  "AG Grid"
+ ],
+ "techReq": [
+  "Python",
+  "TypeScript",
+  "React"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canadá (modalidad no indicada)",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

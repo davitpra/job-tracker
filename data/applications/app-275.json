@@ -1,0 +1,96 @@
+{
+ "anios": "1–2+",
+ "brechas": "Fuera de Ontario solo vale remoto y el aviso no dice modalidad. Métodos formales de UX (entrevistas, pruebas de usabilidad) 🟡. Sistemas distribuidos 🟡. El aviso menciona Master's Degree (confirmar si es requisito).",
+ "busqueda": "contratos",
+ "clasif": {
+  "filtro": "Dudoso: Bedford, NS (fuera de Ontario), modalidad no indicada",
+  "max": 16,
+  "pct": 81,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "empresa suma al CV",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 13,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "1–2+ años"
+   },
+   {
+    "e": "Herramientas internas en Greenhouse; soporte de producción en Kruger",
+    "n": 2,
+    "r": "Interés en on-call, SRE o herramientas internas"
+   },
+   {
+    "e": "Requisitos con H&S y RR. HH. en Greenhouse",
+    "n": 2,
+    "r": "Instinto de UX con usuarios"
+   },
+   {
+    "e": "Piloto con ~30 usuarios; sin método formal",
+    "n": 1,
+    "r": "Métodos de UX (entrevistas, usabilidad, prototipos)"
+   },
+   {
+    "e": "Formularios offline de inspección; sin evidencia formal",
+    "n": 1,
+    "r": "Reducir carga cognitiva en flujos complejos"
+   },
+   {
+    "e": "Diploma; AWS en Kruger y Claw & Soul",
+    "n": 1,
+    "r": "Fundamentos de CS, distribuidos y cloud"
+   },
+   {
+    "e": "Varios stacks (Angular, React, NestJS, PHP)",
+    "n": 2,
+    "r": "Aprender los lenguajes del equipo"
+   },
+   {
+    "e": "2 años independiente con clientes",
+    "n": 2,
+    "r": "Comunicación y ownership"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-09T14:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "IBM (Confluent)",
+ "encaje": "Alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4490886152",
+ "linkedinId": "4490886152",
+ "modalidad": "",
+ "moneda": "CAD",
+ "n": 275,
+ "notas": "2026-12-09: run diario. Equipo de Observability de Confluent (ahora parte de IBM).",
+ "periodo": "año",
+ "porQue": "Pide 1–2+ años y criterio de UX para herramientas internas: requisitos con usuarios no técnicos y piloto con ~30 usuarios (Greenhouse), soporte de producción con Datadog, Sentry y Kibana (Kruger), features de punta a punta.",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar en la web de IBM si acepta remoto desde Ontario; si sí, aplicar.",
+ "publicada": "2026-12-09",
+ "puesto": "Software Engineer (Full-Stack, UX-Focused) — Observability",
+ "salMax": 150000,
+ "salMin": 107000,
+ "salario": "CA$107,000–150,000/año",
+ "solicitantes": "68",
+ "stack": "Full stack con foco en UX para herramientas de observabilidad, on-call e incidentes de Confluent; investigación con usuarios; APIs y cloud-native",
+ "techDes": [
+  "Kafka / colas"
+ ],
+ "techReq": [
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Bedford, NS (modalidad no indicada)",
+ "updatedAt": "2026-12-09T14:50:00Z"
+}

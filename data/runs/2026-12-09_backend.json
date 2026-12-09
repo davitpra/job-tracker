@@ -1,0 +1,13 @@
+{
+ "busqueda": "backend",
+ "costoUsd": 0.05,
+ "createdAt": "2026-12-09T15:00:00Z",
+ "dataset": "PQjKrxrASgsx1ML0i",
+ "fecha": "2026-12-09",
+ "limite": 60,
+ "nota": "Mejor URL del día. Por aplicar: Trexo FDE Internal tools (Muy alto), Jobgether Backend Fintech (Medio, encaje real 90 %), Counterpart Health, Faire Growth. Evaluar: KingSett FDE (contrato $140–160/h), Autodesk Sr, Deloitte Mid-Level, Crewlia (dudosa). Ruido: Java (Element, Priceline), Python (TR, AlayaCare), Go (StackAdapt), 8+ (Deel), BC y AB. Repetidas: Jobber (app-244), Warner (app-259), Luxoft Calgary (app-223 con ID nuevo). Costo estimado.",
+ "run": "bZjFbf2H3CYdxbYki",
+ "total": 36,
+ "utiles": 8,
+ "utilesFuente": "tracker"
+}

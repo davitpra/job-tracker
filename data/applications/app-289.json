@@ -1,0 +1,35 @@
+{
+ "anios": "8+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Deel",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497902498",
+ "linkedinId": "4497902498",
+ "modalidad": "Remoto",
+ "moneda": "USD",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 289,
+ "notas": "2026-12-09: run diario. 8+ años. Jobgether republica la misma oferta (4499307421).",
+ "periodo": "año",
+ "publicada": "2026-12-09",
+ "puesto": "Senior Backend Engineer, NodeJS | LATAM + Canada",
+ "salMax": 130000,
+ "salMin": 60000,
+ "salario": "US$60,000–130,000/año",
+ "solicitantes": "28",
+ "stack": "Node.js y TypeScript, otro lenguaje de servidor, serverless en AWS",
+ "techDes": [],
+ "techReq": [
+  "Node.js",
+  "TypeScript",
+  "AWS"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto (LATAM y Canadá)",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}

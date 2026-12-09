@@ -1,0 +1,32 @@
+{
+ "anios": "8+",
+ "busqueda": "contratos",
+ "createdAt": "2026-12-09T14:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Electric Mind",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4491701776",
+ "linkedinId": "4491701776",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 305,
+ "notas": "2026-12-09: run diario.",
+ "publicada": "2026-12-09",
+ "puesto": "Senior Full Stack Developer - Salesforce (contrato)",
+ "salario": "",
+ "solicitantes": "30",
+ "stack": "Salesforce (4+ años) y Java/Spring Boot",
+ "techDes": [],
+ "techReq": [
+  "Salesforce",
+  "Java"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-12-09T14:55:00Z"
+}
