@@ -6,7 +6,7 @@ Contact: London, ON | (phone, email and links come from templates/cv-template.do
 Backend Software Engineer with 6+ years of experience, almost 4 of them on company teams. For the last 2, I’ve worked independently: I talk to the users, make the technical decisions and ship to production myself. I build backend and full stack systems with NestJS, PostgreSQL and React: payment reconciliation, event processing and background jobs. I use Claude Code and Codex daily, with specs and tests keeping the output reviewable.
 
 ## TECHNICAL SKILLS
-**Backend & data:** Node.js, NestJS, PostgreSQL, SQL, REST APIs, GraphQL, BullMQ, pg-boss, Python (basic)
+**Backend & data:** Node.js, NestJS, PostgreSQL, SQL, REST APIs, GraphQL, BullMQ, pg-boss, Python
 **Frontend:** JavaScript, TypeScript, React, Next.js, React Query / TanStack
 **Agentic coding:** Claude Code, Codex, custom skills, hooks and subagents, spec-driven development
 **Quality & operations:** Jest, Cypress, code reviews, CI/CD (GitHub Actions), Docker, AWS, Datadog, Sentry
