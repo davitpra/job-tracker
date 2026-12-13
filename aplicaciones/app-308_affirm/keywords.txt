@@ -1,0 +1,26 @@
+# required
+backend
+full stack | full-stack
+event processing | event-driven | events
+agentic coding
+code reviews | code review
+testing | tests | tested
+reconciliation | reconcile
+payment
+data model
+PostgreSQL
+SQL
+JavaScript
+React
+monitoring | metrics
+cross-team | requirements with
+# preferred
+Python
+batch processing | background jobs
+pipeline
+integrate | integrated
+# gaps
+Airflow
+Spark
+Horizon Portal
+data pipelines

@@ -1,0 +1,116 @@
+{
+ "anios": "1.5+",
+ "brechas": "Productos a escala 🟡: Kruger 5.000+ envíos/día; proyectos propios de decenas de usuarios. Título Backend y pipelines en Airflow/Spark: el día a día probablemente sea Python, y las otras ofertas de Affirm (app-92, app-124, app-286) piden backend Python/Kotlin; aquí Python es solo plus y David lo tiene básico. Sin Airflow ni Spark. Rol muy backend (desempate).",
+ "clasif": {
+  "max": 22,
+  "pct": 95,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "empresa suma al CV",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 21,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "1.5+ años"
+   },
+   {
+    "e": "Kruger (pedidos, cobros), Greenhouse con tests de integración",
+    "n": 2,
+    "r": "De problema de negocio a solución con varios componentes, código claro y testeado"
+   },
+   {
+    "e": "Kruger, Delphi, Idukay",
+    "n": 2,
+    "r": "Codebases grandes, debugging y code review"
+   },
+   {
+    "e": "Programa Fanshawe, trabajo independiente",
+    "n": 2,
+    "r": "Ownership del propio crecimiento"
+   },
+   {
+    "e": "Equipo distribuido en Delphi, ADRs",
+    "n": 2,
+    "r": "Comunicación verbal y escrita con equipo global"
+   },
+   {
+    "e": "Diploma Fanshawe + experiencia",
+    "n": 2,
+    "r": "Título o experiencia equivalente"
+   },
+   {
+    "e": "Trabajo independiente de punta a punta",
+    "n": 2,
+    "r": "Proactivo, organizado, curioso, autónomo"
+   },
+   {
+    "e": "NestJS, BullMQ/Redis, pg-boss",
+    "n": 2,
+    "r": "Full stack, backend, event o batch processing"
+   },
+   {
+    "e": "Kruger 5.000+ envíos/día; resto a escala chica",
+    "n": 1,
+    "r": "Diseñar, lanzar y mantener productos a escala"
+   },
+   {
+    "e": "Requisitos con H&S y RR. HH.; operaciones internas en Kruger",
+    "n": 2,
+    "r": "Comunicación y colaboración entre equipos"
+   },
+   {
+    "e": "Claude Code, Codex, skills, hooks, subagentes",
+    "n": 2,
+    "r": "Agentic coding"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-12-13T16:10:00Z",
+ "cvAdaptada": "Sí",
+ "empresa": "Affirm",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (David)",
+ "link": "https://www.linkedin.com/jobs/view/4500685538/",
+ "linkedinId": "4500685538",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 308,
+ "notas": "2026-12-13: la pasó David por LinkedIn. Mismo aviso en Greenhouse (7749753003). A diferencia de app-92/124/286, aquí Python es plus y no obligatorio.\n2026-12-13: CV adaptado (Backend Software Engineer, 1 página, ATS 100 %), respaldado en job-tracker/aplicaciones/app-308_affirm.",
+ "periodo": "año",
+ "porQue": "Reconciliación de transacciones y movimientos de dinero: en Kruger hizo servicios de cobro y conciliación de pago contra entrega (NestJS, PostgreSQL). Event/batch processing con BullMQ/Redis y pg-boss. Agentic coding diario (Claude Code, Codex, skills, hooks, subagentes). Pide solo 1.5+ años.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar con CV adaptado (Easy Apply o Greenhouse: https://job-boards.greenhouse.io/affirm/jobs/7749753003). Después: escribir a alguien del equipo Capital Orchestration.",
+ "publicada": "2026-12-10",
+ "puesto": "Software Engineer II, Backend (Capital Orchestration)",
+ "salMax": 175000,
+ "salMin": 125000,
+ "salario": "CA$125,000–175,000/año",
+ "solicitantes": "8",
+ "stack": "Backend y full stack; reconciliación de transacciones, pipelines de datos, event/batch processing, UX para equipos de negocio; agentic coding. Plus: Python, JavaScript/React, Airflow, Spark, Horizon Portal, SQL",
+ "techDes": [
+  "Python",
+  "JavaScript",
+  "React",
+  "Airflow",
+  "Spark",
+  "SQL"
+ ],
+ "techReq": [
+  "Agentic coding",
+  "Event processing",
+  "Batch processing"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá",
+ "updatedAt": "2026-12-13T16:25:00Z"
+}
