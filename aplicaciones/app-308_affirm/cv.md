@@ -17,10 +17,10 @@ Backend Software Engineer with 6+ years of experience, almost 4 of them on compa
 Self-employed | London, ON · Remote
 Web systems and AI products for small businesses and my own ventures, built with agentic coding.
 
-#### Claw & Soul · AI Pet Art E-commerce, Technical Co-Founder | Apr 2025 – Present
-- Built a BullMQ/Redis pipeline where Shopify webhook events trigger AI image analysis and generation.
-- Integrated headless Shopify through its GraphQL APIs, modeling the catalog with metaobjects.
-**Stack:** NestJS · TypeScript · PostgreSQL · BullMQ/Redis · Next.js · React · Shopify · GraphQL
+#### ClawPuzzle · AI personalization platform for Puzzle Salvaje, Ecuador | Aug 2026 – Oct 2026
+- Built the AI personalization platform for Puzzle Salvaje (**thousands of units sold**): a BullMQ/Redis pipeline runs vision-model analysis and fal.ai generation, connected to Shopify through its GraphQL API.
+- Redesigned the data model of an in-house generation engine and merged two repositories into a monorepo, removing **90+ obsolete files**, with unit and integration tests in CI.
+**Stack:** NestJS · TypeScript · PostgreSQL · Prisma · BullMQ/Redis · Next.js · React · Shopify · GraphQL
 
 #### Offline Inspection System · Ontario Greenhouses, London, ON | Aug 2026 – Oct 2026
 - Gathered requirements with Health & Safety and HR, then built an offline-first PWA for **~30 users**.
