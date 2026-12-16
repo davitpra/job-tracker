@@ -1,0 +1,22 @@
+{
+ "empresa": "INVOKE",
+ "puesto": "Forward Deployed Engineer",
+ "linkedinId": "4482127053",
+ "link": "https://www.linkedin.com/jobs/view/4482127053",
+ "busqueda": "fde",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-11-19",
+ "solicitantes": "144",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "tipo": "Permanente",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días). Híbrido en Montreal; automatización con RPA.",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "n": 315
+}

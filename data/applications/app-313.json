@@ -1,0 +1,30 @@
+{
+ "empresa": "IFS",
+ "puesto": "Forward Deployment Engineer",
+ "linkedinId": "4497676381",
+ "link": "https://www.linkedin.com/jobs/view/4497676381",
+ "busqueda": "fde",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-12-02",
+ "solicitantes": "25",
+ "ubicacion": "Ottawa, ON (híbrido)",
+ "tipo": "Permanente",
+ "cvAdaptada": "No",
+ "salario": "CA$97,000.00/yr - CA$130,000.00/yr",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días).",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Evaluar",
+ "encaje": "Medio",
+ "prioridad": 3,
+ "modalidad": "Híbrido",
+ "anios": "2–5",
+ "techReq": [
+  "Python",
+  "IA / LLM"
+ ],
+ "porQue": "2 a 5 años y menos de 25 postulantes. Despliegue de soluciones de IA con clientes.",
+ "brechas": "Pide dominio de Python y experiencia en despliegue de ML. Híbrido en Ottawa, lejos de London.",
+ "proximoPaso": "Decidir si Ottawa híbrido te sirve. Perfil: IA aplicada.",
+ "n": 313
+}

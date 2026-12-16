@@ -1,0 +1,22 @@
+{
+ "empresa": "Caylent",
+ "puesto": "Forward Deployed Engineer",
+ "linkedinId": "4486540710",
+ "link": "https://www.linkedin.com/jobs/view/4486540710",
+ "busqueda": "fde",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-11-26",
+ "solicitantes": "200",
+ "ubicacion": "Canada",
+ "tipo": "Permanente",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días). Encaje muy bueno: remoto con empleados en Canadá, 2–4 años, socio de Anthropic (agentes con Claude). Si encuentras un contacto en Caylent, se puede reabrir por la regla de 200+.",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "200+ solicitantes"
+ ],
+ "n": 314
+}

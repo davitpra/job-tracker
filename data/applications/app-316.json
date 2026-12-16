@@ -1,0 +1,22 @@
+{
+ "empresa": "Hopper",
+ "puesto": "Forward Deployed AI Engineer, Travel Intelligence",
+ "linkedinId": "4492519331",
+ "link": "https://www.linkedin.com/jobs/view/4492519331",
+ "busqueda": "fde",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-12-11",
+ "solicitantes": "95",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días). Entrenamiento y fine-tuning de modelos (post-training) con Python: rol de ML.",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Otra brecha técnica"
+ ],
+ "n": 316
+}

@@ -1,0 +1,15 @@
+{
+ "desde": "2026-12-16",
+ "estado": "En prueba",
+ "fechaEstado": "2026-12-16",
+ "keywords": "forward deployed engineer",
+ "limite": 20,
+ "modalidad": "sin filtro",
+ "nombre": "IA aplicada: Forward Deployed Engineer",
+ "orden": 6,
+ "proposito": "Perfil IA aplicada de la prueba de 2 semanas. Junto con AI Automation reemplazaría a Núcleo si pasan la validación.",
+ "ubicacion": "Canada",
+ "url": "https://www.linkedin.com/jobs/search/?keywords=forward%20deployed%20engineer&location=Canada&f_TPR=r86400",
+ "ventana": "24 h",
+ "vigilar": "Separada de AI Automation el 16 dic porque la búsqueda con IA ignora el OR (7 de 10 resultados combinados fueron FDE). 4 de 10 con 200+. Validar del 10 al 12 ene: 2 útiles únicas por día durante 3 días."
+}

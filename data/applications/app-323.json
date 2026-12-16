@@ -1,0 +1,23 @@
+{
+ "empresa": "Auxis",
+ "puesto": "Senior eCommerce Web Developer (Next.js / React)",
+ "linkedinId": "4503011820",
+ "link": "https://www.linkedin.com/jobs/view/4503011820",
+ "busqueda": "shopify",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-12-16",
+ "solicitantes": "34",
+ "ubicacion": "Mexico",
+ "tipo": "Contrato",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días). Solo México; 7+ años; e-commerce con Next.js y React.",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Autorización o residencia",
+  "Senior o 5+ años"
+ ],
+ "n": 323
+}

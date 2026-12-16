@@ -1,0 +1,15 @@
+{
+ "desde": "2026-12-16",
+ "estado": "En prueba",
+ "fechaEstado": "2026-12-16",
+ "keywords": "(\"shopify developer\" OR \"ecommerce developer\" OR \"e-commerce developer\") AND (contract OR contractor OR freelance)",
+ "limite": 30,
+ "modalidad": "sin filtro",
+ "nombre": "Contratos Shopify y e-commerce",
+ "orden": 8,
+ "proposito": "Perfil Shopify + IA de la prueba de 2 semanas. Reemplazaría a Contratos. Se corre a diario aunque traiga menos de 2 útiles.",
+ "ubicacion": "Latin America",
+ "url": "https://www.linkedin.com/jobs/search/?keywords=%28%22shopify%20developer%22%20OR%20%22ecommerce%20developer%22%20OR%20%22e-commerce%20developer%22%29%20AND%20%28contract%20OR%20contractor%20OR%20freelance%29&location=Latin%20America&f_TPR=r86400",
+ "ventana": "24 h",
+ "vigilar": "Prueba del 16 dic (30 días, 9 ofertas): 7 de 9 eran desarrollo Shopify o e-commerce. Ojo con las que exigen vivir en un país (Auxis: solo México). Validar del 10 al 12 ene: solo relevancia."
+}

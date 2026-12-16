@@ -1,0 +1,22 @@
+{
+ "empresa": "EY",
+ "puesto": "Toronto - Forward Deployed Engineer - Rapid Innovation Lab",
+ "linkedinId": "4488641266",
+ "link": "https://www.linkedin.com/jobs/view/4488641266",
+ "busqueda": "fde",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-12-02",
+ "solicitantes": "200",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días).",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "200+ solicitantes"
+ ],
+ "n": 318
+}

@@ -1,0 +1,23 @@
+{
+ "empresa": "Sagan Recruitment",
+ "puesto": "Frontend Developer",
+ "linkedinId": "4500925592",
+ "link": "https://www.linkedin.com/jobs/view/4500925592",
+ "busqueda": "shopify",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-12-13",
+ "solicitantes": "32",
+ "ubicacion": "Latin America",
+ "tipo": "Permanente",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días). Shopify y Magento; US$2.000–2.400 al mes; solo LatAm y el Caribe.",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Salario bajo",
+  "Autorización o residencia"
+ ],
+ "n": 322
+}

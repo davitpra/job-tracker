@@ -1,0 +1,22 @@
+{
+ "empresa": "Cohere",
+ "puesto": "Forward Deployed Engineer, Sovereign AI",
+ "linkedinId": "4434680951",
+ "link": "https://www.linkedin.com/jobs/view/4434680951",
+ "busqueda": "fde",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-11-29",
+ "solicitantes": "200",
+ "ubicacion": "Vancouver, British Columbia, Canada",
+ "tipo": "Permanente",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días). También publicado en Ottawa (4383939143).",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "200+ solicitantes"
+ ],
+ "n": 319
+}

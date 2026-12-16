@@ -1,0 +1,30 @@
+{
+ "empresa": "Publicis Sapient",
+ "puesto": "Senior Shopify Plus Developer [Contractor/Temporary]",
+ "linkedinId": "4498858874",
+ "link": "https://www.linkedin.com/jobs/view/4498858874",
+ "busqueda": "shopify",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-12-05",
+ "solicitantes": "25",
+ "ubicacion": "São Paulo y Bogotá (contractor temporal; mismo puesto en dos ciudades)",
+ "tipo": "Contrato",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días). También publicado en Bogotá (4498869599).",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Evaluar",
+ "encaje": "Medio",
+ "prioridad": 3,
+ "modalidad": "Remoto",
+ "anios": "5+ en e-commerce",
+ "techReq": [
+  "Shopify",
+  "TypeScript"
+ ],
+ "porQue": "Shopify Plus y e-commerce; experiencia con temas Liquid y headless.",
+ "brechas": "Senior 5+ años en e-commerce con Shopify Plus. Probablemente exige vivir en Brasil, Colombia, Costa Rica o Argentina.",
+ "proximoPaso": "Confirmar si acepta contractors desde Canadá antes de postular.",
+ "n": 311
+}

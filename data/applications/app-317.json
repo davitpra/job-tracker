@@ -1,0 +1,22 @@
+{
+ "empresa": "Future Electronics",
+ "puesto": "Applied AI Engineer – Agents & Automation",
+ "linkedinId": "4496359198",
+ "link": "https://www.linkedin.com/jobs/view/4496359198",
+ "busqueda": "automation",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-11-30",
+ "solicitantes": "162",
+ "ubicacion": "Kirkland, Quebec, Canada",
+ "tipo": "Permanente",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días). Kirkland, QC, presencial. Agentes y automatización con Claude: buen tema, mala ubicación.",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "n": 317
+}

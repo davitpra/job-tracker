@@ -1,0 +1,30 @@
+{
+ "empresa": "Scout Global",
+ "puesto": "Founding Forward Deployed Engineer",
+ "linkedinId": "4499953675",
+ "link": "https://www.linkedin.com/jobs/view/4499953675",
+ "busqueda": "fde",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-12-16",
+ "solicitantes": "165",
+ "ubicacion": "Toronto, ON (modalidad no indicada)",
+ "tipo": "Permanente",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días).",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Evaluar",
+ "encaje": "Medio",
+ "prioridad": 3,
+ "modalidad": "",
+ "anios": "No indica",
+ "techReq": [
+  "IA / LLM",
+  "APIs"
+ ],
+ "porQue": "Agentes de IA integrados a sistemas y APIs del cliente, de principio a fin y en trato directo con clientes: lo que hiciste en Claw & Soul y en la plataforma de invernaderos. El aviso valora lo construido más que los años.",
+ "brechas": "Founding (tope Medio). Agencia de reclutamiento, cliente sin nombre. Modalidad no indicada. 165 postulantes el mismo día.",
+ "proximoPaso": "Postular hoy si te interesa y escribir al reclutador de Scout Global. Perfil: IA aplicada.",
+ "n": 312
+}

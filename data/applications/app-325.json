@@ -1,0 +1,22 @@
+{
+ "empresa": "Darwin Recruitment",
+ "puesto": "OroCommerce Developer (DRWN)",
+ "linkedinId": "4501233709",
+ "link": "https://www.linkedin.com/jobs/view/4501233709",
+ "busqueda": "shopify",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-12-14",
+ "solicitantes": "25",
+ "ubicacion": "Mexico City, Mexico City, Mexico",
+ "tipo": "Permanente",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días). OroCommerce con PHP y Symfony.",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Otro stack como núcleo"
+ ],
+ "n": 325
+}

@@ -1,0 +1,37 @@
+{
+ "empresa": "Proxify",
+ "puesto": "Senior Shopify Developer",
+ "linkedinId": "4452437870",
+ "link": "https://www.linkedin.com/jobs/view/4452437870",
+ "busqueda": "shopify",
+ "fuente": "LinkedIn (Apify)",
+ "publicada": "2026-11-25",
+ "solicitantes": "115",
+ "ubicacion": "Remoto (aviso publicado en Argentina; Proxify dice que no importa dónde vivas)",
+ "tipo": "Contrato",
+ "cvAdaptada": "No",
+ "salario": "",
+ "notas": "2026-12-16: prueba de URLs combinadas en Apify (run bvbmReudcWf08Bcbr, ventana de 30 días).",
+ "createdAt": "2026-12-16T20:05:00Z",
+ "updatedAt": "2026-12-16T20:05:00Z",
+ "estado": "Evaluar",
+ "encaje": "Medio",
+ "prioridad": 2,
+ "modalidad": "Remoto",
+ "anios": "3+ en Shopify Plus, 5+ en JS/TS/React",
+ "techReq": [
+  "Shopify",
+  "Liquid",
+  "TypeScript",
+  "React",
+  "GraphQL"
+ ],
+ "techDes": [
+  "Next.js",
+  "Node.js"
+ ],
+ "porQue": "Temas en Liquid y apps de Shopify; headless con Next.js y la API de Shopify en Claw & Soul; TypeScript y React en el núcleo del CV.",
+ "brechas": "Senior: pide 3+ años en Shopify Plus y 5+ en JS/TS/React. Shopify Functions, Checkout Extensibility y A/B testing. 115 postulantes y 3 semanas publicada.",
+ "proximoPaso": "Confirmar que acepta vivir en Canadá y postular en la web de Proxify (red de contractors). Perfil: Shopify + IA.",
+ "n": 310
+}
