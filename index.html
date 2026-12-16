@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tracker de aplicaciones</title>
+<meta name="claude:search" content="Tracker personal de postulaciones a empleos de tecnología, con lista de ofertas, estado, encaje y seguimiento de cada una. Tiene pestañas de métricas de respuesta y ritmo, tecnologías pedidas, motivos de descarte, búsquedas guardadas y la rúbrica de clasificación. Funciona como un CRM o pipeline de búsqueda laboral.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -61,6 +62,14 @@ nav.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accen
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
 .grid{display:grid;gap:16px}
 .g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+/* Cortes de Métricas: dos por fila en escritorio, una en pantallas angostas; tablas compactas sin scroll. */
+.g-cortes{grid-template-columns:repeat(auto-fit,minmax(min(100%,560px),1fr))}
+table.corte{font-size:13px;table-layout:fixed}
+table.corte th{text-transform:none;letter-spacing:0;font-size:12px;line-height:1.25;padding:6px 4px;vertical-align:bottom}
+table.corte td{padding:7px 4px}
+table.corte th:first-child,table.corte td:first-child{width:auto;padding-left:0}
+table.corte th.num,table.corte td.num{width:12.5%;white-space:nowrap}
+table.corte th.pc,table.corte td.pc{width:12.5%}
 .g4{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
 .g5{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
 h2.sect{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:10px 0 -6px;font-family:var(--body)}
@@ -139,6 +148,13 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .s-of{background:var(--ok);color:#fff}
 .s-rech{background:var(--bad-soft);color:var(--bad)}
 .s-sin{background:var(--line);color:var(--muted)}
+/* Estado editable en la tabla: se ve como la píldora, pero es un select. */
+.selest{appearance:none;-webkit-appearance:none;border:1px solid transparent;border-radius:999px;padding:2px 20px 2px 9px;font:inherit;font-size:12px;font-weight:600;line-height:1.45;white-space:nowrap;cursor:pointer;max-width:168px;
+  background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);
+  background-position:calc(100% - 11px) calc(50% - 1px),calc(100% - 8px) calc(50% - 1px);background-size:4px 4px,4px 4px;background-repeat:no-repeat}
+.selest:hover{border-color:currentColor}
+.selest option{background:var(--surface);color:var(--ink);font-weight:500}
+.selest:disabled{opacity:.55;cursor:progress}
 .s-desc{background:transparent;color:var(--muted);border:1px dashed var(--line)}
 .prio{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;font:600 12px var(--mono);border:1px solid var(--line)}
 .prio.p1{background:var(--warm);color:#fff;border-color:var(--warm)}
@@ -174,6 +190,48 @@ dialog::backdrop{background:rgba(10,14,20,.5)}
 .form label.wide{grid-column:1/-1}
 .form input,.form select,.form textarea{font-size:14px;color:var(--ink);font-weight:400}
 .req{display:grid;grid-template-columns:28px 1fr;gap:4px 8px;font-size:14px}
+/* Brechas: una fila por brecha, ordenadas por gravedad, con el nivel a la izquierda. */
+.brx{display:grid;gap:6px;margin-top:10px}
+.brx-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.brx-head h4{font:600 13px var(--body);margin:0;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.brx-tags{display:flex;gap:6px;flex-wrap:wrap}
+.brx-tag{font:600 11px var(--body);border-radius:999px;padding:1px 8px;background:var(--bg);border:1px solid var(--line);color:var(--c,var(--muted))}
+.brow{display:grid;grid-template-columns:20px 1fr;gap:9px;align-items:start;border-left:3px solid var(--c);background:var(--bg);border-radius:0 8px 8px 0;padding:7px 11px;font-size:13.5px;line-height:1.45}
+.brow .bi{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--c);color:var(--surface);font:700 11px/1 var(--mono);margin-top:1px}
+.brow b{font-weight:600}
+.brow .be{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+.brx-none{font-size:13px;color:var(--muted)}
+/* Stack del aviso: un chip por tecnología, con ✓ si ya la tienes y ✕ si no. */
+.stk{display:grid;gap:8px;margin-top:10px}
+.stk-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.stk-head h4{font:600 13px var(--body);margin:0;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.stk-bar{display:flex;height:8px;border-radius:999px;overflow:hidden;background:var(--line);flex:1 1 90px;max-width:200px}
+.stk-bar i{display:block;height:100%}
+.stk-row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:8px;align-items:start}
+.stk-row .lbl{font-size:12px;font-weight:600;color:var(--muted);padding-top:4px}
+.tchips{display:flex;flex-wrap:wrap;gap:5px}
+.tc{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:7px;padding:2px 8px 2px 5px;font-size:13px;font-weight:500;color:var(--ink);white-space:nowrap}
+.tc i{display:grid;place-items:center;width:15px;height:15px;border-radius:4px;font:700 10px/1 var(--mono);flex:none}
+.tc.yes{background:var(--ok-soft);border-color:transparent}
+.tc.yes i{background:var(--ok);color:var(--surface)}
+.tc.no{background:var(--bad-soft);border-color:transparent}
+.tc.no i{background:var(--bad);color:var(--surface)}
+.tc.opt{background:var(--bg);color:var(--muted)}
+.tc.opt i{background:var(--line);color:var(--muted)}
+@media (max-width:460px){.stk-row{grid-template-columns:1fr}.stk-row .lbl{padding-top:0}}
+/* Cabecera de la oferta: quién es la empresa y de qué va el puesto, antes de los campos. */
+.ofc{display:grid;gap:10px;margin:0 0 4px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.ofc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.ofc-role{font:700 19px/1.2 var(--display);text-wrap:balance}
+.ofc-co{font-size:13px;color:var(--muted);margin-top:3px}
+.ofc-chips{display:flex;flex-wrap:wrap;gap:5px}
+.ofc-chips span{font-size:12px;font-weight:500;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:2px 9px;white-space:nowrap}
+.ofc-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.ofc-box{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:9px 11px}
+.ofc-box h5{font:600 11px var(--body);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 4px}
+.ofc-box p{margin:0;font-size:13.5px;line-height:1.5}
+.ofc-box p.ph{color:var(--muted)}
+.btn.icon{width:30px;height:30px;padding:0;display:grid;place-items:center;font-size:15px;line-height:1;border-radius:8px;flex:none}
 .diff .h{font-weight:600;margin-top:8px}
 .diff .m{color:var(--bad);text-decoration:line-through}
 .diff .p{color:var(--ok)}
@@ -235,7 +293,7 @@ svg text{fill:var(--muted);font:11px var(--body)}
   <form method="dialog" id="dlgForm">
     <div class="dlg-head">
       <div><h2 id="dlgTitle" style="margin:0">Oferta</h2><div class="sub" id="dlgSub"></div></div>
-      <button class="btn" type="button" id="dlgClose">Cerrar</button>
+      <button class="btn icon" type="button" id="dlgClose" aria-label="Cerrar" title="Cerrar (Esc)">✕</button>
     </div>
     <div class="dlg-body" id="dlgBody"></div>
     <div class="dlg-foot">
@@ -252,8 +310,15 @@ const ORDEN_ESTADO={"Entrevista final":0,"Entrevista técnica":1,"Entrevista rec
 const ENCAJES=["Muy alto","Alto","Medio","Bajo"];
 const SENALES=["","Vista en LinkedIn","CV descargado","Respondió"];
 const MOTIVOS=["Senior o 5+ años","Híbrido o presencial","Modalidad no indicada","200+ solicitantes","Python como núcleo","Otro stack como núcleo","Java/Kotlin, .NET o C#","Móvil nativo","Otra brecha técnica","Rol distinto o por debajo del nivel","Salario bajo","Autorización o residencia","Francés","Duplicada o ya aplicaste en la empresa","Falta información","Oferta cerrada","Otro"];
+/* Plataforma por la que aplicaste. PANEL = las que tienen un panel de candidato donde ver el estado. */
+const PLATAFORMAS=["","LinkedIn Easy Apply","Indeed","Workday","Greenhouse","Lever","Ashby","iCIMS","Taleo","SuccessFactors","SmartRecruiters","Workable","BambooHR","Formulario propio","Email o reclutador","Otra"];
+const PANEL=new Set(["Workday","iCIMS","Taleo","SuccessFactors","SmartRecruiters","Greenhouse","Indeed"]);
+/* Perfil con el que aplicaste (prueba de 2 semanas desde el 4 ene 2027). */
+const PERFILES=["Shopify + IA","IA aplicada","Full-stack"];
 const FAMILIAS=["Full Stack","Frontend","Backend","Mobile","IA / ML","Forward Deployed","Software Engineer genérico"];
 const APLICADAS=new Set(["Aplicado","Entrevista recruiter","Entrevista técnica","Entrevista final","Oferta","Rechazado","Sin respuesta"]);
+/* llegoA = etapa más alta a la que llegó la aplicación. No baja aunque después pase a Rechazado. */
+const ETAPAS=["Entrevista recruiter","Entrevista técnica","Entrevista final","Oferta"];
 const S={apps:[],busq:[],runs:[],rubrica:null,loaded:false,error:null,f:{q:"",estado:"Todas",encaje:"",tipo:"",sort:"prio"},techView:"mercado",techCat:"Todas",taxo:null,ritmoDias:30};
 let DB=null, DL=null;
 
@@ -264,9 +329,19 @@ const pct=(a,b)=>b?Math.round(a*100/b):0;
 function estadoColor(e){return {"Por aplicar":"var(--warm)","Evaluar":"var(--warn)","Aplicado":"var(--accent)","Entrevista recruiter":"var(--ok)","Entrevista técnica":"var(--ok)","Entrevista final":"var(--ok)","Oferta":"var(--ok)","Rechazado":"var(--bad)","Sin respuesta":"var(--muted)","Descartada":"var(--line)"}[e]||""}
 function estadoCls(e){return {"Por aplicar":"s-por","Evaluar":"s-eval","Aplicado":"s-apl","Rechazado":"s-rech","Sin respuesta":"s-sin","Descartada":"s-desc","Oferta":"s-of"}[e]||(String(e).startsWith("Entrevista")?"s-int":"")}
 const isSenior=a=>/\b(senior|sr\.?|staff|lead|founding|principal)\b/i.test(a.puesto||"")||a.nivel==="Senior";
-const revisada=a=>!!a.senal||/^Entrevista|Oferta/.test(a.estado||"");
+const llegoEntrevista=a=>ETAPAS.includes(a.estado)||ETAPAS.includes(a.llegoA);
+const revisada=a=>!!a.senal||llegoEntrevista(a);
 const encRank=a=>{const i=ENCAJES.indexOf(a.encaje);return i<0?9:i};
 const conContacto=a=>!!(a.contacto&&String(a.contacto).trim());
+/* Revisar el portal al día 7 y al 14 si no hubo señal ni respuesta. fechaPortal = última vez que lo revisaste. */
+function portalPendiente(a){
+  if(a.estado!=="Aplicado"||a.senal||a.fechaRespuesta||!a.fechaAplicacion) return null;
+  if(!(a.portal||PANEL.has(a.plataforma))) return null;
+  const d=diasDesde(a.fechaAplicacion); if(d<7) return null;
+  const hito=d>=14?14:7, desde=addD(String(a.fechaAplicacion).slice(0,10),hito);
+  if(a.fechaPortal&&String(a.fechaPortal).slice(0,10)>=desde) return null;
+  return {hito,d};
+}
 const pendienteWeb=a=>a.estado==="Aplicado"&&/^Aplicar en la web de la empresa/i.test(a.proximoPaso||"")&&["Alto","Muy alto"].includes(a.encaje);
 
 /* ---------- data ---------- */
@@ -309,12 +384,17 @@ function renderBanner(){
   if(S.error&&S.loaded) parts.push(`<div class="notice">${esc(S.error)}</div>`);
   const pend=S.apps.filter(pendienteWeb);
   if(pend.length) parts.push(`<div class="notice info"><b>Falta aplicar en la web de la empresa (${pend.length}):</b><ul>${pend.map(a=>`<li><a href="#aplicaciones" data-open="${esc(a.id)}">${esc(a.empresa)}, ${esc(a.puesto)}</a></li>`).join("")}</ul></div>`);
+  const rev=S.apps.map(a=>[a,portalPendiente(a)]).filter(x=>x[1]).sort((x,y)=>y[1].d-x[1].d);
+  if(rev.length) parts.push(`<div class="notice info"><b>Revisar el portal del candidato (${rev.length}):</b><ul>${rev.map(([a,p])=>`<li><a href="#aplicaciones" data-open="${esc(a.id)}">${esc(a.empresa)}, ${esc(a.puesto)}</a> <span class="muted">· ${esc(a.plataforma||"portal")} · día ${p.d}${p.hito===14?" (si no hay nada, pásala a Sin respuesta)":""}</span>
+    ${a.portal?` · <a href="${esc(a.portal)}" target="_blank" rel="noopener">Abrir portal ↗</a>`:` · <span class="muted">falta el link del portal</span>`} · <button type="button" class="btn" style="padding:1px 8px;font-size:12px" data-revise="${esc(a.id)}">Revisado hoy</button></li>`).join("")}</ul></div>`);
   if(S.backup&&S.backup.ultimo&&S.loaded){
     const nb=S.apps.filter(a=>String(a.updatedAt||a.createdAt||"")>S.backup.ultimo).length;
     parts.push(`<div class="status">Respaldo en GitHub: ${fmtD(S.backup.ultimo)}${S.backup.repo?` · <a href="https://github.com/${esc(S.backup.repo)}" target="_blank" rel="noopener">${esc(S.backup.repo)}</a>`:""}${nb?` · <b>${nb} ${nb===1?"cambio":"cambios"} sin respaldar</b>: se suben la próxima vez que trabajes el tracker con Claude`:" · todo respaldado"}</div>`);
   }
   b.innerHTML=parts.join("");
   b.querySelectorAll("[data-open]").forEach(el=>el.addEventListener("click",e=>{e.preventDefault();openApp(el.dataset.open)}));
+  b.querySelectorAll("[data-revise]").forEach(el=>el.addEventListener("click",async()=>{ if(!DB) return; el.disabled=true;
+    try{ await DB.doc("applications/"+el.dataset.revise).update({fechaPortal:isoL(new Date()),updatedAt:new Date().toISOString()}); }catch(e){ el.disabled=false; el.textContent="No se pudo guardar"; } }));
 }
 
 /* ---------- Aplicaciones ---------- */
@@ -328,6 +408,7 @@ function filtered(){
     return true;});
   const by={prio:(a,b)=>(ORDEN_ESTADO[a.estado]??9)-(ORDEN_ESTADO[b.estado]??9)||(a.prioridad??5)-(b.prioridad??5)||encRank(a)-encRank(b)||String(b.fechaAplicacion||"").localeCompare(String(a.fechaAplicacion||"")),
     fecha:(a,b)=>String(b.fechaAplicacion||b.createdAt||"").localeCompare(String(a.fechaAplicacion||a.createdAt||"")),
+    publicada:(a,b)=>String(b.publicada||"").localeCompare(String(a.publicada||""))||(b.n||0)-(a.n||0),
     empresa:(a,b)=>String(a.empresa).localeCompare(String(b.empresa)),
     n:(a,b)=>(b.n||0)-(a.n||0)}[f.sort];
   return r.sort(by);
@@ -355,6 +436,22 @@ function segbarHtml(counts){
     return `<button type="button" class="pseg" data-estado="${esc(e)}" aria-pressed="${S.f.estado===e}" title="${esc(e)}: ${n} (${pct(n)} %)" style="flex:${n};--c:${estadoColor(e)||"var(--line)"}">${pct(n)>=8?`<span>${esc(CORTO[e]||e)} · ${pct(n)}%</span>`:`<span class="sr">${esc(e)} ${n}</span>`}</button>`}).join("")}</div>`:"";
   return `<div class="pipe-wrap">${franja}<div class="pipe" role="group" aria-label="Filtrar por estado">${cell("Todas",total,"Todas","pall")}${fases}</div></div>`;
 }
+/* Estado desde la tabla: escribe solo lo que cambia, sube llegoA si la etapa es más alta
+   y pone la fecha de aplicación si pasa a aplicada y no tenía. */
+function selEstadoHtml(a){
+  const extra=a.estado&&!ESTADOS.includes(a.estado)?`<option selected>${esc(a.estado)}</option>`:"";
+  return `<select class="pill ${estadoCls(a.estado)} selest" data-setestado="${esc(a.id)}" title="Cambiar el estado" aria-label="Estado de ${esc(a.empresa||"")}">${ESTADOS.map(e=>`<option ${e===a.estado?"selected":""}>${esc(e)}</option>`).join("")}${extra}</select>`;
+}
+async function setEstado(id,estado,el){
+  const a=S.apps.find(x=>x.id===id); if(!a||!DB||a.estado===estado) return;
+  const prev=a.estado, patch={estado,updatedAt:new Date().toISOString()};
+  if(ETAPAS.indexOf(estado)>ETAPAS.indexOf(a.llegoA)) patch.llegoA=estado;
+  if(APLICADAS.has(estado)&&!a.fechaAplicacion) patch.fechaAplicacion=isoL(new Date());
+  el.disabled=true;
+  try{ await DB.doc("applications/"+id).update(patch); }
+  catch(err){ el.value=prev; const s=$("#subline"); if(s) s.textContent="No se pudo cambiar el estado ("+((err&&err.code)||"error")+")."; }
+  finally{ el.disabled=false; }
+}
 function vApps(v){
   const counts={}; S.apps.forEach(a=>counts[a.estado]=(counts[a.estado]||0)+1);
   const rows=filtered();
@@ -364,20 +461,20 @@ function vApps(v){
       <input type="search" id="fq" placeholder="Buscar empresa, puesto, stack, contacto…" value="${esc(S.f.q)}" aria-label="Buscar">
       <select id="fenc" aria-label="Encaje"><option value="">Encaje: todos</option>${[...ENCAJES,"Sin dato"].map(e=>`<option ${S.f.encaje===e?"selected":""}>${e}</option>`).join("")}</select>
       <select id="ftipo" aria-label="Tipo"><option value="">Tipo: todos</option>${["Permanente","Contrato"].map(e=>`<option ${S.f.tipo===e?"selected":""}>${e}</option>`).join("")}</select>
-      <select id="fsort" aria-label="Orden"><option value="prio" ${S.f.sort==="prio"?"selected":""}>Orden: estado y prioridad</option><option value="fecha" ${S.f.sort==="fecha"?"selected":""}>Orden: fecha de aplicación</option><option value="empresa" ${S.f.sort==="empresa"?"selected":""}>Orden: empresa</option><option value="n" ${S.f.sort==="n"?"selected":""}>Orden: más nuevas</option></select>
+      <select id="fsort" aria-label="Orden"><option value="prio" ${S.f.sort==="prio"?"selected":""}>Orden: estado y prioridad</option><option value="fecha" ${S.f.sort==="fecha"?"selected":""}>Orden: fecha de aplicación</option><option value="publicada" ${S.f.sort==="publicada"?"selected":""}>Orden: fecha de publicación</option><option value="empresa" ${S.f.sort==="empresa"?"selected":""}>Orden: empresa</option><option value="n" ${S.f.sort==="n"?"selected":""}>Orden: más nuevas</option></select>
     </div>
     ${segbarHtml(counts)}
     <div class="tablewrap"><table>
-      <thead><tr><th>P</th><th>Empresa y puesto</th><th>Estado</th><th>Encaje</th><th>Tipo</th><th>Modalidad</th><th>Aplicada</th><th>Señal</th><th>Próximo paso</th></tr></thead>
+      <thead><tr><th>P</th><th>Empresa y puesto</th><th>Estado</th><th>Encaje</th><th>Tipo</th><th>Modalidad</th><th>Publicada</th><th>Aplicada</th><th>Próximo paso</th></tr></thead>
       <tbody>${rows.map(a=>`<tr data-id="${esc(a.id)}" tabindex="0">
         <td>${a.prioridad?`<span class="prio p${a.prioridad}">${a.prioridad}</span>`:""}</td>
         <td><div class="co">${esc(a.empresa)}</div><div class="role">${esc(a.puesto)}</div></td>
-        <td><span class="pill ${estadoCls(a.estado)}">${esc(a.estado)}</span></td>
+        <td>${selEstadoHtml(a)}</td>
         <td class="small">${esc(a.encaje||"")}</td>
         <td class="small">${esc(a.tipo||"")}</td>
         <td class="small">${esc(a.modalidad||"")}${a.ubicacion?`<div class="muted">${esc(a.ubicacion)}</div>`:""}</td>
-        <td class="small" style="white-space:nowrap">${fmtD(a.fechaAplicacion)}</td>
-        <td>${a.senal?`<span class="sig">${esc(a.senal)}</span>`:""}</td>
+        <td class="small" style="white-space:nowrap">${a.publicada?`${fmtD(a.publicada)}<div class="muted">${(d=>d<=0?"hoy":d===1?"hace 1 día":`hace ${d} días`)(diasDesde(a.publicada))}</div>`:""}</td>
+        <td class="small" style="white-space:nowrap">${fmtD(a.fechaAplicacion)}${a.plataforma?`<div class="muted">${esc(a.plataforma)}</div>`:""}</td>
         <td class="next">${esc(a.proximoPaso||"")}</td></tr>`).join("")||`<tr><td colspan="9" class="empty">No hay ofertas con estos filtros.</td></tr>`}</tbody>
     </table></div>
     <div class="status">${rows.length} de ${S.apps.length} ofertas</div>
@@ -387,6 +484,11 @@ function vApps(v){
   $("#ftipo").onchange=e=>{S.f.tipo=e.target.value;render()};
   $("#fsort").onchange=e=>{S.f.sort=e.target.value;render()};
   v.querySelectorAll("[data-estado]").forEach(b=>b.onclick=()=>{const e=b.dataset.estado;S.f.estado=(S.f.estado===e&&e!=="Todas")?"Todas":e;render()});
+  v.querySelectorAll("[data-setestado]").forEach(s=>{
+    s.onclick=e=>e.stopPropagation();
+    s.onkeydown=e=>e.stopPropagation();
+    s.onchange=e=>{e.stopPropagation();setEstado(s.dataset.setestado,s.value,s)};
+  });
   v.querySelectorAll("tbody tr[data-id]").forEach(tr=>{tr.onclick=()=>openApp(tr.dataset.id);tr.onkeydown=e=>{if(e.key==="Enter")openApp(tr.dataset.id)}});
 }
 
@@ -394,11 +496,11 @@ function vApps(v){
 const FIELDS=[
  ["empresa","Empresa"],["puesto","Puesto"],["estado","Estado","sel",ESTADOS],["prioridad","Prioridad (1–4)","num"],
  ["encaje","Encaje","sel",["",...ENCAJES]],["tipo","Tipo","sel",["","Permanente","Contrato"]],["modalidad","Modalidad","sel",["","Remoto","Híbrido","Presencial"]],["ubicacion","Ubicación"],
- ["fuente","Fuente"],["link","Link","url"],["publicada","Publicada","date"],["fechaAplicacion","Fecha de aplicación","date"],
- ["senal","Señal de revisión","sel",SENALES],["fechaSenal","Fecha de la señal","date"],["fechaRespuesta","Primera respuesta","date"],["solicitantes","Solicitantes"],
+ ["fuente","Fuente"],["plataforma","Plataforma donde aplicaste","sel",PLATAFORMAS],["portal","Portal del candidato (link)","url"],["fechaPortal","Última revisión del portal","date"],["link","Link","url"],["publicada","Publicada","date"],["fechaAplicacion","Fecha de aplicación","date"],
+ ["senal","Señal de revisión","sel",SENALES],["fechaSenal","Fecha de la señal","date"],["fechaRespuesta","Primera respuesta","date"],["llegoA","Llegó a (etapa más alta)","sel",["",...ETAPAS]],["solicitantes","Solicitantes"],
  ["salario","Salario (texto del aviso)"],["salMin","Salario mín.","num"],["salMax","Salario máx.","num"],["moneda","Moneda","sel",["","CAD","USD","GBP","EUR"]],["periodo","Periodo","sel",["","año","hora","mes"]],
- ["anios","Años pedidos"],["cvAdaptada","CV adaptado","sel",["","Sí","No"]],["busqueda","Búsqueda (id)"],
- ["contacto","Contacto","wide"],["familia","Familia del puesto (vacío = según el título)","sel",["",...FAMILIAS]],["techReq","Tecnologías requeridas (separadas por coma)","tags"],["techDes","Tecnologías deseables (separadas por coma)","tags"],["stack","Stack (texto del aviso)","area"],["porQue","Por qué encajas","area"],["brechas","Brechas o riesgos","area"],["proximoPaso","Próximo paso","area"],["notas","Notas","area"]];
+ ["anios","Años pedidos"],["cvAdaptada","CV adaptado","sel",["","Sí","No"]],["rolObjetivo","Perfil con el que aplicaste","sel",["",...PERFILES]],["busqueda","Búsqueda (id)"],
+ ["sector","Sector o industria"],["tamano","Tamaño de la empresa"],["empresaQue","Qué hace la empresa","area"],["rolQue","De qué trata el puesto","area"],["contacto","Contacto","wide"],["familia","Familia del puesto (vacío = según el título)","sel",["",...FAMILIAS]],["techReq","Tecnologías requeridas (separadas por coma)","tags"],["techDes","Tecnologías deseables (separadas por coma)","tags"],["stack","Stack (texto del aviso)","area"],["porQue","Por qué encajas","area"],["brechas","Brechas o riesgos","area"],["proximoPaso","Próximo paso","area"],["notas","Notas","area"]];
 let CUR=null, delArm=false;
 function fieldHtml([k,label,type,opts],a){
   const val=a[k]??""; const id="f_"+k;
@@ -423,22 +525,114 @@ function cvHtml(list){
   <p class="small">${esc(cv.resumen||"")}</p><div class="diff small">${(cv.cambios||[]).map(x=>`<div class="${x.t==="h"?"h":x.t==="-"?"m":"p"}">${x.t==="h"?"":x.t+" "}${esc(x.s)}</div>`).join("")}</div></details>`).join("")}</details>`;
 }
 const FMAP=Object.fromEntries(FIELDS.map(f=>[f[0],f]));
-const SPAN2=["empresa","puesto","link","salario","fuente"];
+const SPAN2=["empresa","puesto","link","salario","fuente","portal"];
 /* Secciones del detalle: lo que decides arriba, el aviso, el encaje, el seguimiento y el resto. */
 const GROUPS=[
- {t:"Estado y próximo paso",cls:"",keys:["estado","prioridad","encaje","cvAdaptada","proximoPaso"]},
- {t:"La oferta",cls:"",keys:["empresa","puesto","link","fuente","tipo","modalidad","ubicacion","anios","publicada","solicitantes"]},
- {t:"Encaje con tu perfil",cls:"c1",keys:["familia","techReq","techDes","stack","porQue","brechas"],clasif:true,techs:true},
+ {t:"Estado y próximo paso",cls:"",keys:["estado","prioridad","encaje","cvAdaptada","rolObjetivo","proximoPaso"]},
+ {t:"La oferta",cls:"",head:true,keys:["empresa","puesto","link","fuente","sector","tamano","tipo","modalidad","ubicacion","anios","publicada","solicitantes","empresaQue","rolQue"]},
+ {t:"Encaje con tu perfil",cls:"c1",keys:["familia","porQue"],clasif:true,techs:true,stack:true,brechas:true},
  {col:[
-   {t:"Seguimiento",cls:"c2",keys:["fechaAplicacion","fechaRespuesta","senal","fechaSenal","contacto"]},
+   {t:"Seguimiento",cls:"c2",keys:["fechaAplicacion","plataforma","portal","fechaPortal","fechaRespuesta","senal","fechaSenal","llegoA","contacto"]},
    {t:"Salario",cls:"c2",keys:["salario","salMin","salMax","moneda","periodo"]}]},
 ];
 function techNoteHtml(a){
-  const t=techsOf(a); if(!t.any) return `<p class="small muted" style="margin:8px 0 0">Familia según el título: <b>${esc(familiaDe(a))}</b> · nivel: <b>${esc(nivelDe(a))}</b>. Sin tecnologías cargadas.</p>`;
-  const p=perfilSet(), falta=[...t.req,...t.des].filter(k=>!p.has(k));
-  return `<p class="small" style="margin:8px 0 0"><span class="muted">Familia: <b>${esc(familiaDe(a))}</b> · nivel: <b>${esc(nivelDe(a))}</b> · </span>${falta.length?`Brechas calculadas: <b>${falta.map(esc).join(", ")}</b>`:`<span style="color:var(--ok)">Tienes todas las tecnologías que pide.</span>`}${t.legacy?' <span class="muted">(leídas del texto de Stack)</span>':""}</p>`;
+  const t=techsOf(a);
+  return `<p class="small muted" style="margin:8px 0 0">Familia según el título: <b>${esc(familiaDe(a))}</b> · nivel: <b>${esc(nivelDe(a))}</b>${t.any?(t.legacy?" · tecnologías leídas del texto de Stack":""):" · sin tecnologías cargadas"}</p>`;
 }
-function secHtml(g,a){ return `<section class="dsec"><h3>${g.t}</h3><div class="form ${g.cls}">${g.keys.map(k=>fieldHtml(FMAP[k],a)).join("")}</div>${g.techs?techNoteHtml(a):""}${g.clasif?clasifHtml(a.clasif):""}</section>`; }
+/* Stack del aviso: chips ordenados por categoría (lenguajes, frontend, backend…), con su estado a la vista. */
+function tcHtml(k,has,opt){
+  const cls=has?"yes":(opt?"opt":"no"), ic=has?"✓":(opt?"◦":"✕");
+  return `<span class="tc ${cls}" title="${esc(TECH_CAT[k]||"Otra")} · ${has?"ya la tienes":(opt?"deseable que no tienes":"no la tienes")}"><i aria-hidden="true">${ic}</i>${esc(k)}</span>`;
+}
+function stackHtml(a){
+  const t=techsOf(a), p=perfilSet();
+  const ord=k=>{const i=TAXO.findIndex(([c])=>c===TECH_CAT[k]); return i<0?99:i};
+  const sort=l=>[...l].sort((x,y)=>ord(x)-ord(y)||String(x).localeCompare(String(y)));
+  const req=sort(t.req), des=sort(t.des);
+  const tiene=req.filter(k=>p.has(k)).length;
+  return `<div class="stk"><div class="stk-head"><h4>Stack que pide</h4>
+      ${req.length?`<span class="small"><b>${tiene} de ${req.length}</b> requeridas</span><span class="stk-bar" aria-hidden="true"><i style="flex:${tiene};background:var(--ok)"></i><i style="flex:${req.length-tiene};background:var(--bad)"></i></span>`:""}
+      ${t.legacy?'<span class="small muted">leídas del texto del aviso</span>':""}</div>
+    ${req.length?`<div class="stk-row"><span class="lbl">Requeridas</span><div class="tchips">${req.map(k=>tcHtml(k,p.has(k),false)).join("")}</div></div>`:""}
+    ${des.length?`<div class="stk-row"><span class="lbl">Deseables</span><div class="tchips">${des.map(k=>tcHtml(k,p.has(k),true)).join("")}</div></div>`:""}
+    ${t.any?(req.length&&tiene===req.length?'<div class="brx-none" style="color:var(--ok)">Tienes todo lo requerido.</div>':""):`<div class="brx-none">Sin tecnologías cargadas.${a.stack?" El texto del aviso está abajo.":""}</div>`}
+    <details class="dsub"><summary>Texto del aviso y edición de tecnologías</summary><div class="form c1" style="margin-top:8px">${fieldHtml(FMAP.techReq,a)}${fieldHtml(FMAP.techDes,a)}${fieldHtml(FMAP.stack,a)}</div></details></div>`;
+}
+/* Brechas en una sola lista, de lo más grave a lo menos: tecnologías que pide y no tienes,
+   requisitos de la rúbrica a medias o sin cumplir, y las notas escritas, una por línea. */
+const BRN={falta:{t:"Falta",c:"var(--bad)",i:"✕"},parcial:{t:"Parcial",c:"var(--warn)",i:"~"},riesgo:{t:"Riesgo",c:"var(--warm)",i:"!"},deseable:{t:"Deseable",c:"var(--muted)",i:"◦"},nota:{t:"Nota",c:"var(--accent)",i:"i"}};
+const BRORD=["falta","parcial","riesgo","deseable","nota"];
+function nivelBrecha(s){
+  const t=String(s).toLowerCase();
+  if(/🟡|parcial/.test(s)) return "parcial";
+  if(/no figura|no aparece|no consta|sin experiencia|no tiene|no cumple|no hay|nunca |falta\b/.test(t)) return "falta";
+  if(/deseable|opcional|nice to have/.test(t)) return "deseable";
+  if(/prioridad|tope |solicitantes|take-home|proceso|senior|salario|años|visa|autorizaci[oó]n|presencial|h[ií]brido|franc[eé]s|cerrad/.test(t)) return "riesgo";
+  return "nota";
+}
+function splitBrechas(txt){
+  const raw=String(txt||"").replace(/\s+/g," ").trim(); if(!raw) return [];
+  const prot=raw.replace(/\b(RR|HH|aprox|etc|ej|Sr|Jr|vs|hs|h|min|p)\./g,"$1\u0001");
+  const parts=prot.split(/(?<=[.;])\s+/).map(s=>s.replace(/\u0001/g,".").trim()).filter(Boolean);
+  const out=[];
+  for(const p of parts){
+    const c=p.replace(/^[("«“¿¡]+/,"").charAt(0);
+    const minus=c&&c===c.toLowerCase()&&c!==c.toUpperCase();
+    if(out.length&&(p.length<16||minus)) out[out.length-1]+=" "+p; else out.push(p);
+  }
+  return out.map(s=>s.replace(/[.;]+$/,"").trim()).filter(Boolean);
+}
+function brechaRow(nivel,texto,extra){
+  const n=BRN[nivel]||BRN.nota, s=String(texto);
+  const m=s.match(/^([\s\S]{3,56}?)(:\s+|\s+→\s+|\s+—\s+|\s+\()([\s\S]+)$/);
+  const cuerpo=m?`<b>${esc(m[1])}</b>${esc(m[2])}${esc(m[3])}`:(s.length<=46?`<b>${esc(s)}</b>`:esc(s));
+  return `<div class="brow" style="--c:${n.c}"><span class="bi" title="${n.t}" aria-hidden="true">${n.i}</span><span><span class="sr">${n.t}: </span>${cuerpo}${extra?`<span class="be">${esc(extra)}</span>`:""}</span></div>`;
+}
+function brechasHtml(a){
+  const items=[], t=techsOf(a), p=perfilSet();
+  let techOk=false;
+  if(t.any){
+    const fr=[...t.req].filter(k=>!p.has(k)), fd=[...t.des].filter(k=>!p.has(k));
+    if(fr.length) items.push({nivel:"falta",texto:`Tecnologías requeridas que no tienes: ${fr.join(", ")}`});
+    if(fd.length) items.push({nivel:"deseable",texto:`Deseables que no tienes: ${fd.join(", ")}`});
+    techOk=!fr.length&&!fd.length;
+  }
+  ((a.clasif||{}).requisitos||[]).filter(r=>r.n<2).forEach(r=>items.push({nivel:r.n===0?"falta":"parcial",texto:String(r.r||""),extra:r.e?`Lo que tienes: ${r.e}`:""}));
+  splitBrechas(a.brechas).forEach(s=>items.push({nivel:nivelBrecha(s),texto:s}));
+  const cnt={}; items.forEach(i=>cnt[i.nivel]=(cnt[i.nivel]||0)+1);
+  const tags=BRORD.filter(k=>cnt[k]).map(k=>`<span class="brx-tag" style="--c:${BRN[k].c}">${cnt[k]} ${BRN[k].t.toLowerCase()}</span>`).join("");
+  items.sort((x,y)=>BRORD.indexOf(x.nivel)-BRORD.indexOf(y.nivel));
+  return `<div class="brx"><div class="brx-head"><h4>Brechas y riesgos</h4><div class="brx-tags">${tags}</div></div>
+    ${items.map(i=>brechaRow(i.nivel,i.texto,i.extra)).join("")}
+    ${techOk?'<div class="brx-none" style="color:var(--ok)">Tienes todas las tecnologías que pide el aviso.</div>':""}
+    ${items.length?"":'<div class="brx-none">Nada cargado: ni tecnologías faltantes, ni requisitos a medias, ni notas.</div>'}
+    <details class="dsub"><summary>Editar el texto de las brechas</summary><div class="form c1" style="margin-top:8px">${fieldHtml(FMAP.brechas,a)}</div></details></div>`;
+}
+/* Cabecera del detalle: el puesto y la empresa en una línea, los datos que la definen en chips,
+   y dos cajas cortas: qué hace la empresa y de qué va el puesto. */
+function ofertaHtml(a){
+  if(!a.empresa&&!a.puesto) return "";
+  const ch=[];
+  ch.push(`<span title="Familia del puesto">${esc(familiaDe(a))}</span>`,`<span title="Nivel según el título">${esc(nivelDe(a))}</span>`);
+  if(a.tipo) ch.push(`<span>${esc(a.tipo)}</span>`);
+  if(a.modalidad) ch.push(`<span>${esc(a.modalidad)}</span>`);
+  if(a.anios) ch.push(`<span title="Experiencia que pide">${esc(a.anios)} años</span>`);
+  if(a.salario) ch.push(`<span title="Salario del aviso">${esc(a.salario)}</span>`);
+  if(a.solicitantes) ch.push(`<span title="Solicitantes cuando se leyó el aviso">${esc(a.solicitantes)} solicitantes</span>`);
+  if(a.publicada){ const d=diasDesde(a.publicada); ch.push(`<span title="Publicada el ${esc(fmtD(a.publicada))}">${d<=0?"publicada hoy":d===1?"publicada ayer":`publicada hace ${d} días`}</span>`); }
+  if(a.sector) ch.push(`<span title="Sector">${esc(a.sector)}</span>`);
+  if(a.tamano) ch.push(`<span title="Tamaño de la empresa">${esc(a.tamano)}</span>`);
+  if(a.fuente) ch.push(`<span title="Fuente">${esc(a.fuente)}</span>`);
+  const emp=a.empresaQue?`<p>${esc(a.empresaQue)}</p>`:'<p class="ph">Sin cargar todavía: complétalo abajo, en “Qué hace la empresa”.</p>';
+  const rol=a.rolQue?`<p>${esc(a.rolQue)}</p>`:(a.stack?`<p class="ph">${esc(a.stack)}<br><span style="font-size:12px">Del texto del aviso. Escribe “De qué trata el puesto” abajo para reemplazarlo.</span></p>`:'<p class="ph">Sin cargar todavía: complétalo abajo, en “De qué trata el puesto”.</p>');
+  return `<div class="ofc">
+    <div class="ofc-top"><div><div class="ofc-role">${esc(a.puesto||"Puesto sin dato")}</div>
+      <div class="ofc-co">${[a.empresa,a.ubicacion].filter(Boolean).map(esc).join(" · ")}</div></div>
+      ${a.link?`<a class="btn" style="padding:4px 11px;font-size:13px;text-decoration:none" href="${esc(a.link)}" target="_blank" rel="noopener">Abrir aviso ↗</a>`:""}</div>
+    <div class="ofc-chips">${ch.join("")}</div>
+    <div class="ofc-cols"><div class="ofc-box"><h5>La empresa</h5>${emp}</div><div class="ofc-box"><h5>El puesto</h5>${rol}</div></div></div>`;
+}
+function secHtml(g,a){ return `<section class="dsec"><h3>${g.t}</h3>${g.head?ofertaHtml(a):""}<div class="form ${g.cls}">${g.keys.map(k=>fieldHtml(FMAP[k],a)).join("")}</div>${g.techs?techNoteHtml(a):""}${g.stack?stackHtml(a):""}${g.brechas?brechasHtml(a):""}${g.clasif?clasifHtml(a.clasif):""}</section>`; }
 function openApp(id){
   const a=id?S.apps.find(x=>x.id===id):{estado:"Por aplicar"};
   if(!a) return;
@@ -475,6 +669,7 @@ $("#dlgForm").addEventListener("submit",async e=>{
   e.preventDefault(); if(!DB) return;
   const data=collect(), st=$("#dlgStatus"), now=new Date().toISOString();
   if(!data.empresa){ st.textContent="Falta la empresa."; return; }
+  { const rk=e=>ETAPAS.indexOf(e); if(rk(data.estado)>rk(data.llegoA)) data.llegoA=data.estado; }
   $("#dlgSave").disabled=true; st.textContent="Guardando…";
   try{
     if(CUR){
@@ -502,13 +697,14 @@ function bars(items,{alt=false,max=null,suffix="",cls=""}={}){
   const m=max??Math.max(1,...items.map(i=>i[1]));
   return items.map(([k,v,extra])=>`<div class="bar-row ${cls}"><span title="${esc(k)}" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(k)}</span><div class="bar-track"><div class="bar-fill ${alt?"alt":""}" style="width:${Math.max(2,v*100/m)}%"></div></div><span class="num mono" style="text-align:right">${v}${suffix}${extra?`<span class="muted"> ${extra}</span>`:""}</span></div>`).join("")||`<div class="muted small">Sin datos todavía.</div>`;
 }
-function donut(part,total,label){
-  const r=52,c=2*Math.PI*r,f=total?part/total:0;
-  return `<svg viewBox="0 0 140 140" width="140" height="140" role="img" aria-label="${esc(label)}: ${part} de ${total}">
-   <circle cx="70" cy="70" r="${r}" fill="none" stroke="var(--line)" stroke-width="16"/>
-   <circle cx="70" cy="70" r="${r}" fill="none" stroke="var(--ok)" stroke-width="16" stroke-dasharray="${c*f} ${c}" transform="rotate(-90 70 70)" stroke-linecap="butt"/>
-   <text x="70" y="68" text-anchor="middle" style="font:700 24px var(--display);fill:var(--ink)">${pct(part,total)}%</text>
-   <text x="70" y="88" text-anchor="middle">${part} de ${total}</text></svg>`;
+/* Dona por segmentos: segs = [{t, c, n}], en orden de dibujo. */
+function donutSeg(segs,center,sub,label){
+  const total=segs.reduce((s,x)=>s+x.n,0), r=52, c=2*Math.PI*r, gap=segs.filter(x=>x.n).length>1?2:0; let off=0;
+  const arcs=total?segs.filter(s=>s.n).map(s=>{const len=c*s.n/total; const el=`<circle cx="70" cy="70" r="${r}" fill="none" stroke="${s.c}" stroke-width="16" stroke-dasharray="${Math.max(len-gap,1)} ${c}" stroke-dashoffset="${-off}"><title>${esc(s.t)}: ${s.n}</title></circle>`; off+=len; return el}).join(""):"";
+  return `<svg viewBox="0 0 140 140" width="150" height="150" role="img" aria-label="${esc(label)}">
+   <circle cx="70" cy="70" r="${r}" fill="none" stroke="var(--line)" stroke-width="16"/><g transform="rotate(-90 70 70)">${arcs}</g>
+   <text x="70" y="70" text-anchor="middle" style="font:700 24px var(--display);fill:var(--ink)">${center}</text>
+   <text x="70" y="88" text-anchor="middle">${esc(sub)}</text></svg>`;
 }
 function weekKey(d){const x=new Date(d+"T12:00:00");const day=(x.getDay()+6)%7;x.setDate(x.getDate()-day);return x.toISOString().slice(0,10)}
 function columns(data,{h=170,keys,colors,labels}){
@@ -529,18 +725,34 @@ function columns(data,{h=170,keys,colors,labels}){
 function corte(rows,fn,orden){
   const g={}; rows.forEach(a=>{const k=fn(a); (g[k]=g[k]||[]).push(a)});
   const keys=orden?orden.filter(k=>g[k]):Object.keys(g).sort((a,b)=>g[b].length-g[a].length);
-  return `<table><thead><tr><th></th><th class="num">Aplicadas</th><th class="num">Revisadas</th><th class="num">%</th><th class="num">Entrevistas</th><th class="num">Rechazos</th></tr></thead><tbody>${keys.map(k=>{const r=g[k];const rv=r.filter(revisada).length;
-   return `<tr style="cursor:default"><td>${esc(k)}</td><td class="num">${r.length}</td><td class="num">${rv}</td><td class="num"><b>${pct(rv,r.length)} %</b></td><td class="num">${r.filter(a=>/^Entrevista|Oferta/.test(a.estado)).length}</td><td class="num">${r.filter(a=>a.estado==="Rechazado").length}</td></tr>`}).join("")}</tbody></table>`;
+  return `<table class="corte"><thead><tr><th></th><th class="num">Aplicadas</th><th class="num" style="white-space:normal">Con respuesta</th><th class="num">Señal</th><th class="num">Entrevista</th><th class="num">Rechazo</th><th class="num pc" style="white-space:normal" title="Entrevistas sobre las que tuvieron respuesta">% entrevista</th></tr></thead><tbody>${keys.map(k=>{const r=g[k]; const c={ent:0,sen:0,rech:0}; r.forEach(a=>{const x=resultado(a); if(x in c)c[x]++}); const resp=c.ent+c.sen+c.rech;
+   return `<tr style="cursor:default"><td>${esc(k)}</td><td class="num">${r.length}</td><td class="num">${resp}</td><td class="num">${c.sen}</td><td class="num">${c.ent}</td><td class="num">${c.rech}</td><td class="num">${resp<MIN_RESP?`<span class="muted" title="Menos de ${MIN_RESP} con respuesta: muy pocas para un %">·</span>`:`<b>${pct(c.ent,resp)} %</b>`}</td></tr>`}).join("")}</tbody></table>`;
 }
+/* Resultado de cada aplicada, de la etapa más alta a la más baja:
+   ent = llegó a entrevista u oferta (aunque después la rechazaran) · rech = rechazada · sen = señal de revisión
+   sin = sin respuesta (estado, o Aplicado sin señal con 14 días o más) · esp = todavía dentro de los 14 días.
+   Las métricas de resultados cuentan solo ent + sen + rech: de las sin respuesta no sabes si alguien las vio. */
+const MIN_RESP=5;
+const diasDesde=iso=>Math.round((new Date(isoL(new Date())+"T12:00:00")-new Date(String(iso).slice(0,10)+"T12:00:00"))/864e5);
+function resultado(a){
+  if(llegoEntrevista(a)) return "ent";
+  if(a.estado==="Rechazado") return "rech";
+  if(a.senal) return "sen";
+  if(a.estado==="Sin respuesta") return "sin";
+  if(a.estado==="Aplicado"&&a.fechaAplicacion&&diasDesde(a.fechaAplicacion)>=14) return "sin";
+  return "esp";
+}
+const RES={ent:{t:"Entrevista u oferta",c:"var(--ok)"},sen:{t:"Con señal",c:"var(--accent)"},rech:{t:"Rechazada",c:"var(--bad)"},sin:{t:"Sin respuesta",c:"color-mix(in srgb,var(--muted) 45%,var(--surface))"},esp:{t:"Esperando",c:"var(--line)"}};
 /* ---------- Ritmo (por día y por semana) ---------- */
 const isoL=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const addD=(iso,n)=>{const x=new Date(iso+"T12:00:00");x.setDate(x.getDate()+n);return isoL(x)};
 const dow=iso=>(new Date(iso+"T12:00:00").getDay()+6)%7; // 0 = lunes
 const DIAS=["Lun","Mar","Mié","Jue","Vie","Sáb","Dom"];
+const META_DIA=5; // meta: 5 aplicaciones por día hábil
 const aprox=a=>/aplicaci[oó]n aproximada/i.test(a.notas||"");
-function dayChart(data,{h=190,avg=0}){
+function dayChart(data,{h=190,avg=0,meta=0}){
   const n=data.length, pad=30, W=Math.max(1000,n*20+pad+8), step=(W-pad-8)/n, bw=Math.max(6,Math.min(26,step-6));
-  const maxV=Math.max(1,...data.map(d=>d.p+d.c)), y=v=>h-22-(v/maxV)*(h-46);
+  const maxV=Math.max(1,meta,...data.map(d=>d.p+d.c)), y=v=>h-22-(v/maxV)*(h-46);
   const lblEvery=n<=14?1:n<=31?2:7;
   let g=[0,Math.ceil(maxV/2),maxV].filter((t,i,a)=>a.indexOf(t)===i).map(t=>`<line x1="${pad}" x2="${W-6}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${pad-6}" y="${y(t)+4}" text-anchor="end">${t}</text>`).join("");
   data.forEach((d,i)=>{const x=pad+i*step+(step-bw)/2, tot=d.p+d.c, wk=dow(d.iso)>4;
@@ -550,9 +762,10 @@ function dayChart(data,{h=190,avg=0}){
     if(tot) g+=`<text x="${x+bw/2}" y="${yy-4}" text-anchor="middle" style="fill:var(--ink)">${tot}</text>`;
     if(d.today) g+=`<rect x="${pad+i*step+1}" y="16" width="${step-2}" height="${h-38}" fill="none" stroke="var(--accent)" stroke-dasharray="3 3" rx="4"/>`;
     if(i%lblEvery===0||d.today) g+=`<text x="${x+bw/2}" y="${h-6}" text-anchor="middle" ${d.today?'style="fill:var(--ink);font-weight:600"':""}>${d.today?"hoy":(n<=14?DIAS[dow(d.iso)].slice(0,2)+" ":"")+(+d.iso.slice(8))}</text>`;});
-  if(avg>0) g+=`<line x1="${pad}" x2="${W-6}" y1="${y(avg)}" y2="${y(avg)}" stroke="var(--ok)" stroke-dasharray="5 4" stroke-width="1.5"/>`;
+  if(avg>0) g+=`<line x1="${pad}" x2="${W-6}" y1="${y(avg)}" y2="${y(avg)}" stroke="var(--muted)" stroke-dasharray="5 4" stroke-width="1.5"/>`;
+  if(meta>0) g+=`<line x1="${pad}" x2="${W-6}" y1="${y(meta)}" y2="${y(meta)}" stroke="var(--ok)" stroke-width="2"/><text x="${W-8}" y="${y(meta)-5}" text-anchor="end" style="fill:var(--ok);font-weight:600">meta ${meta}</text>`;
   return `<div style="overflow-x:auto"><svg viewBox="0 0 ${W} ${h}" width="100%" style="min-width:${Math.round(W*.62)}px;display:block" role="img" aria-label="Aplicaciones por día">${g}</svg></div>
-  <div class="legend"><span><i style="background:var(--accent)"></i>Permanente</span><span><i style="background:var(--warm)"></i>Contrato</span><span><i style="background:var(--bg);border:1px solid var(--line)"></i>Fin de semana</span>${avg>0?`<span><i style="background:none;border-top:2px dashed var(--ok);height:0;border-radius:0"></i>Promedio ${avg.toFixed(1)} por día hábil</span>`:""}</div>`;
+  <div class="legend"><span><i style="background:var(--accent)"></i>Permanente</span><span><i style="background:var(--warm)"></i>Contrato</span><span><i style="background:var(--bg);border:1px solid var(--line)"></i>Fin de semana</span>${meta>0?`<span><i style="background:var(--ok);height:2px;border-radius:0;vertical-align:3px"></i>Meta ${meta} por día hábil</span>`:""}${avg>0?`<span><i style="background:none;border-top:2px dashed var(--muted);height:0;border-radius:0;vertical-align:3px"></i>Tu promedio: ${avg.toFixed(1)} por día hábil</span>`:""}</div>`;
 }
 function ritmo(apl){
   const hoy=isoL(new Date());
@@ -563,47 +776,72 @@ function ritmo(apl){
   const N=S.ritmoDias||30, desde=addD(hoy,-(N-1)), dias=[]; let habN=0,totN=0;
   for(let x=desde;x<=hoy;x=addD(x,1)){const b=byDay[x]||{p:0,c:0}; dias.push({iso:x,p:b.p,c:b.c,today:x===hoy}); if(dow(x)<5)habN++; totN+=b.p+b.c;}
   const apN=dias.reduce((s,x)=>s+((byDay[x.iso]||{}).ap||0),0);
-  const porDow=DIAS.map((k,i)=>[k,fe.filter(x=>dow(x.d)===i).length]);
-  const apTot=fe.filter(x=>aprox(x.a)).length, sinFecha=apl.length-fe.length;
+  const sinFecha=apl.length-fe.length;
   return {
     diario:`<div class="panel"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap"><h2>Ritmo por día</h2>
       <div class="chips" role="group" aria-label="Rango">${[14,30,60].map(k=>`<button class="chip" data-rd="${k}" aria-pressed="${N===k}">${k} días</button>`).join("")}</div></div>
-      <p class="small muted" style="margin-top:-4px">${totN} aplicaciones en ${N} días · ${dias.filter(x=>x.p+x.c).length} días activos · ${habN?(totN/habN).toFixed(1):"0"} por día hábil.${sinFecha?` ${sinFecha} aplicadas sin fecha no aparecen.`:""}</p>
-      ${dayChart(dias,{avg:habN?totN/habN:0})}
-      ${apN?`<div class="small muted" style="margin-top:6px">${apN} de estas fechas son aproximadas (reconstruidas el 18 nov), por eso algunas se agrupan en un solo día.</div>`:""}</div>`,
-    dow:`<div class="panel"><h2>Qué día de la semana aplicas</h2><p class="small muted" style="margin-top:-4px">Todas las aplicadas con fecha${apTot?` (${apTot} con fecha aproximada)`:""}.</p>${bars(porDow)}</div>`
+      <p class="small muted" style="margin-top:-4px">${totN} aplicaciones en ${N} días · ${dias.filter(x=>x.p+x.c).length} días activos · ${habN?(totN/habN).toFixed(1):"0"} por día hábil · llegaste a la meta de ${META_DIA} en ${dias.filter(x=>dow(x.iso)<5&&x.p+x.c>=META_DIA).length} de ${habN} días hábiles.${sinFecha?` ${sinFecha} aplicadas sin fecha no aparecen.`:""}</p>
+      ${dayChart(dias,{avg:habN?totN/habN:0,meta:META_DIA})}
+      ${apN?`<div class="small muted" style="margin-top:6px">${apN} de estas fechas son aproximadas (reconstruidas el 18 nov), por eso algunas se agrupan en un solo día.</div>`:""}</div>`
   };
 }
 
 function vMetricas(v){
   const apl=S.apps.filter(a=>APLICADAS.has(a.estado));
-  const rev=apl.filter(revisada).length, ent=apl.filter(a=>/^Entrevista/.test(a.estado)).length, of=apl.filter(a=>a.estado==="Oferta").length, rech=apl.filter(a=>a.estado==="Rechazado").length;
+  const cnt={ent:0,sen:0,rech:0,sin:0,esp:0}; apl.forEach(a=>cnt[resultado(a)]++);
+  const resp=cnt.ent+cnt.sen+cnt.rech, cerradas=apl.length-cnt.esp;
+  const rev=apl.filter(a=>["ent","sen","rech"].includes(resultado(a))&&revisada(a)).length;
+  const of=apl.filter(a=>a.estado==="Oferta"||a.llegoA==="Oferta").length;
+  const sinAuto=apl.filter(a=>a.estado==="Aplicado"&&resultado(a)==="sin").length;
+  const sinEtapa=apl.filter(a=>(a.senal==="Respondió"||a.fechaRespuesta)&&!llegoEntrevista(a)).length;
   const R=ritmo(apl);
+  const dot=c=>`<i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${c};margin-right:6px;vertical-align:-1px"></i>`;
+  const leyenda=["ent","sen","rech"].map(k=>`<div style="display:flex;justify-content:space-between;gap:12px;padding:3px 0"><span>${dot(RES[k].c)}${RES[k].t}</span><span class="mono">${cnt[k]} <span class="muted">${pct(cnt[k],resp)} %</span></span></div>`).join("");
+  const franja=["ent","sen","rech","sin","esp"].filter(k=>cnt[k]).map(k=>`<div title="${RES[k].t}: ${cnt[k]}" style="flex:${cnt[k]};background:${RES[k].c};min-width:4px;display:flex;align-items:center;justify-content:center;font:600 11px var(--body);color:${k==="sin"||k==="esp"?"var(--ink)":"#fff"};overflow:hidden;white-space:nowrap">${pct(cnt[k],apl.length)>=9?`${k==="esp"?"Esperan":RES[k].t} · ${cnt[k]}`:""}</div>`).join("");
   v.innerHTML=`<div class="grid">
    <div class="grid g4">
     <div class="tile"><div class="k">Aplicadas</div><div class="v">${apl.length}</div><div class="d">${S.apps.filter(a=>a.estado==="Por aplicar").length} por aplicar · ${S.apps.filter(a=>a.estado==="Evaluar").length} por evaluar</div></div>
-    <div class="tile"><div class="k">Revisadas</div><div class="v">${pct(rev,apl.length)} %</div><div class="d">${rev} con señal (vista, CV descargado o respuesta)</div></div>
-    <div class="tile"><div class="k">Entrevistas</div><div class="v">${ent}</div><div class="d">${of} ofertas</div></div>
-    <div class="tile"><div class="k">Rechazos</div><div class="v">${rech}</div><div class="d">${apl.filter(a=>a.estado==="Sin respuesta").length} sin respuesta tras 14 días</div></div>
+    <div class="tile"><div class="k">Tasa de respuesta</div><div class="v">${pct(resp,cerradas)} %</div><div class="d">${resp} de ${cerradas} ya cerradas · ${cnt.esp} esperan</div></div>
+    <div class="tile"><div class="k">Llegaron a entrevista</div><div class="v">${pct(cnt.ent,resp)} %</div><div class="d">${cnt.ent} de ${resp} con respuesta · ${of} ${of===1?"oferta":"ofertas"}</div></div>
+    <div class="tile"><div class="k">Rechazos</div><div class="v">${cnt.rech}</div><div class="d">${cnt.sin} sin respuesta tras 14 días</div></div>
    </div>
    <h2 class="sect">Ritmo</h2>
    ${R.diario}
    <h2 class="sect">Resultados</h2>
-   <div class="grid g2">
-    <div class="panel"><h2>¿Cuántas llegaron a ser revisadas?</h2><div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">${donut(rev,apl.length,"Revisadas")}
-      <div style="flex:1;min-width:180px">${bars([["Vista en LinkedIn",apl.filter(a=>a.senal==="Vista en LinkedIn").length],["CV descargado",apl.filter(a=>a.senal==="CV descargado").length],["Respondió",apl.filter(a=>a.senal==="Respondió").length],["Entrevista u oferta",ent+of]])}</div></div></div>
-    ${R.dow}
+   <div class="panel"><h2>¿Cuántas llegaron a entrevista?</h2>
+    <p class="small muted" style="margin-top:-4px">Solo cuentan las ${resp} que tuvieron respuesta. Las que no respondieron quedan fuera, porque no sabes si alguien las revisó.</p>
+    <div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap">
+     ${donutSeg(["ent","sen","rech"].map(k=>({...RES[k],n:cnt[k]})),resp?pct(cnt.ent,resp)+"%":"–","a entrevista",`${cnt.ent} de ${resp} llegaron a entrevista`)}
+     <div style="flex:1;min-width:240px;font-size:14px">${leyenda}
+      <div style="border-top:1px solid var(--line);margin-top:6px;padding-top:6px" class="small">Revisadas por una persona (señal o entrevista): <b>${rev} de ${resp}</b> <span class="muted">${pct(rev,resp)} %</span></div>
+      <div class="small muted">Fuera de la cuenta: ${cnt.sin} sin respuesta · ${cnt.esp} esperando (menos de 14 días)</div></div>
+    </div>
+    <div style="margin-top:14px"><div class="small muted" style="margin-bottom:4px">Las ${apl.length} aplicadas: de dónde sale cada número</div>
+     <div style="display:flex;gap:2px;height:24px;border-radius:6px;overflow:hidden">${franja}</div>
+     <div class="small muted" style="display:flex;justify-content:space-between;margin-top:4px"><span>${resp} con respuesta: van a la dona</span><span>${cnt.sin+cnt.esp} quedan fuera</span></div></div>
+    ${sinAuto?`<p class="small muted" style="margin:8px 0 0">${sinAuto} siguen en Aplicado sin señal, pero ya pasaron 14 días: aquí cuentan como sin respuesta.</p>`:""}
+    ${sinEtapa?`<p class="small" style="margin:6px 0 0;color:var(--warn)">${sinEtapa} ${sinEtapa===1?"aplicada tiene respuesta registrada":"aplicadas tienen respuesta registrada"} pero ninguna etapa en “Llegó a”. Si alguna llegó a entrevista, cárgala ahí (detalle de la oferta → Seguimiento) para que cuente en esta cifra.</p>`:""}
    </div>
-   <div class="grid g2">
+   <p class="small muted" style="margin:-4px 0 0">En las tablas, <b>% entrevista</b> es sobre las que tuvieron respuesta. Con menos de ${MIN_RESP} respuestas en un grupo se muestra un punto.</p>
+   <div class="panel"><h2>Por perfil (prueba de 2 semanas)</h2>
+    <p class="small muted" style="margin-top:-4px">Compara el campo “Perfil con el que aplicaste”. Tasa de señales = aplicadas con señal de revisión o entrevista, sobre todas las aplicadas de ese perfil. Un perfil gana solo si le saca 2 señales o más a Full-stack; si no, alarga la prueba.</p>
+    ${(()=>{const conP=apl.filter(a=>PERFILES.includes(a.rolObjetivo)); if(!conP.length) return `<p class="small muted" style="margin:0">Todavía no hay aplicadas con perfil. Elígelo en el detalle de cada oferta (Estado y próximo paso) cuando pases a Aplicado.</p>`;
+     const fs=apl.filter(a=>a.rolObjetivo==="Full-stack").filter(revisada).length;
+     return `<div class="tablewrap" style="border:0"><table class="corte"><thead><tr><th></th><th class="num">Aplicadas</th><th class="num">Con señal</th><th class="num">Entrevista</th><th class="num">Rechazo</th><th class="num pc">Tasa de señales</th><th class="num" style="white-space:normal">Ventaja sobre Full-stack</th></tr></thead><tbody>${PERFILES.map(k=>{const r=apl.filter(a=>a.rolObjetivo===k); const sen=r.filter(revisada).length; const ent=r.filter(llegoEntrevista).length; const rech=r.filter(a=>a.estado==="Rechazado").length; const dif=sen-fs;
+      return `<tr style="cursor:default"><td>${esc(k)}</td><td class="num">${r.length}</td><td class="num">${sen}</td><td class="num">${ent}</td><td class="num">${rech}</td><td class="num"><b>${r.length?pct(sen,r.length)+" %":"·"}</b></td><td class="num">${k==="Full-stack"?'<span class="muted">control</span>':`<span style="color:${dif>=2?"var(--ok)":"var(--muted)"}">${dif>0?"+":""}${dif}</span>`}</td></tr>`}).join("")}</tbody></table></div><p class="small muted" style="margin:6px 0 0">${apl.length-conP.length} aplicadas sin perfil no entran en esta tabla.</p>`})()}
+   </div>
+   <div class="grid g-cortes">
     <div class="panel"><h2>Por tipo</h2><div class="tablewrap" style="border:0">${corte(apl,a=>a.tipo||"Sin dato",["Contrato","Permanente","Sin dato"])}</div></div>
     <div class="panel"><h2>Por contacto</h2><div class="tablewrap" style="border:0">${corte(apl,a=>conContacto(a)?"Con contacto":"Sin contacto",["Con contacto","Sin contacto"])}</div></div>
     <div class="panel"><h2>Por nivel del título</h2><div class="tablewrap" style="border:0">${corte(apl,a=>isSenior(a)?"Senior, Lead o Founding":"Intermedio u otro",["Intermedio u otro","Senior, Lead o Founding"])}</div></div>
-    <div class="panel"><h2>¿La rúbrica acierta?</h2><p class="small muted" style="margin-top:-4px">Si el encaje predice algo, las Muy alto y Alto deberían tener más revisadas.</p><div class="tablewrap" style="border:0">${corte(apl,a=>a.encaje||"Sin dato",[...ENCAJES,"Sin dato"])}</div></div>
+    <div class="panel"><h2>¿La rúbrica acierta?</h2><p class="small muted" style="margin-top:-4px">Si el encaje predice algo, las Muy alto y Alto deberían llegar más a entrevista.</p><div class="tablewrap" style="border:0">${corte(apl,a=>a.encaje||"Sin dato",[...ENCAJES,"Sin dato"])}</div></div>
     <div class="panel"><h2>Por fuente</h2><div class="tablewrap" style="border:0">${corte(apl,a=>a.fuente||"Sin dato")}</div></div>
+    <div class="panel"><h2>Por plataforma</h2><div class="tablewrap" style="border:0">${corte(apl,a=>a.plataforma||"Sin dato")}</div></div>
    </div>
    <h2 class="sect">Salarios</h2>
    ${pagan()}</div>`;
   v.querySelectorAll("[data-rd]").forEach(b=>b.onclick=()=>{S.ritmoDias=+b.dataset.rd;render()});
+  v.querySelectorAll("[data-salf]").forEach(b=>b.onclick=()=>{const k=b.dataset.salf=="tipo"?"salTipo":"salMod";S[k]=b.dataset.v;render()});
 }
 
 /* ---------- Tecnologías y puestos ---------- */
@@ -766,10 +1004,44 @@ function a_usd(a){return a.moneda&&a.moneda!=="CAD"}
 /* Lo que pagan: todas las ofertas con salario normalizado, sin importar el estado. */
 function pagan(){
   const sal=S.apps.filter(a=>a.salMin||a.salMax).map(a=>{const f=a.periodo==="hora"?2080:a.periodo==="mes"?12:1;return {a,lo:(a.salMin||a.salMax)*f,hi:(a.salMax||a.salMin)*f}}).filter(x=>!a_usd(x.a));
-  return `<div class="panel"><h2>Lo que pagan</h2>${sal.length?`<p class="small muted" style="margin-top:-4px">Anual en CAD (hora × 2.080, mes × 12). ${sal.length} ${sal.length===1?"oferta":"ofertas"} con salario, de cualquier estado.</p>${salStrip(sal)}`:'<div class="muted small">Todavía no hay ofertas con salario normalizado (salMin, salMax).</div>'}</div>`;
+  return `<div class="panel"><h2>Lo que pagan</h2>${sal.length?`<p class="small muted" style="margin-top:-4px">Anual en CAD (hora × 2.080, mes × 12). ${sal.length} ${sal.length===1?"oferta":"ofertas"} con salario, de cualquier estado.</p>${salResumen(sal)}`:'<div class="muted small">Todavía no hay ofertas con salario normalizado (salMin, salMax).</div>'}</div>`;
+}
+/* Resumen estadístico de lo que pagan: sobre el punto medio de cada rango. */
+function salResumen(sal){
+  const mid=s=>(s.lo+s.hi)/2, K=v=>Math.round(v/1000)+"K";
+  const qs=l=>{const m=[...l].sort((a,b)=>a-b);return p=>{const i=(m.length-1)*p,f=Math.floor(i),c=Math.min(f+1,m.length-1);return m[f]+(m[c]-m[f])*(i-f)}};
+  const mids=sal.map(mid), q=qs(mids), avg=mids.reduce((s,x)=>s+x,0)/mids.length;
+  const lo=Math.min(...sal.map(s=>s.lo)), hi=Math.max(...sal.map(s=>s.hi));
+  
+  const salCorte=(titulo,fn,orden)=>{const g={}; sal.forEach(s=>{const k=fn(s.a);(g[k]=g[k]||[]).push(mid(s))});
+    const keys=orden?orden.filter(k=>g[k]):Object.keys(g).sort((a,b)=>g[b].length-g[a].length);
+    return `<div><h3>${titulo}</h3><table class="corte"><thead><tr><th></th><th class="num">Ofertas</th><th class="num">Mediana</th><th class="num" style="width:26%">Rango típico</th></tr></thead><tbody>${keys.map(k=>{const l=g[k],qq=qs(l);
+      return `<tr style="cursor:default"><td>${esc(k)}</td><td class="num">${l.length}</td><td class="num"><b>${K(qq(.5))}</b></td><td class="num" style="width:26%">${l.length<4?`<span class="muted" title="Menos de 4 ofertas: muy pocas para un rango">·</span>`:`${K(qq(.25))}–${K(qq(.75))}`}</td></tr>`}).join("")}</tbody></table></div>`};
+  /* Puesto × experiencia: nivel del título; si el título no lo dice, según los años pedidos. */
+  const nivelX=a=>{const n=nivelDe(a); if(n!=="Sin nivel") return n; const m=String(a.anios||"").match(/\d+/); if(!m) return "Sin nivel"; const y=+m[0]; return y<=2?"Junior":y<=4?"Intermedio":"Senior"};
+  const cellX=l=>{ if(!l||!l.length) return '<span class="muted">·</span>'; const qq=qs(l); return `<b>${K(qq(.5))}</b> <span class="muted small">(${l.length})</span>${l.length>=4?`<div class="muted small">${K(qq(.25))}–${K(qq(.75))}</div>`:""}`};
+  const fT=S.salTipo||"", fM=S.salMod||"";
+  const okT=s=>!fT||(s.a.tipo||"Sin dato")===fT, okM=s=>!fM||(s.a.modalidad||"Sin dato")===fM;
+  const salF=sal.filter(s=>okT(s)&&okM(s));
+  const chipsF=(key,label,vals,cur,base)=>`<div class="chips" role="group" aria-label="${label}"><span class="small muted" style="align-self:center">${label}</span>${["",...vals].map(v=>{const n=v?base.filter(s=>(s.a[key]||"Sin dato")===v).length:base.length; if(v&&!n&&cur!==v) return ""; return `<button type="button" class="chip" data-salf="${key}" data-v="${esc(v)}" aria-pressed="${cur===v}">${v||"Todos"} <b>${n}</b></button>`}).join("")}</div>`;
+  const filtros=chipsF("tipo","Tipo",["Permanente","Contrato","Sin dato"],fT,sal.filter(okM))+chipsF("modalidad","Modalidad",["Remoto","Híbrido","Presencial","Sin dato"],fM,sal.filter(okT));
+  const MX={}, colT={}, rowT={}; salF.forEach(s=>{const f=familiaDe(s.a), n=nivelX(s.a), v=mid(s); ((MX[f]=MX[f]||{})[n]=MX[f][n]||[]).push(v); (colT[n]=colT[n]||[]).push(v); (rowT[f]=rowT[f]||[]).push(v)});
+  const famsX=Object.keys(rowT).sort((a,b)=>rowT[b].length-rowT[a].length), nivX=NIVELES.filter(n=>colT[n]);
+  const matriz=`<h3>Por puesto y nivel</h3><div style="display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:10px">${filtros}</div>${salF.length?"":'<div class="muted small" style="margin-bottom:8px">Ninguna oferta con salario para esta combinación.</div>'}<div class="tablewrap" style="border:0;margin-bottom:6px"><table><thead><tr><th>Puesto</th>${nivX.map(n=>`<th class="num">${n}</th>`).join("")}<th class="num">Todos</th></tr></thead><tbody>
+    ${famsX.map(f=>`<tr style="cursor:default"><td><b>${esc(f)}</b></td>${nivX.map(n=>`<td class="num">${cellX((MX[f]||{})[n])}</td>`).join("")}<td class="num">${cellX(rowT[f])}</td></tr>`).join("")}
+    <tr style="cursor:default"><td><b>Todos</b></td>${nivX.map(n=>`<td class="num">${cellX(colT[n])}</td>`).join("")}<td class="num">${cellX(salF.map(mid))}</td></tr></tbody></table></div>
+    <p class="small muted" style="margin:0 0 14px">Cada celda: mediana, (ofertas) y debajo el rango típico. El nivel sale del título; si el título no lo dice, de los años pedidos (hasta 2 = Junior, 3–4 = Intermedio, 5 o más = Senior).</p>`;
+  const tile=(k,v,d)=>`<div class="tile" style="background:var(--bg)"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`;
+  return `${matriz}
+  <div>
+    
+    
+    
+  </div>
+  <p class="small muted" style="margin:0 0 10px">Rango típico = el 50 % central del grupo. Con menos de 4 ofertas se muestra un punto.</p>`;
 }
 function salStrip(sal){
-  const lo=Math.min(...sal.map(s=>s.lo)), hi=Math.max(...sal.map(s=>s.hi)), W=520, H=26*sal.length+30, x=v=>40+(v-lo)/(Math.max(1,hi-lo))*(W-80);
+  const lo=Math.min(...sal.map(s=>s.lo)), hi=Math.max(...sal.map(s=>s.hi)), W=720, H=26*sal.length+30, x=v=>20+(v-lo)/(Math.max(1,hi-lo))*(W-260);
   const sorted=sal.sort((a,b)=>a.lo-b.lo);
   return `<div style="overflow-x:auto"><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${sorted.map((s,i)=>{const y=20+i*26;return `<line x1="${x(s.lo)}" x2="${x(s.hi)}" y1="${y}" y2="${y}" stroke="var(--accent)" stroke-width="6" stroke-linecap="round"/><text x="${x(s.hi)+8}" y="${y+4}">${esc(s.a.empresa)} · ${Math.round(s.lo/1000)}–${Math.round(s.hi/1000)}K</text>`}).join("")}</svg></div>`;
 }
@@ -838,7 +1110,7 @@ async function save(filename,data){
 $("#btnJson").onclick=()=>{ const d=new Date().toISOString().slice(0,10);
   save(`tracker-aplicaciones-${d}.json`,JSON.stringify({exportado:new Date().toISOString(),applications:exportRows(),busquedas:S.busq,runs:S.runs,rubrica:S.rubrica},null,1)); };
 $("#btnCsv").onclick=()=>{ const d=new Date().toISOString().slice(0,10);
-  const cols=["id","n","empresa","puesto","estado","prioridad","encaje","tipo","modalidad","ubicacion","fuente","link","publicada","fechaAplicacion","senal","fechaSenal","fechaRespuesta","contacto","salario","salMin","salMax","moneda","periodo","familia","techReq","techDes","stack","brechas","porQue","proximoPaso","motivoDescarte","notas"];
+  const cols=["id","n","empresa","puesto","estado","prioridad","encaje","tipo","modalidad","ubicacion","fuente","plataforma","portal","fechaPortal","link","publicada","fechaAplicacion","rolObjetivo","senal","fechaSenal","fechaRespuesta","llegoA","contacto","salario","salMin","salMax","moneda","periodo","familia","techReq","techDes","stack","brechas","porQue","proximoPaso","motivoDescarte","notas"];
   const cell=v=>{v=Array.isArray(v)?v.join("; "):v??"";v=String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
   save(`tracker-aplicaciones-${d}.csv`,"﻿"+[cols.join(","),...exportRows().map(a=>cols.map(c=>cell(a[c])).join(","))].join("\n")); };
 
