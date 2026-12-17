@@ -1,0 +1,81 @@
+{
+ "anios": "3+",
+ "brechas": "Filtro dudoso: el backend del trabajo real es Java + Spring Boot (rehacer el ERP de DemandBridge), aunque el requisito obligatorio dice 'cualquier lenguaje' y Java solo es 'strongly preferred'. Sin Java/Spring Boot, Spring Data/Security ni AWS en el CV; sin Cursor. Rol con mucho backend. Publicada hace 5 semanas (prioridad −1). Solicitantes no indicados.",
+ "clasif": {
+  "filtro": "Dudoso: Java/Spring Boot es el backend del rol, pero el requisito obligatorio acepta cualquier lenguaje",
+  "max": 10,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "Publicada hace más de 2 semanas",
+     "v": -1
+    }
+   ],
+   "base": 1,
+   "final": 2
+  },
+  "pts": 10,
+  "requisitos": [
+   {
+    "e": "3,8 años en empresa (Idukay, Kruger, Delphi)",
+    "n": 2,
+    "r": "3+ años de desarrollo, lanzando features"
+   },
+   {
+    "e": "Servicios de órdenes y pagos con NestJS + PostgreSQL en Kruger; APIs en proyectos propios",
+    "n": 2,
+    "r": "Backend fuerte: APIs, servicios y estructuras de datos (cualquier lenguaje)"
+   },
+   {
+    "e": "Stack principal: TS, React, Next.js, NestJS, PostgreSQL",
+    "n": 2,
+    "r": "TypeScript, React, SQL y bases relacionales"
+   },
+   {
+    "e": "Claude Code y Codex a diario, spec-driven development",
+    "n": 2,
+    "r": "Experiencia práctica con agentes de IA para automatizar el desarrollo"
+   },
+   {
+    "e": "2+ años independiente: requisitos con usuarios, decisiones técnicas y despliegue",
+    "n": 2,
+    "r": "Independencia, curiosidad y comunicación clara"
+   }
+  ],
+  "rubrica": "2026-12-17"
+ },
+ "createdAt": "2026-12-17T15:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Valsoft Corporation (DemandBridge)",
+ "encaje": "Muy alto",
+ "estado": "Evaluar",
+ "fuente": "Himalayas",
+ "link": "https://himalayas.app/companies/valsoft-corporation/jobs/ai-product-developer",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 328,
+ "notas": "2026-12-17: agregada desde Himalayas a pedido. Valsoft (Fluent Software Group), equipo de DemandBridge, que rehace desde cero su ERP para la industria de impresión y artículos promocionales. Equipo chico, estilo startup. Cierra el 2027-01-10. Mid-level.",
+ "perfilSugerido": "Full-stack",
+ "periodo": "año",
+ "porQue": "Cumple todos los requisitos obligatorios: 3+ años (3,8 en empresa); backend de APIs y servicios en cualquier lenguaje (NestJS + PostgreSQL en Kruger, 5.000+ envíos diarios); TypeScript, React y SQL como stack principal; agentes de IA a diario (Claude Code, Codex, spec-driven). Encaja el perfil de dueño de features de punta a punta con producto y clientes, como en tu trabajo independiente.",
+ "prioridad": 2,
+ "proximoPaso": "Decidir si te sirve un rol con backend en Java/Spring Boot. Si sí, pasar a Por aplicar y aplicar antes del 10 ene 2027. Perfil: Full-stack.",
+ "publicada": "2026-11-10",
+ "puesto": "AI Product Developer",
+ "salMax": 100000,
+ "salMin": 80000,
+ "salario": "CA$80,000–100,000/año",
+ "solicitantes": "",
+ "stack": "Java, Spring Boot (Data, Security), TypeScript, React, REST APIs, SQL, PostgreSQL, CI/CD, AWS, Cursor/Claude Code/Codex",
+ "techReq": [
+  "TypeScript",
+  "React",
+  "SQL",
+  "APIs",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto (solo Canadá)",
+ "updatedAt": "2026-12-17T15:55:00Z"
+}
