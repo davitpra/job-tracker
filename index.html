@@ -315,6 +315,15 @@ const PLATAFORMAS=["","LinkedIn Easy Apply","Indeed","Workday","Greenhouse","Lev
 const PANEL=new Set(["Workday","iCIMS","Taleo","SuccessFactors","SmartRecruiters","Greenhouse","Indeed"]);
 /* Perfil con el que aplicaste (prueba de 2 semanas desde el 4 ene 2027). */
 const PERFILES=["Shopify + IA","IA aplicada","Full-stack"];
+/* Perfil sugerido: el que dejó Claude al clasificar (perfilSugerido) o, si no hay, uno deducido de la oferta.
+   Shopify o e-commerce gana sobre IA; IA solo cuenta si está en el título. Depende de la oferta, no de la búsqueda. */
+function perfilDe(a){
+  if(a&&PERFILES.includes(a.perfilSugerido)) return a.perfilSugerido;
+  const t=String(a&&a.puesto||""), all=[t,a&&a.stack,(a&&a.techReq||[]).join(" ")].join(" ");
+  if(/shopify|liquid|e-?commerce/i.test(all)) return "Shopify + IA";
+  if(/forward deploy|\bai\b|a\.i\.|llm|agent|intelligent automation|machine learning|\bml\b|genai|generative/i.test(t)) return "IA aplicada";
+  return "Full-stack";
+}
 const FAMILIAS=["Full Stack","Frontend","Backend","Mobile","IA / ML","Forward Deployed","Software Engineer genérico"];
 const APLICADAS=new Set(["Aplicado","Entrevista recruiter","Entrevista técnica","Entrevista final","Oferta","Rechazado","Sin respuesta"]);
 /* llegoA = etapa más alta a la que llegó la aplicación. No baja aunque después pase a Rechazado. */
@@ -447,6 +456,7 @@ async function setEstado(id,estado,el){
   const prev=a.estado, patch={estado,updatedAt:new Date().toISOString()};
   if(ETAPAS.indexOf(estado)>ETAPAS.indexOf(a.llegoA)) patch.llegoA=estado;
   if(APLICADAS.has(estado)&&!a.fechaAplicacion) patch.fechaAplicacion=isoL(new Date());
+  if(APLICADAS.has(estado)&&!a.rolObjetivo) patch.rolObjetivo=perfilDe(a);
   el.disabled=true;
   try{ await DB.doc("applications/"+id).update(patch); }
   catch(err){ el.value=prev; const s=$("#subline"); if(s) s.textContent="No se pudo cambiar el estado ("+((err&&err.code)||"error")+")."; }
@@ -499,12 +509,12 @@ const FIELDS=[
  ["fuente","Fuente"],["plataforma","Plataforma donde aplicaste","sel",PLATAFORMAS],["portal","Portal del candidato (link)","url"],["fechaPortal","Última revisión del portal","date"],["link","Link","url"],["publicada","Publicada","date"],["fechaAplicacion","Fecha de aplicación","date"],
  ["senal","Señal de revisión","sel",SENALES],["fechaSenal","Fecha de la señal","date"],["fechaRespuesta","Primera respuesta","date"],["llegoA","Llegó a (etapa más alta)","sel",["",...ETAPAS]],["solicitantes","Solicitantes"],
  ["salario","Salario (texto del aviso)"],["salMin","Salario mín.","num"],["salMax","Salario máx.","num"],["moneda","Moneda","sel",["","CAD","USD","GBP","EUR"]],["periodo","Periodo","sel",["","año","hora","mes"]],
- ["anios","Años pedidos"],["cvAdaptada","CV adaptado","sel",["","Sí","No"]],["rolObjetivo","Perfil con el que aplicaste","sel",["",...PERFILES]],["busqueda","Búsqueda (id)"],
+ ["anios","Años pedidos"],["cvAdaptada","CV adaptado","sel",["","Sí","No"]],["rolObjetivo","Perfil con el que aplicaste (vacío = el sugerido al aplicar)","sel",["",...PERFILES]],["busqueda","Búsqueda (id)"],
  ["sector","Sector o industria"],["tamano","Tamaño de la empresa"],["empresaQue","Qué hace la empresa","area"],["rolQue","De qué trata el puesto","area"],["contacto","Contacto","wide"],["familia","Familia del puesto (vacío = según el título)","sel",["",...FAMILIAS]],["techReq","Tecnologías requeridas (separadas por coma)","tags"],["techDes","Tecnologías deseables (separadas por coma)","tags"],["stack","Stack (texto del aviso)","area"],["porQue","Por qué encajas","area"],["brechas","Brechas o riesgos","area"],["proximoPaso","Próximo paso","area"],["notas","Notas","area"]];
 let CUR=null, delArm=false;
 function fieldHtml([k,label,type,opts],a){
   const val=a[k]??""; const id="f_"+k;
-  if(type==="sel") return `<label for="${id}">${label}<select id="${id}" name="${k}">${opts.map(o=>`<option value="${esc(o)}" ${String(val)===o?"selected":""}>${esc(o||"—")}</option>`).join("")}${val&&!opts.includes(String(val))?`<option selected>${esc(val)}</option>`:""}</select></label>`;
+  if(type==="sel") return `<label for="${id}">${label}<select id="${id}" name="${k}">${opts.map(o=>`<option value="${esc(o)}" ${String(val)===o?"selected":""}>${esc(o||(k==="rolObjetivo"?"— (sugerido: "+perfilDe(a)+")":"—"))}</option>`).join("")}${val&&!opts.includes(String(val))?`<option selected>${esc(val)}</option>`:""}</select></label>`;
   if(type==="tags") return `<label class="wide" for="${id}">${label}<input id="${id}" name="${k}" type="text" value="${esc(Array.isArray(val)?val.join(", "):val)}" placeholder="React, Node.js, AWS…"></label>`;
   if(type==="area") return `<label class="wide" for="${id}">${label}<textarea id="${id}" name="${k}" rows="${Math.min(8,Math.max(2,Math.ceil(String(val).length/90)+String(val).split("\n").length-1))}">${esc(val)}</textarea></label>`;
   const it=type==="num"?"number":type==="date"?"date":type==="url"?"url":"text";
@@ -670,6 +680,7 @@ $("#dlgForm").addEventListener("submit",async e=>{
   const data=collect(), st=$("#dlgStatus"), now=new Date().toISOString();
   if(!data.empresa){ st.textContent="Falta la empresa."; return; }
   { const rk=e=>ETAPAS.indexOf(e); if(rk(data.estado)>rk(data.llegoA)) data.llegoA=data.estado; }
+  if(!data.rolObjetivo&&APLICADAS.has(data.estado)) data.rolObjetivo=perfilDe({...(CUR?S.apps.find(x=>x.id===CUR)||{}:{}),...data});
   $("#dlgSave").disabled=true; st.textContent="Guardando…";
   try{
     if(CUR){
@@ -824,11 +835,11 @@ function vMetricas(v){
    </div>
    <p class="small muted" style="margin:-4px 0 0">En las tablas, <b>% entrevista</b> es sobre las que tuvieron respuesta. Con menos de ${MIN_RESP} respuestas en un grupo se muestra un punto.</p>
    <div class="panel"><h2>Por perfil (prueba de 2 semanas)</h2>
-    <p class="small muted" style="margin-top:-4px">Compara el campo “Perfil con el que aplicaste”. Tasa de señales = aplicadas con señal de revisión o entrevista, sobre todas las aplicadas de ese perfil. Un perfil gana solo si le saca 2 señales o más a Full-stack; si no, alarga la prueba.</p>
+    <p class="small muted" style="margin-top:-4px">Compara el campo “Perfil con el que aplicaste”. Tasa de señales = aplicadas con señal de revisión o entrevista, sobre todas las aplicadas de ese perfil. Un perfil gana solo si le saca 2 señales o más a Full-stack; si no, alarga la prueba. Las columnas Contratos y Permanentes (con señal / aplicadas) muestran si un perfil gana solo porque le tocaron más contratos, que suelen responder más.</p>
     ${(()=>{const conP=apl.filter(a=>PERFILES.includes(a.rolObjetivo)); if(!conP.length) return `<p class="small muted" style="margin:0">Todavía no hay aplicadas con perfil. Elígelo en el detalle de cada oferta (Estado y próximo paso) cuando pases a Aplicado.</p>`;
      const fs=apl.filter(a=>a.rolObjetivo==="Full-stack").filter(revisada).length;
-     return `<div class="tablewrap" style="border:0"><table class="corte"><thead><tr><th></th><th class="num">Aplicadas</th><th class="num">Con señal</th><th class="num">Entrevista</th><th class="num">Rechazo</th><th class="num pc">Tasa de señales</th><th class="num" style="white-space:normal">Ventaja sobre Full-stack</th></tr></thead><tbody>${PERFILES.map(k=>{const r=apl.filter(a=>a.rolObjetivo===k); const sen=r.filter(revisada).length; const ent=r.filter(llegoEntrevista).length; const rech=r.filter(a=>a.estado==="Rechazado").length; const dif=sen-fs;
-      return `<tr style="cursor:default"><td>${esc(k)}</td><td class="num">${r.length}</td><td class="num">${sen}</td><td class="num">${ent}</td><td class="num">${rech}</td><td class="num"><b>${r.length?pct(sen,r.length)+" %":"·"}</b></td><td class="num">${k==="Full-stack"?'<span class="muted">control</span>':`<span style="color:${dif>=2?"var(--ok)":"var(--muted)"}">${dif>0?"+":""}${dif}</span>`}</td></tr>`}).join("")}</tbody></table></div><p class="small muted" style="margin:6px 0 0">${apl.length-conP.length} aplicadas sin perfil no entran en esta tabla.</p>`})()}
+     return `<div class="tablewrap" style="border:0"><table class="corte"><thead><tr><th></th><th class="num">Aplicadas</th><th class="num">Con señal</th><th class="num">Entrevista</th><th class="num">Rechazo</th><th class="num pc">Tasa de señales</th><th class="num" style="white-space:normal">Ventaja sobre Full-stack</th><th class="num" style="white-space:normal" title="Con señal / aplicadas">Contratos</th><th class="num" style="white-space:normal" title="Con señal / aplicadas">Permanentes</th></tr></thead><tbody>${PERFILES.map(k=>{const r=apl.filter(a=>a.rolObjetivo===k); const sen=r.filter(revisada).length; const ent=r.filter(llegoEntrevista).length; const rech=r.filter(a=>a.estado==="Rechazado").length; const dif=sen-fs;
+      return `<tr style="cursor:default"><td>${esc(k)}</td><td class="num">${r.length}</td><td class="num">${sen}</td><td class="num">${ent}</td><td class="num">${rech}</td><td class="num"><b>${r.length?pct(sen,r.length)+" %":"·"}</b></td><td class="num">${k==="Full-stack"?'<span class="muted">control</span>':`<span style="color:${dif>=2?"var(--ok)":"var(--muted)"}">${dif>0?"+":""}${dif}</span>`}</td>${["Contrato","Permanente"].map(t=>{const rt=r.filter(a=>(a.tipo||"Permanente")===t);return `<td class="num">${rt.length?`${rt.filter(revisada).length} / ${rt.length}`:'<span class="muted">·</span>'}</td>`}).join("")}</tr>`}).join("")}</tbody></table></div><p class="small muted" style="margin:6px 0 0">${apl.length-conP.length} aplicadas sin perfil no entran en esta tabla.</p>`})()}
    </div>
    <div class="grid g-cortes">
     <div class="panel"><h2>Por tipo</h2><div class="tablewrap" style="border:0">${corte(apl,a=>a.tipo||"Sin dato",["Contrato","Permanente","Sin dato"])}</div></div>

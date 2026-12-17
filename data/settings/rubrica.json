@@ -1,0 +1,50 @@
+{
+ "cambios": [
+  {
+   "fecha": "2026-10-12",
+   "texto": "Rúbrica creada: filtros, encaje requisito por requisito, prioridad y estado inicial."
+  },
+  {
+   "fecha": "2026-10-14",
+   "texto": "Fuera de Ontario solo se acepta remoto."
+  },
+  {
+   "fecha": "2026-10-15",
+   "texto": "Filtro de competencia: 200+ solicitantes se descartan salvo excepción."
+  },
+  {
+   "fecha": "2026-10-16",
+   "texto": "Híbrido en Toronto/GTA con cualquier frecuencia; se descartan ofertas que exigen autorización de EE.UU."
+  },
+  {
+   "fecha": "2026-10-20",
+   "texto": "Python como núcleo pasa a filtro eliminatorio."
+  },
+  {
+   "fecha": "2026-10-27",
+   "texto": "Años en empresa (~3,8), Muy alto (≥90 %), tope Medio para Senior/Founding/Lead o 5+ años, contrato y español suben prioridad, ajuste ±2."
+  },
+  {
+   "fecha": "2026-10-28",
+   "texto": "Campo clasif, salario normalizado, motivo de descarte, paso 6 (aplicar en la web) y paso 7 (contacto)."
+  },
+  {
+   "fecha": "2026-11-04",
+   "texto": "Excepción para años preferidos con título Intermediate/Mid; sector financiero e IA no suben prioridad; número de oferta por n más alto."
+  },
+  {
+   "fecha": "2026-11-18",
+   "texto": "Tracker reconstruido en un artifact nuevo; sin cambios en las reglas."
+  },
+  {
+   "fecha": "2026-11-19",
+   "texto": "Residencia en Canadá: si la oferta la exige nunca se descarta, cuenta como requisito cumplido (✅) y sube la prioridad un nivel. Ciudadanía obligatoria sin alternativa va a Evaluar."
+  },
+  {
+   "fecha": "2026-12-17",
+   "texto": "Perfil sugerido (Shopify + IA, IA aplicada o Full-stack) según la oferta, no según la búsqueda; al pasar a Aplicado se copia a rolObjetivo si está vacío."
+  }
+ ],
+ "fuente": "claude/rubrica-clasificacion.md (texto publicado como rubrica.md en el artifact)",
+ "version": "2026-12-17"
+}

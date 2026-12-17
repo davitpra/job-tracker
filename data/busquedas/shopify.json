@@ -3,7 +3,7 @@
  "estado": "En prueba",
  "fechaEstado": "2026-12-16",
  "keywords": "(\"shopify developer\" OR \"ecommerce developer\" OR \"e-commerce developer\") AND (contract OR contractor OR freelance)",
- "limite": 30,
+ "limite": 20,
  "modalidad": "sin filtro",
  "nombre": "Contratos Shopify y e-commerce",
  "orden": 8,

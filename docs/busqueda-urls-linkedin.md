@@ -44,13 +44,28 @@ Encontrar el set mínimo de URLs que, corrido una vez al día, traiga la mayor c
 
 ## URLs del run diario (a pedido)
 Desde el 2026-10-31: next.js sale del run diario (decisión de David) y entra la de contratos con ventana de 24 h (propuesta de Claude, tras la duda de David sobre correr semanal). Se descartó correr URLs semanales con ventana de 7 días: la oferta vale más si se aplica el día que sale, y el costo diario es bajo.
-1. **Núcleo, nivel intermedio** (validada)
+1. **Núcleo, nivel intermedio** (validada; descartada del run diario el 2026-12-17, decisión de David)
    `https://www.linkedin.com/jobs/search/?keywords=mid%20level%20full%20stack%20developer%20typescript%20react&location=Canada&f_WT=2&f_TPR=r86400`
 2. **Backend Node/TypeScript, nivel intermedio** (validada, sin `f_WT`)
    `https://www.linkedin.com/jobs/search/?keywords=mid%20level%20backend%20developer%20node.js%20typescript&location=Canada&f_TPR=r86400`
 3. **Contratos** (validada el 2026-11-04, decisión de David; en prueba desde el 2026-10-31)
    `https://www.linkedin.com/jobs/search/?keywords=contract%20full%20stack%20developer%20typescript%20react&location=Canada&f_TPR=r86400`
    Se queda por lo que trae de agencias y empresas medianas, más que por los contratos (ver su validación abajo). Criterio usado: 1 útil nueva por día.
+
+### En prueba desde el 2026-12-16 (prueba de 2 semanas de perfiles)
+Plan aprobado por David el 2026-12-16 y cambiado el 2026-12-17: **Núcleo sale del run diario; Backend y Contratos se quedan.** Desde enero son 5 búsquedas diarias, todas con `limitPerSource` 20: Backend, Contratos, FDE, AI Automation y Shopify (100 ofertas por día hábil ≈ US$4,40 al mes de los US$5). Backend es el grupo de control Full-stack. Las ofertas de Contratos se asignan al perfil de la oferta (`perfilSugerido`: Shopify + IA, IA aplicada o Full-stack), no a Full-stack por defecto. Apify está al 95 % del plan gratis hasta el 2027-01-10: del 4 al 9 de enero David abre las URLs en el navegador; validación del 10 al 12 de enero.
+
+Por qué (datos del tracker al 2026-12-17): Contratos tiene 64 % de encaje Alto o Muy alto entre las clasificadas y 35 % de contratos reales; Backend trae 9,4 útiles por run; Núcleo 2,9 útiles por run con encaje parecido al de Backend (48 % contra 49 %). Ninguna de las tres tenía señales.
+4. **IA aplicada: Forward Deployed Engineer** (en prueba)
+   `https://www.linkedin.com/jobs/search/?keywords=forward%20deployed%20engineer&location=Canada&f_TPR=r86400`
+   Criterio: 2 útiles únicas por día durante 3 días.
+4b. **IA aplicada: AI Automation Engineer** (en prueba)
+   `https://www.linkedin.com/jobs/search/?keywords=ai%20automation%20engineer&location=Canada&f_TPR=r86400`
+   Criterio: 2 útiles únicas por día durante 3 días.
+   Separadas el 2026-12-16 (decisión de David): la URL combinada con OR trajo 7 de 10 FDE, porque la búsqueda con IA ignora el operador.
+5. **Contratos Shopify y e-commerce** (en prueba; se corre a diario aunque traiga menos de 2 útiles, decisión de David)
+   `https://www.linkedin.com/jobs/search/?keywords=%28%22shopify%20developer%22%20OR%20%22ecommerce%20developer%22%20OR%20%22e-commerce%20developer%22%29%20AND%20%28contract%20OR%20contractor%20OR%20freelance%29&location=Latin%20America&f_TPR=r86400`
+   Criterio: solo relevancia (mayoría de desarrollo Shopify o e-commerce).
 
 Descartada del run diario el 2026-10-31: next.js (`https://www.linkedin.com/jobs/search/?keywords=next.js&location=Canada&f_WT=2&f_TPR=r86400`), con ~1,5 útiles nuevas por día del 22 al 30 de octubre, casi todo marketing, diseño y producto.
 
@@ -210,4 +225,6 @@ Conclusión: la única palanca que funciona es escribir "contract" en las keywor
 | 2026-10-31 (prueba contratos EE.UU.) | run GudVCqvUa8wzfl8Yl / qA7adVLvZJGf5P8Fq | A: remote contract full stack developer typescript react · United States · 7 días; B: la misma + `canada` | 38 (19 + 19) | 1 en Evaluar | Exigen W2, ciudadanía o autorización de EE.UU.: Anagh, Prominent, Signify, CSI, Oliver James ×2, Trispoke, TPI ×2, Central Point, Kellton, Akraya, Talenzaa, Red Cell, Global Alliant, Talent Groups, Torentify, Acumenz, TechStar. Stack o nivel: Brillio (Java), Tek Leaders (8+), Agile Tech Labs (Python 5+), Rise y O2 (.NET), Kforce (Vue/Java), Burtch Works (Python 7+), Twine AdTech (7+), Twine Cloud PBX (telefonía/React Native). Sin dato de autorización: ConsultNet ×2 (Senior 5+), CCS Global (GIS, 5+), Innovar (contract-to-hire, conversión en EE.UU.), Crossing Hurdles y Great Value Hiring (gigs). En Evaluar: DeWinter AI Product Engineer (3+ años, US$50–175/h, preguntar si acepta Canadá). Lazer ya aplicada. Costo estimado $0.04–0.08 |
 | 2026-11-02 (validación contratos día 1/3) | hDdO7riTag7sHWVmI (mañana) y BBYfXWQFuf2t4PtDD (noche) | contract full stack developer typescript react · 24 h | 9 + 59 | 3 | Lunes: a la mañana solo 9 avisos (4 gigs); a la noche 59, con 19 contratos. Útiles: Google SWE II Early Career (no es contrato), IDENTOS (contrato 12 meses remoto) y PRI Engineering (permanente, Mississauga). Las 3 se aplicaron; PRI respondió al día siguiente |
 | 2026-11-03 (validación contratos día 2/3) | XaTlKNmEYywhdvvWT | contract full stack developer typescript react · 24 h | 59 | 2 (1 única) | La mayoría ya había salido en el run de la noche anterior. 16 contratos. Útiles: Jobgether Intermediate SE (= AppDirect/Tackle) y SS&C AI Software Engineer (también en backend), ambas permanentes y aplicadas |
+| 2026-12-16 (prueba de URLs combinadas) | run bvbmReudcWf08Bcbr / IYuGXiaa3rLWBqoFh | A: "forward deployed engineer" OR "ai automation engineer" · Canada · 30 días · límite 10 | 10 | — | 7 de 10 FDE, 1 de automatización, 1 AI Solutions; 4 con 200+. El OR funciona por significado, no como operador. Agregadas al tracker como app-310 a app-326 |
+| 2026-12-16 (prueba de URLs combinadas) | run bvbmReudcWf08Bcbr / IYuGXiaa3rLWBqoFh | B: ("shopify developer" OR "ecommerce developer" OR "e-commerce developer") AND (contract OR contractor OR freelance) · Latin America · 30 días · límite 10 | 9 | 7 de desarrollo | Proxify, Publicis Sapient ×2, JumpSeat, Trabaja Online, Auxis (solo México), OroCommerce. Ruido: CAPRE y Sagan. Costo de las dos ~US$0,04 |
 | 2026-11-04 (validación contratos día 3/3) | bawWfbEPAffZSgQc4 | contract full stack developer typescript react · 24 h | 60 (tope) | 2 | 21 contratos. Útiles: Twine Customer Portal y Gigafest, que David descartó. Repetición con núcleo y backend: 2 de 57 avisos. Validación cerrada: ~1,3 útiles únicas por día; pasa a validada (decisión de David) |

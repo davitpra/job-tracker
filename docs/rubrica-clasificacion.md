@@ -6,6 +6,7 @@ Regla fija para clasificar cada oferta en el tracker (https://claude.ai/artifact
 - La descripción completa de la oferta: responsabilidades, dominio, años, nivel, modalidad, idiomas, requisitos obligatorios y "nice to have".
 - El CV maestro (`cv/master-cv.md`), leído en cada clasificación y no de memoria.
 - Contexto fijo de David: vive en London ON; se mudará a BC; trabajo actual ~60 % frontend / 40 % backend; español nativo e inglés profesional.
+- **Residente en Canadá** (agregado el 2026-11-19): cumple los requisitos de residencia o autorización de trabajo en Canadá.
 - **Años que ve un reclutador** (agregado el 2026-10-27): unos 3 años y 10 meses en empresa (Idukay, Kruger y el contrato de Delphi). El trabajo independiente se cuenta como evidencia de habilidades, no como años de nivel.
 
 ## Paso 1. Filtros eliminatorios → Descartada
@@ -18,6 +19,8 @@ Si falla cualquiera, la oferta va directo a **Descartada**, sin puntuar:
 - Stack central ajeno al de David (Java, .NET, Python o móvil nativo como núcleo). Python se agregó el 2026-10-20: cuenta como núcleo cuando el backend principal es Python y es requisito obligatorio (p. ej. Python/Django, Flask, FastAPI o "deep Python"). No cuenta cuando Python es una opción entre varios lenguajes ("Node.js, Python o Go"), uno más de una lista de lenguajes exigidos junto con TS/Node, o un deseable.
 - Nivel muy por encima: Staff/Principal, 8+ años o gestión de personas.
 - Requisito duro que no cumple (p. ej. francés obligatorio o una certificación específica).
+
+**Residencia en Canadá** (agregado el 2026-11-19): una oferta que exige residencia permanente, ciudadanía o residencia, o estar "legally eligible to work in Canada" **nunca** se descarta por eso; David lo cumple. Si exige **ciudadanía** canadiense sin alternativa (p. ej. por habilitación de seguridad), va a **Evaluar** con la duda en Brechas.
 
 No hay salario mínimo: el salario nunca descarta una oferta. Se anota como dato.
 
@@ -37,6 +40,8 @@ Cada requisito **obligatorio** se puntúa con evidencia del CV:
 - ❌ No cumple = 0
 
 **El requisito de años se puntúa contra los años en empresa del paso 0, no contra el total del CV** (cambiado el 2026-10-27): piden 3 o menos → ✅; piden 4 → 🟡; piden 5 o más → ❌.
+
+**Residencia en Canadá como requisito** (agregado el 2026-11-19): cuenta como requisito cumplido (✅) y suma al porcentaje.
 
 Porcentaje = puntos / máximo posible.
 - ≥ 90 % → **Muy alto** (agregado el 2026-10-27)
@@ -60,7 +65,8 @@ Base según el encaje: Muy alto = 1, Alto = 1, Medio = 2, Bajo = 3. Dentro de la
 - hay un contacto o referido;
 - la empresa suma mucho al CV;
 - **es un contrato** (por agencia o directo), agregado el 2026-10-27: los contratos dieron 3 señales positivas de 15, contra 1 de 97 en puestos permanentes;
-- **pide o valora español** (obligatorio o deseable), agregado el 2026-10-27.
+- **pide o valora español** (obligatorio o deseable), agregado el 2026-10-27;
+- **exige residencia en Canadá** (residencia permanente, ciudadanía o residencia, o "legally eligible to work in Canada" sin patrocinio), agregado el 2026-11-19: David lo cumple y el requisito deja fuera a parte de los candidatos.
 
 El sector financiero del cliente y pedir herramientas de IA en el desarrollo **no** suben la prioridad (decisión de David el 2026-11-04: la IA la usan todas las ofertas y el sector no cambia las posibilidades).
 
@@ -77,19 +83,24 @@ El esfuerzo de aplicar (Workday/Taleo frente a Easy Apply) no cambia la priorida
 - **Por aplicar:** encaje Muy alto, Alto o Medio y ninguna duda.
 
 ## Paso 5. Qué se escribe en el tracker
-- **Por qué encajas:** los 2–3 requisitos más fuertes que cumple, con la evidencia del CV. Si la oferta pide o valora español, va siempre aquí.
+- **Por qué encajas:** los 2–3 requisitos más fuertes que cumple, con la evidencia del CV. Si la oferta pide o valora español, va siempre aquí. Si exige residencia en Canadá, también se anota aquí (agregado el 2026-11-19).
 - **Brechas o riesgos:** cada 🟡 y ❌, más los ajustes aplicados (p. ej. "título Senior → tope Medio y prioridad −1", "piden 5 años; en empresa 3,8 → ❌").
 - **Clasificación guardada** (`clasif`, agregado el 2026-10-28): toda oferta que se puntúa lleva este campo. El diálogo de la oferta lo muestra en "Cómo se clasificó" y Métricas lo usa en "¿La rúbrica acierta?":
   - `pts`, `max` y `pct` (número entero, sin "%");
   - `requisitos`: lista de `{ r: requisito obligatorio, n: 2 | 1 | 0, e: evidencia del CV o lo que falta }`, uno por requisito puntuado, incluido el de años;
   - `ajusteEncaje`: texto corto con lo que movió el nivel (p. ej. "Tope Medio por título Senior", "Sube a Alto por stack (TS/Node es el núcleo)"); se omite si no hubo ajuste;
-  - `prioridad`: `{ base, ajustes: [{ t: "contacto", v: 1 }, { t: "Senior", v: -1 }], final }`;
+  - `prioridad`: `{ base, ajustes: [{ t: "contacto", v: 1 }, { t: "Senior", v: -1 }], final }` (la residencia va como `{ t: "residencia", v: 1 }`);
   - `filtro`: solo si algún filtro fue dudoso (p. ej. "Dudoso: Waterloo, días de oficina no indicados");
   - `rubrica`: fecha de la versión de esta rúbrica que se usó (la `version` de `settings/rubrica`).
 - **Notas:** lo que no cabe en otro campo (origen, dudas, lo que se hizo). El puntaje y los ajustes no se repiten aquí. Las entradas nuevas van con fecha (`AAAA-MM-DD: …`).
 - **Salario normalizado** (agregado el 2026-10-28): además del texto en Salario, se llenan `salMin`, `salMax` (números), `moneda` (CAD, USD, GBP, EUR o vacío si el aviso no la dice) y `periodo` ("año", "hora" o "mes"). Reglas: "Hasta $X" → solo `salMax`; "Desde $X" → solo `salMin`; un monto único → los dos iguales; "$" sin moneda en un aviso de Canadá → CAD; si el aviso da un rango de EE.UU. y no el de Canadá, no se llena. La pestaña "Tecnologías y puestos" (sección Lo que pagan) usa estos campos.
-- **Motivo de descarte** (agregado el 2026-10-28): toda oferta que queda en **Descartada** lleva `motivoDescarte`, una lista con uno o más de estos valores exactos: "Senior o 5+ años", "Híbrido o presencial", "Modalidad no indicada", "200+ solicitantes", "Python como núcleo", "Otro stack como núcleo", "Java/Kotlin, .NET o C#", "Móvil nativo", "Otra brecha técnica", "Rol distinto o por debajo del nivel", "Salario bajo", "Autorización o residencia", "Francés", "Duplicada o ya aplicaste en la empresa", "Falta información", "Oferta cerrada", "Otro". Se marcan todos los que pesaron, no solo el filtro que la eliminó. "Otro" solo si no aplica ninguno.
-- **Pestaña Rúbrica** (agregado el 2026-10-28): se alimenta del documento `settings/rubrica` de la base del tracker (`texto`, `version`, `cambios`). Cada vez que cambie esta rúbrica, se actualiza también ese documento. Última versión: 2026-11-04.
+- **Motivo de descarte** (agregado el 2026-10-28): toda oferta que queda en **Descartada** lleva `motivoDescarte`, una lista con uno o más de estos valores exactos: "Senior o 5+ años", "Híbrido o presencial", "Modalidad no indicada", "200+ solicitantes", "Python como núcleo", "Otro stack como núcleo", "Java/Kotlin, .NET o C#", "Móvil nativo", "Otra brecha técnica", "Rol distinto o por debajo del nivel", "Salario bajo", "Autorización o residencia", "Francés", "Duplicada o ya aplicaste en la empresa", "Falta información", "Oferta cerrada", "Otro". Se marcan todos los que pesaron, no solo el filtro que la eliminó. "Otro" solo si no aplica ninguno. Desde el 2026-11-19, "Autorización o residencia" solo se usa para autorización en otro país (p. ej. EE.UU.), nunca por residencia en Canadá.
+- **Perfil sugerido** (agregado el 2026-12-17, para la prueba de 2 semanas de perfiles): toda oferta que no queda en Descartada lleva `perfilSugerido`, decidido por la oferta y no por la búsqueda que la trajo (un contrato de la búsqueda Contratos puede ser de cualquier perfil):
+  - **"Shopify + IA"**: Shopify, Liquid, e-commerce o comercio headless como núcleo del rol;
+  - **"IA aplicada"**: el núcleo es construir con IA (agentes, LLMs, RAG, automatización con IA) o el título es FDE, Applied AI, AI Automation o AI Solutions. Usar herramientas de IA para programar no cuenta;
+  - **"Full-stack"**: todo lo demás.
+  - Si cumple dos, gana Shopify + IA. Al pasar a Aplicado, si `rolObjetivo` está vacío, el tracker le copia el sugerido (o lo deduce del título y el stack si no hay); David lo cambia si mandó otro CV.
+- **Pestaña Rúbrica** (agregado el 2026-10-28): se alimenta del documento `settings/rubrica` de la base del tracker (`texto`, `version`, `cambios`). Cada vez que cambie esta rúbrica, se actualiza también ese documento. Última versión: 2026-12-17.
 - **Número de la oferta nueva:** varias sesiones agregan ofertas a la vez. Antes de escribir una `app-N`, consultar el `n` más alto (`orderBy: -n`) y no reutilizar uno ya ocupado (agregado el 2026-11-04).
 
 ## Paso 6. Aplicar también en la web de la empresa (encaje Alto y Muy alto)
