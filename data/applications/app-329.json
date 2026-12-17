@@ -11,7 +11,7 @@
  "modalidad": "Remoto",
  "moneda": "CAD",
  "n": 329,
- "notas": "2026-12-17: verificada como real (Benji's Interior Plant Sales and Maintenance Inc., benjis.com; correo de aplicación en su dominio). Publicada el 2026-12-08 según la búsqueda de Indeed. CV adaptado listo (1 página, título Full-Stack AI Developer, ATS 17/17 = 100%). Se agregaron Cursor, OpenCode, hooks/subagents, Vitest/Playwright, code review y CRM/leads/cotizaciones/agenda de campo (confirmados por David). Materiales en job-tracker/aplicaciones/app-329_benjis-plants/.",
+ "notas": "2026-12-17: verificada como real (Benji's Interior Plant Sales and Maintenance Inc., benjis.com; correo de aplicación en su dominio). Publicada el 2026-12-08 según la búsqueda de Indeed. CV adaptado listo (1 página, título Full-Stack AI Developer, ATS 17/17 = 100%). Se agregaron Cursor, OpenCode, hooks/subagents, Vitest/Playwright, code review y CRM/leads/cotizaciones/agenda de campo (confirmados por David). Materiales en job-tracker/aplicaciones/app-329_benjis-plants/.\n2026-12-17: cover letter lista (plantilla Word, li-human PASS 76).",
  "periodo": "hora",
  "plataforma": "Indeed",
  "porQue": "Pide justo lo que haces a diario: dirigir agentes de IA (Claude Code) y revisar su salida, con portafolio y trabajo remoto asíncrono. Contrato part-time, válido para ti. Empresa real (benjis.com, 40 años, Toronto y Vancouver). Tarifa baja ($20–30/h) y el campo de pago de Indeed la contradice: confirmarla.",
@@ -30,5 +30,5 @@
  ],
  "tipo": "Contrato",
  "ubicacion": "Remoto (oficinas en Toronto y Vancouver)",
- "updatedAt": "2026-12-17T16:20:00Z"
+ "updatedAt": "2026-12-17T16:25:00Z"
 }
