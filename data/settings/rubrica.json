@@ -43,6 +43,10 @@
   {
    "fecha": "2026-12-17",
    "texto": "Perfil sugerido (Shopify + IA, IA aplicada o Full-stack) según la oferta, no según la búsqueda; al pasar a Aplicado se copia a rolObjetivo si está vacío."
+  },
+  {
+   "fecha": "2026-12-17",
+   "texto": "Python ya no descarta: un requisito obligatorio de Python se puntúa 🟡 mientras David lo aprende (✅ cuando tenga un proyecto en Python en el CV). Los roles de ML puro siguen descartándose como \"Otra brecha técnica\"."
   }
  ],
  "fuente": "claude/rubrica-clasificacion.md (texto publicado como rubrica.md en el artifact)",

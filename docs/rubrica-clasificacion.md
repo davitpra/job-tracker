@@ -16,7 +16,8 @@ Si falla cualquiera, la oferta va directo a **Descartada**, sin puntuar:
   - híbrido en London ON y alrededores, y en Toronto/GTA (incluye Mississauga y North York) con cualquier frecuencia presencial (cambiado el 2026-10-16); en el resto de Ontario, según la frecuencia presencial.
 - **Fuera de Ontario solo se acepta remoto.** El híbrido o presencial en BC u otra provincia se descarta por ahora (cambiado el 2026-10-14).
 - Ofertas fuera de Canadá (p. ej. EE.UU.) que exigen autorización de trabajo en ese país y no aceptan trabajar desde Canadá → **Descartada** (agregado el 2026-10-16).
-- Stack central ajeno al de David (Java, .NET, Python o móvil nativo como núcleo). Python se agregó el 2026-10-20: cuenta como núcleo cuando el backend principal es Python y es requisito obligatorio (p. ej. Python/Django, Flask, FastAPI o "deep Python"). No cuenta cuando Python es una opción entre varios lenguajes ("Node.js, Python o Go"), uno más de una lista de lenguajes exigidos junto con TS/Node, o un deseable.
+- Stack central ajeno al de David (Java, .NET o móvil nativo como núcleo).
+- **Python ya no descarta** (cambiado el 2026-12-17; era filtro eliminatorio desde el 2026-10-20): David decidió aprender Python y el perfil IA aplicada lo pide casi siempre. Una oferta con Python como núcleo (Python/Django, Flask, FastAPI o "deep Python") se puntúa en el paso 2. Sí se descartan, con "Otra brecha técnica", los roles de ML puro: entrenar o hacer fine-tuning de modelos, investigación, ciencia de datos o PyTorch/TensorFlow como núcleo.
 - Nivel muy por encima: Staff/Principal, 8+ años o gestión de personas.
 - Requisito duro que no cumple (p. ej. francés obligatorio o una certificación específica).
 
@@ -42,6 +43,8 @@ Cada requisito **obligatorio** se puntúa con evidencia del CV:
 **El requisito de años se puntúa contra los años en empresa del paso 0, no contra el total del CV** (cambiado el 2026-10-27): piden 3 o menos → ✅; piden 4 → 🟡; piden 5 o más → ❌.
 
 **Residencia en Canadá como requisito** (agregado el 2026-11-19): cuenta como requisito cumplido (✅) y suma al porcentaje.
+
+**Python como requisito** (agregado el 2026-12-17): un requisito obligatorio de Python se puntúa 🟡 mientras David lo está aprendiendo, y pasa a ✅ cuando tenga un proyecto en Python en el CV. Si Python es el núcleo del backend, se anota en Brechas ("Python como núcleo: en aprendizaje"). No pone tope de encaje ni baja la prioridad.
 
 Porcentaje = puntos / máximo posible.
 - ≥ 90 % → **Muy alto** (agregado el 2026-10-27)
@@ -94,13 +97,13 @@ El esfuerzo de aplicar (Workday/Taleo frente a Easy Apply) no cambia la priorida
   - `rubrica`: fecha de la versión de esta rúbrica que se usó (la `version` de `settings/rubrica`).
 - **Notas:** lo que no cabe en otro campo (origen, dudas, lo que se hizo). El puntaje y los ajustes no se repiten aquí. Las entradas nuevas van con fecha (`AAAA-MM-DD: …`).
 - **Salario normalizado** (agregado el 2026-10-28): además del texto en Salario, se llenan `salMin`, `salMax` (números), `moneda` (CAD, USD, GBP, EUR o vacío si el aviso no la dice) y `periodo` ("año", "hora" o "mes"). Reglas: "Hasta $X" → solo `salMax`; "Desde $X" → solo `salMin`; un monto único → los dos iguales; "$" sin moneda en un aviso de Canadá → CAD; si el aviso da un rango de EE.UU. y no el de Canadá, no se llena. La pestaña "Tecnologías y puestos" (sección Lo que pagan) usa estos campos.
-- **Motivo de descarte** (agregado el 2026-10-28): toda oferta que queda en **Descartada** lleva `motivoDescarte`, una lista con uno o más de estos valores exactos: "Senior o 5+ años", "Híbrido o presencial", "Modalidad no indicada", "200+ solicitantes", "Python como núcleo", "Otro stack como núcleo", "Java/Kotlin, .NET o C#", "Móvil nativo", "Otra brecha técnica", "Rol distinto o por debajo del nivel", "Salario bajo", "Autorización o residencia", "Francés", "Duplicada o ya aplicaste en la empresa", "Falta información", "Oferta cerrada", "Otro". Se marcan todos los que pesaron, no solo el filtro que la eliminó. "Otro" solo si no aplica ninguno. Desde el 2026-11-19, "Autorización o residencia" solo se usa para autorización en otro país (p. ej. EE.UU.), nunca por residencia en Canadá.
+- **Motivo de descarte** (agregado el 2026-10-28): toda oferta que queda en **Descartada** lleva `motivoDescarte`, una lista con uno o más de estos valores exactos: "Senior o 5+ años", "Híbrido o presencial", "Modalidad no indicada", "200+ solicitantes", "Python como núcleo" (solo se usa en ofertas descartadas antes del 2026-12-17), "Otro stack como núcleo", "Java/Kotlin, .NET o C#", "Móvil nativo", "Otra brecha técnica", "Rol distinto o por debajo del nivel", "Salario bajo", "Autorización o residencia", "Francés", "Duplicada o ya aplicaste en la empresa", "Falta información", "Oferta cerrada", "Otro". Se marcan todos los que pesaron, no solo el filtro que la eliminó. "Otro" solo si no aplica ninguno. Desde el 2026-11-19, "Autorización o residencia" solo se usa para autorización en otro país (p. ej. EE.UU.), nunca por residencia en Canadá.
 - **Perfil sugerido** (agregado el 2026-12-17, para la prueba de 2 semanas de perfiles): toda oferta que no queda en Descartada lleva `perfilSugerido`, decidido por la oferta y no por la búsqueda que la trajo (un contrato de la búsqueda Contratos puede ser de cualquier perfil):
   - **"Shopify + IA"**: Shopify, Liquid, e-commerce o comercio headless como núcleo del rol;
   - **"IA aplicada"**: el núcleo es construir con IA (agentes, LLMs, RAG, automatización con IA) o el título es FDE, Applied AI, AI Automation o AI Solutions. Usar herramientas de IA para programar no cuenta;
   - **"Full-stack"**: todo lo demás.
   - Si cumple dos, gana Shopify + IA. Al pasar a Aplicado, si `rolObjetivo` está vacío, el tracker le copia el sugerido (o lo deduce del título y el stack si no hay); David lo cambia si mandó otro CV.
-- **Pestaña Rúbrica** (agregado el 2026-10-28): se alimenta del documento `settings/rubrica` de la base del tracker (`texto`, `version`, `cambios`). Cada vez que cambie esta rúbrica, se actualiza también ese documento. Última versión: 2026-12-17.
+- **Pestaña Rúbrica** (agregado el 2026-10-28): se alimenta del documento `settings/rubrica` de la base del tracker (`texto`, `version`, `cambios`). Cada vez que cambie esta rúbrica, se actualiza también ese documento. Última versión: 2026-12-17 (perfil sugerido y regla de Python).
 - **Número de la oferta nueva:** varias sesiones agregan ofertas a la vez. Antes de escribir una `app-N`, consultar el `n` más alto (`orderBy: -n`) y no reutilizar uno ya ocupado (agregado el 2026-11-04).
 
 ## Paso 6. Aplicar también en la web de la empresa (encaje Alto y Muy alto)
