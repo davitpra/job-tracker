@@ -1,0 +1,28 @@
+# required
+TypeScript
+React
+SQL
+relational databases | relational database
+REST APIs | REST API
+APIs
+AI agents | AI coding agents
+Claude Code
+Codex
+Cursor
+code review
+CI/CD
+testing | tests
+deployment
+architecture
+data model | data structures
+# preferred
+PostgreSQL
+clean architecture
+AWS
+startup
+storefronts
+# gaps
+Java
+Spring Boot
+Spring Data
+Spring Security

@@ -46,7 +46,7 @@
   "rubrica": "2026-12-17"
  },
  "createdAt": "2026-12-17T15:55:00Z",
- "cvAdaptada": "No",
+ "cvAdaptada": "Sí",
  "empresa": "Valsoft Corporation (DemandBridge)",
  "encaje": "Muy alto",
  "estado": "Evaluar",
@@ -55,7 +55,7 @@
  "modalidad": "Remoto",
  "moneda": "CAD",
  "n": 328,
- "notas": "2026-12-17: agregada desde Himalayas a pedido. Valsoft (Fluent Software Group), equipo de DemandBridge, que rehace desde cero su ERP para la industria de impresión y artículos promocionales. Equipo chico, estilo startup. Cierra el 2027-01-10. Mid-level.",
+ "notas": "2026-12-17: agregada desde Himalayas a pedido. Valsoft (Fluent Software Group), equipo de DemandBridge, que rehace desde cero su ERP para la industria de impresión y artículos promocionales. Equipo chico, estilo startup. Cierra el 2027-01-10. Mid-level.\n2026-12-17: CV adaptado listo (1 página, título AI Product Developer, ATS 16/16 = 100%). Se agregaron AWS, Cursor, clean architecture, code review y mentoría (confirmados por David). Java, Spring Boot, Spring Data y Spring Security quedan como brecha. Materiales en job-tracker/aplicaciones/app-328_valsoft/.",
  "perfilSugerido": "Full-stack",
  "periodo": "año",
  "porQue": "Cumple todos los requisitos obligatorios: 3+ años (3,8 en empresa); backend de APIs y servicios en cualquier lenguaje (NestJS + PostgreSQL en Kruger, 5.000+ envíos diarios); TypeScript, React y SQL como stack principal; agentes de IA a diario (Claude Code, Codex, spec-driven). Encaja el perfil de dueño de features de punta a punta con producto y clientes, como en tu trabajo independiente.",
@@ -77,5 +77,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto (solo Canadá)",
- "updatedAt": "2026-12-17T15:55:00Z"
+ "updatedAt": "2026-12-17T16:05:00Z"
 }
