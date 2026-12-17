@@ -1,0 +1,36 @@
+# required
+Full-Stack Developer|Full-Stack
+React
+Node.js
+TypeScript
+MySQL
+SQL|PostgreSQL|MySQL
+REST APIs|REST API|RESTful
+Linux
+CI/CD
+deployments|deployment
+database migrations|migrations
+automated tests|integration tests|unit tests
+code reviews|code review
+Claude Code
+Codex
+AI coding tools
+authentication|OAuth
+authorization|role-based access|Row-Level Security
+role-based access control|RBAC
+sensitive data
+reporting
+# preferred
+LLM
+prompt engineering|dynamic prompting
+AI agents|agentic|subagents
+healthcare|care residence
+compliance|OHSA
+debugging
+# gaps
+Vue|Vue 3
+Cursor
+OpenAI
+Anthropic
+RAG
+multi-tenant
