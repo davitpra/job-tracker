@@ -1,0 +1,22 @@
+# required
+AI Developer
+LLM
+coding agents
+Claude Code
+agent-based development | agentic
+code review
+web development | web apps
+internal tools
+remote
+asynchronous
+portfolio
+written
+scheduling
+CRM
+quoting
+lead management | leads
+field work | field inspections
+# preferred
+TypeScript
+React
+Next.js
