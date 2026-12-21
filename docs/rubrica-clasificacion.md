@@ -24,9 +24,10 @@ Full-stack y roles de IA solo si son junior o intermedio **y** encajan muy bien 
 Si falla cualquiera, la oferta va directo a **Descartada**, sin puntuar:
 - **Ubicación** (cambiado el 2026-12-21). Solo son válidos:
   - London ON y alrededores, **presencial, híbrido o remoto**: el presencial en London ya no es motivo de descarte;
+  - **híbrido** en Toronto/GTA (incluye Mississauga y North York), con cualquier frecuencia presencial (confirmado por David el 2026-12-21);
   - remoto en Canadá.
-  - Todo lo demás se descarta con "Híbrido o presencial": híbrido o presencial en Toronto/GTA u otra ciudad (antes válido en el GTA), y remoto que exige vivir fuera de Canadá. Si no está claro si un remoto acepta Canadá, va a Evaluar.
-- **Part-time** (agregado el 2026-12-21): un puesto de menos de ~35 h por semana se descarta ("Part-time"). Un contrato a tiempo completo sí vale.
+  - Todo lo demás se descarta con "Híbrido o presencial": presencial en Toronto/GTA, híbrido o presencial en otras ciudades, y remoto que exige vivir fuera de Canadá. Si no está claro si un remoto acepta Canadá, o si un puesto del GTA es híbrido o presencial, va a Evaluar.
+- **Part-time no descarta** (decisión de David el 2026-12-21): se puntúa como cualquier otra oferta y se anota "Part-time: N h/semana" en Brechas.
 - **Salario** (agregado el 2026-12-21): por debajo de **≈ 45.000 CAD al año** o **≈ 22 CAD por hora** a tiempo completo → "Salario bajo". Sin salario publicado no se descarta. Un rango se juzga por su tope: se descarta solo si el máximo queda por debajo.
 - **Nivel** (cambiado el 2026-12-21): título Senior, Sr., Staff, Principal, Lead o Founding, o **5+ años obligatorios** → "Senior o 5+ años". Antes ponía tope Medio; ahora descarta. También gestión de personas.
 - **Full-stack o IA con encaje por debajo de Alto** (agregado el 2026-12-21; se revisa después del paso 2): se descarta con "Fuera del objetivo".
@@ -45,7 +46,7 @@ El salario descarta solo por debajo del mínimo de arriba (desde el 2026-12-21; 
   - publicada hace **menos de 5 días**, *o* hay un **contacto** (recruiter, hiring manager o referido) a quien escribir.
 - Si pasa la excepción, se aplica y el próximo paso incluye un mensaje directo a alguien del equipo el mismo día.
 
-Si un filtro es dudoso (modalidad poco clara, una ciudad que podría estar a distancia de traslado de London, horas semanales no indicadas, o un remoto que podría exigir residir en un país o ciudad concretos), no se descarta: va a **Evaluar**, con la duda en Brechas.
+Si un filtro es dudoso (modalidad poco clara, una ciudad que podría estar a distancia de traslado de London, o un remoto que podría exigir residir en un país o ciudad concretos), no se descarta: va a **Evaluar**, con la duda en Brechas.
 - **Avisos de agencia sin modalidad ni ubicación** (agregado el 2026-11-04, a partir de BeachHead): van a **Evaluar** y se pregunta al reclutador en el primer contacto. Si David ya aplicó, queda en **Aplicado** con la duda en Brechas y en Próximo paso.
 
 ## Paso 2. Encaje: requisito por requisito contra el CV
@@ -92,7 +93,7 @@ Base según el encaje: Muy alto = 1, Alto = 1, Medio = 2, Bajo = 3. Dentro de la
 - publicada hace menos de 3 días y con menos de 50 solicitantes;
 - hay un contacto o referido;
 - la empresa suma mucho al CV;
-- **es un contrato a tiempo completo** (por agencia o directo), agregado el 2026-10-27: los contratos dieron 3 señales positivas de 15, contra 1 de 97 en puestos permanentes. Desde el 2026-12-21 solo si es full-time;
+- **es un contrato** (por agencia o directo), agregado el 2026-10-27: los contratos dieron 3 señales positivas de 15, contra 1 de 97 en puestos permanentes;
 - **pide o valora español** (obligatorio o deseable), agregado el 2026-10-27;
 - **exige residencia en Canadá** (residencia permanente, ciudadanía o residencia, o "legally eligible to work in Canada" sin patrocinio), agregado el 2026-11-19: David lo cumple y el requisito deja fuera a parte de los candidatos.
 
@@ -123,7 +124,7 @@ El esfuerzo de aplicar (Workday/Taleo frente a Easy Apply) no cambia la priorida
   - `rubrica`: fecha de la versión de esta rúbrica que se usó (la `version` de `settings/rubrica`).
 - **Notas:** lo que no cabe en otro campo (origen, dudas, lo que se hizo). El puntaje y los ajustes no se repiten aquí. Las entradas nuevas van con fecha (`AAAA-MM-DD: …`).
 - **Salario normalizado** (agregado el 2026-10-28): además del texto en Salario, se llenan `salMin`, `salMax` (números), `moneda` (CAD, USD, GBP, EUR o vacío si el aviso no la dice) y `periodo` ("año", "hora" o "mes"). Reglas: "Hasta $X" → solo `salMax`; "Desde $X" → solo `salMin`; un monto único → los dos iguales; "$" sin moneda en un aviso de Canadá → CAD; si el aviso da un rango de EE.UU. y no el de Canadá, no se llena. La pestaña "Tecnologías y puestos" (sección Lo que pagan) usa estos campos.
-- **Motivo de descarte** (agregado el 2026-10-28): toda oferta que queda en **Descartada** lleva `motivoDescarte`, una lista con uno o más de estos valores exactos: "Senior o 5+ años", "Híbrido o presencial", "Modalidad no indicada", "200+ solicitantes", "Python como núcleo" (solo se usa en ofertas descartadas antes del 2026-12-17), "Otro stack como núcleo", "Java/Kotlin, .NET o C#", "Móvil nativo", "Otra brecha técnica", "Rol distinto o por debajo del nivel", "Salario bajo", "Autorización o residencia", "Francés", "Part-time", "Fuera del objetivo", "Duplicada o ya aplicaste en la empresa", "Falta información", "Oferta cerrada", "Otro". ("Part-time" y "Fuera del objetivo" se agregaron el 2026-12-21; "Fuera del objetivo" = full-stack o IA con encaje por debajo de Alto.) Se marcan todos los que pesaron, no solo el filtro que la eliminó. "Otro" solo si no aplica ninguno. Desde el 2026-11-19, "Autorización o residencia" solo se usa para autorización en otro país (p. ej. EE.UU.), nunca por residencia en Canadá.
+- **Motivo de descarte** (agregado el 2026-10-28): toda oferta que queda en **Descartada** lleva `motivoDescarte`, una lista con uno o más de estos valores exactos: "Senior o 5+ años", "Híbrido o presencial", "Modalidad no indicada", "200+ solicitantes", "Python como núcleo" (solo se usa en ofertas descartadas antes del 2026-12-17), "Otro stack como núcleo", "Java/Kotlin, .NET o C#", "Móvil nativo", "Otra brecha técnica", "Rol distinto o por debajo del nivel", "Salario bajo", "Autorización o residencia", "Francés", "Fuera del objetivo", "Duplicada o ya aplicaste en la empresa", "Falta información", "Oferta cerrada", "Otro". ("Fuera del objetivo" se agregó el 2026-12-21: full-stack o IA con encaje por debajo de Alto.) Se marcan todos los que pesaron, no solo el filtro que la eliminó. "Otro" solo si no aplica ninguno. Desde el 2026-11-19, "Autorización o residencia" solo se usa para autorización en otro país (p. ej. EE.UU.), nunca por residencia en Canadá.
 - **Perfil sugerido** (agregado el 2026-12-17; valores cambiados el 2026-12-21): toda oferta que no queda en Descartada lleva `perfilSugerido`, decidido por la oferta y no por la búsqueda que la trajo:
   - **"Soporte técnico"**: Technical Support, Application Support, Customer Support Analyst, Support Engineer/Specialist (también si la empresa es Shopify o e-commerce, como Hextom);
   - **"QA"**: QA Analyst, QA Automation, SDET, Test Engineer;

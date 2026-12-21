@@ -50,7 +50,7 @@
   },
   {
    "fecha": "2026-12-21",
-   "texto": "Objetivo nuevo: empleo full-time puente. Roles en orden: soporte técnico SaaS (+1 de prioridad), QA, implementación, IT support en London (−1). Válido solo London ON (incluso presencial) o remoto en Canadá. Se descartan Senior o 5+ años, part-time, salario bajo 45.000 CAD/año o 22 CAD/h, francés obligatorio, y full-stack o IA con encaje por debajo de Alto. 50.000+ y London suben prioridad. Perfiles nuevos: Soporte técnico, QA, Implementación, IT Support, IA aplicada, Full-stack; CV Support & QA para los cuatro primeros."
+   "texto": "Objetivo nuevo: empleo full-time puente. Roles en orden: soporte técnico SaaS (+1 de prioridad), QA, implementación, IT support en London (−1). Válido: London ON (incluso presencial), híbrido en Toronto/GTA o remoto en Canadá. Se descartan Senior o 5+ años, salario bajo 45.000 CAD/año o 22 CAD/h, francés obligatorio, y full-stack o IA con encaje por debajo de Alto. 50.000+ y London suben prioridad. Perfiles nuevos: Soporte técnico, QA, Implementación, IT Support, IA aplicada, Full-stack; CV Support & QA para los cuatro primeros. Part-time no descarta (corrección de David el mismo día)."
   }
  ],
  "fuente": "claude/rubrica-clasificacion.md (texto publicado como rubrica.md en el artifact)",
