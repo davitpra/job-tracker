@@ -8,6 +8,7 @@ Changed 2026-11-02: the master CV now has a single copy, in GitHub.
 | Where | What |
 |---|---|
 | GitHub `davitpra/cv-toolkit`, file `master-cv.md` | **The master CV: content source of truth and its only copy.** Read it from any chat in any project (public repo: `git clone --depth 1 https://github.com/davitpra/cv-toolkit`). To change the CV, edit this file and push to `main`; no other copy is kept or synced. The `Contact:` line deliberately has no phone or email: the build takes them from the template. |
+| GitHub `davitpra/cv-toolkit`, file `master-cv-support-qa.md` | **"Support & QA" variant** (added 2026-12-21): the base for technical support, QA, implementation and IT support postings, one page. Same facts as `master-cv.md`, reframed (Greenhouse as client-facing work and a production system; Claw & Soul as debugging, webhooks and queues). Tailor from it exactly as from the master; all rules here apply. A new fact added to the master that matters for those roles goes in both files. |
 | `cv/cv-structure.md` (this project) | This file: tailoring rules and steps. |
 | `cv/master-cv.md` (this project) | Only a pointer to the GitHub file. |
 | Tracker artifact, db doc `settings/cvMaestro` | Only a pointer to the GitHub file (the "CV maestro" button shows the link). No longer synced. |

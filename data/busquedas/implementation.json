@@ -1,0 +1,15 @@
+{
+ "desde": "2026-12-17",
+ "estado": "En prueba",
+ "fechaEstado": "2026-12-21",
+ "keywords": "implementation specialist saas",
+ "limite": 16,
+ "modalidad": "sin filtro",
+ "nombre": "Implementation Specialist SaaS",
+ "orden": 4,
+ "proposito": "Rol 3 del objetivo del 21 dic. Desde el 21 dic busca 'specialist' (el título de entrada, como el de LBMX) en vez de 'engineer', y va con el CV Support & QA.",
+ "ubicacion": "Canada",
+ "url": "https://www.linkedin.com/jobs/search/?keywords=implementation%20specialist%20saas&location=Canada&f_TPR=r86400",
+ "ventana": "24 h",
+ "vigilar": "Antes (17 dic) era 'implementation engineer saas'; el estudio sin 'saas' trajo mucho ruido industrial y Quebec en francés. Si 'specialist' trae poco, volver a 'engineer'. Validar del 10 al 12 ene: 2 útiles únicas por día durante 3 días."
+}

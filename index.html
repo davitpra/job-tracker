@@ -309,18 +309,22 @@ const ESTADOS=["Por aplicar","Evaluar","Aplicado","Entrevista recruiter","Entrev
 const ORDEN_ESTADO={"Entrevista final":0,"Entrevista técnica":1,"Entrevista recruiter":2,"Oferta":0,"Por aplicar":3,"Evaluar":4,"Aplicado":5,"Sin respuesta":6,"Rechazado":7,"Descartada":8};
 const ENCAJES=["Muy alto","Alto","Medio","Bajo"];
 const SENALES=["","Vista en LinkedIn","CV descargado","Respondió"];
-const MOTIVOS=["Senior o 5+ años","Híbrido o presencial","Modalidad no indicada","200+ solicitantes","Python como núcleo","Otro stack como núcleo","Java/Kotlin, .NET o C#","Móvil nativo","Otra brecha técnica","Rol distinto o por debajo del nivel","Salario bajo","Autorización o residencia","Francés","Duplicada o ya aplicaste en la empresa","Falta información","Oferta cerrada","Otro"];
+const MOTIVOS=["Senior o 5+ años","Híbrido o presencial","Modalidad no indicada","200+ solicitantes","Python como núcleo","Otro stack como núcleo","Java/Kotlin, .NET o C#","Móvil nativo","Otra brecha técnica","Rol distinto o por debajo del nivel","Part-time","Fuera del objetivo","Salario bajo","Autorización o residencia","Francés","Duplicada o ya aplicaste en la empresa","Falta información","Oferta cerrada","Otro"];
 /* Plataforma por la que aplicaste. PANEL = las que tienen un panel de candidato donde ver el estado. */
 const PLATAFORMAS=["","LinkedIn Easy Apply","Indeed","Workday","Greenhouse","Lever","Ashby","iCIMS","Taleo","SuccessFactors","SmartRecruiters","Workable","BambooHR","Formulario propio","Email o reclutador","Otra"];
 const PANEL=new Set(["Workday","iCIMS","Taleo","SuccessFactors","SmartRecruiters","Greenhouse","Indeed"]);
-/* Perfil con el que aplicaste (prueba de 2 semanas desde el 4 ene 2027). */
-const PERFILES=["Shopify + IA","IA aplicada","Full-stack"];
+/* Perfil con el que aplicaste. Desde el 2026-12-21 el objetivo es un full-time puente (soporte, QA, implementación, IT support).
+   "Shopify + IA" queda solo para las aplicaciones anteriores. */
+const PERFILES=["Soporte técnico","QA","Implementación","IT Support","IA aplicada","Full-stack","Shopify + IA"];
 /* Perfil sugerido: el que dejó Claude al clasificar (perfilSugerido) o, si no hay, uno deducido de la oferta.
    Shopify o e-commerce gana sobre IA; IA solo cuenta si está en el título. Depende de la oferta, no de la búsqueda. */
 function perfilDe(a){
   if(a&&PERFILES.includes(a.perfilSugerido)) return a.perfilSugerido;
   const t=String(a&&a.puesto||""), all=[t,a&&a.stack,(a&&a.techReq||[]).join(" ")].join(" ");
-  if(/shopify|liquid|e-?commerce/i.test(all)) return "Shopify + IA";
+  if(/help ?desk|service desk|desktop support|\bit support|it technician|it specialist/i.test(t)) return "IT Support";
+  if(/\bqa\b|quality assurance|\bsdet\b|\btest(ing)? (engineer|analyst|automation)|\bqe\b|engineer in test/i.test(t)) return "QA";
+  if(/implementation|onboarding|integration specialist/i.test(t)) return "Implementación";
+  if(/support|customer success engineer|technical account/i.test(t)) return "Soporte técnico";
   if(/forward deploy|\bai\b|a\.i\.|llm|agent|intelligent automation|machine learning|\bml\b|genai|generative/i.test(t)) return "IA aplicada";
   return "Full-stack";
 }
@@ -834,8 +838,8 @@ function vMetricas(v){
     ${sinEtapa?`<p class="small" style="margin:6px 0 0;color:var(--warn)">${sinEtapa} ${sinEtapa===1?"aplicada tiene respuesta registrada":"aplicadas tienen respuesta registrada"} pero ninguna etapa en “Llegó a”. Si alguna llegó a entrevista, cárgala ahí (detalle de la oferta → Seguimiento) para que cuente en esta cifra.</p>`:""}
    </div>
    <p class="small muted" style="margin:-4px 0 0">En las tablas, <b>% entrevista</b> es sobre las que tuvieron respuesta. Con menos de ${MIN_RESP} respuestas en un grupo se muestra un punto.</p>
-   <div class="panel"><h2>Por perfil (prueba de 2 semanas)</h2>
-    <p class="small muted" style="margin-top:-4px">Compara el campo “Perfil con el que aplicaste”. Tasa de señales = aplicadas con señal de revisión o entrevista, sobre todas las aplicadas de ese perfil. Un perfil gana solo si le saca 2 señales o más a Full-stack; si no, alarga la prueba. Las columnas Contratos y Permanentes (con señal / aplicadas) muestran si un perfil gana solo porque le tocaron más contratos, que suelen responder más.</p>
+   <div class="panel"><h2>Por perfil</h2>
+    <p class="small muted" style="margin-top:-4px">Compara el campo “Perfil con el que aplicaste”. Tasa de señales = aplicadas con señal de revisión o entrevista, sobre todas las aplicadas de ese perfil. Full-stack es el control: muestra si los perfiles del objetivo nuevo (soporte, QA, implementación, IT support, desde el 21 dic) responden más que los de desarrollo. Una ventaja cuenta desde 2 señales. Las columnas Contratos y Permanentes (con señal / aplicadas) muestran si un perfil gana solo porque le tocaron más contratos, que suelen responder más.</p>
     ${(()=>{const conP=apl.filter(a=>PERFILES.includes(a.rolObjetivo)); if(!conP.length) return `<p class="small muted" style="margin:0">Todavía no hay aplicadas con perfil. Elígelo en el detalle de cada oferta (Estado y próximo paso) cuando pases a Aplicado.</p>`;
      const fs=apl.filter(a=>a.rolObjetivo==="Full-stack").filter(revisada).length;
      return `<div class="tablewrap" style="border:0"><table class="corte"><thead><tr><th></th><th class="num">Aplicadas</th><th class="num">Con señal</th><th class="num">Entrevista</th><th class="num">Rechazo</th><th class="num pc">Tasa de señales</th><th class="num" style="white-space:normal">Ventaja sobre Full-stack</th><th class="num" style="white-space:normal" title="Con señal / aplicadas">Contratos</th><th class="num" style="white-space:normal" title="Con señal / aplicadas">Permanentes</th></tr></thead><tbody>${PERFILES.map(k=>{const r=apl.filter(a=>a.rolObjetivo===k); const sen=r.filter(revisada).length; const ent=r.filter(llegoEntrevista).length; const rech=r.filter(a=>a.estado==="Rechazado").length; const dif=sen-fs;

@@ -42,6 +42,25 @@ Encontrar el set mínimo de URLs que, corrido una vez al día, traiga la mayor c
 - El dataset trae `employmentType` (Contract, Full-time, Temporary, Other): sirve para contar contratos sin leer las descripciones (2026-10-31).
 - Los lunes por la mañana la ventana de 24 h solo cubre el domingo: el 2026-11-02 la URL de contratos trajo 9 avisos a la mañana y 59 a la noche. Los lunes, correr el run una sola vez y más tarde.
 
+## Set desde el 2026-12-21 (objetivo nuevo: empleo full-time puente)
+Reemplaza el plan del 16–17 de diciembre. El objetivo ya no son perfiles de desarrollo e IA sino un full-time en soporte técnico, QA, implementación o IT support (ver el objetivo en `claude/rubrica-clasificacion.md`). Seis búsquedas con `limitPerSource` 16 (96 ofertas por día hábil ≈ US$4,20 al mes, dentro del plan de US$5). Apify sigue sin crédito hasta el 2027-01-10: hasta entonces David las abre en el navegador (para la primera mirada, cambiar `f_TPR=r86400` por `r604800`, 7 días). Validación del 10 al 12 de enero con el criterio de siempre: 2 útiles únicas por día durante 3 días.
+
+1. **Soporte técnico SaaS** (en prueba)
+   `https://www.linkedin.com/jobs/search/?keywords=technical%20support%20specialist%20saas&location=Canada&f_TPR=r86400`
+2. **Soporte en London ON** (en prueba; 25 km, presencial incluido)
+   `https://www.linkedin.com/jobs/search/?keywords=technical%20support&location=London%2C%20Ontario%2C%20Canada&distance=25&f_TPR=r86400`
+   Sin probar con el actor: revisar en el primer run que la ciudad y la distancia se respeten con la búsqueda con IA.
+3. **QA Analyst y QA Automation** (en prueba)
+   `https://www.linkedin.com/jobs/search/?keywords=qa%20analyst%20automation%20testing&location=Canada&f_TPR=r86400`
+4. **Implementation Specialist SaaS** (en prueba; reemplaza a `implementation engineer saas`)
+   `https://www.linkedin.com/jobs/search/?keywords=implementation%20specialist%20saas&location=Canada&f_TPR=r86400`
+5. **IT Support / Help Desk en London** (en prueba; red de seguridad)
+   `https://www.linkedin.com/jobs/search/?keywords=it%20support%20help%20desk&location=London%2C%20Ontario%2C%20Canada&distance=25&f_TPR=r86400`
+   Si repite más del 70 % con la 2, se elimina una.
+6. **Backend Node/TypeScript** (validada; única búsqueda de desarrollo, como control Full-stack)
+
+**Pausadas el 2026-12-21:** Contratos, FDE, AI Automation y Shopify/e-commerce. Núcleo ya estaba descartada (17 dic). El apartado de abajo queda como historia.
+
 ## URLs del run diario (a pedido)
 Desde el 2026-10-31: next.js sale del run diario (decisión de David) y entra la de contratos con ventana de 24 h (propuesta de Claude, tras la duda de David sobre correr semanal). Se descartó correr URLs semanales con ventana de 7 días: la oferta vale más si se aplica el día que sale, y el costo diario es bajo.
 1. **Núcleo, nivel intermedio** (validada; descartada del run diario el 2026-12-17, decisión de David)

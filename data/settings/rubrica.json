@@ -47,8 +47,12 @@
   {
    "fecha": "2026-12-17",
    "texto": "Python ya no descarta: un requisito obligatorio de Python se puntúa 🟡 mientras David lo aprende (✅ cuando tenga un proyecto en Python en el CV). Los roles de ML puro siguen descartándose como \"Otra brecha técnica\"."
+  },
+  {
+   "fecha": "2026-12-21",
+   "texto": "Objetivo nuevo: empleo full-time puente. Roles en orden: soporte técnico SaaS (+1 de prioridad), QA, implementación, IT support en London (−1). Válido solo London ON (incluso presencial) o remoto en Canadá. Se descartan Senior o 5+ años, part-time, salario bajo 45.000 CAD/año o 22 CAD/h, francés obligatorio, y full-stack o IA con encaje por debajo de Alto. 50.000+ y London suben prioridad. Perfiles nuevos: Soporte técnico, QA, Implementación, IT Support, IA aplicada, Full-stack; CV Support & QA para los cuatro primeros."
   }
  ],
  "fuente": "claude/rubrica-clasificacion.md (texto publicado como rubrica.md en el artifact)",
- "version": "2026-12-17"
+ "version": "2026-12-21"
 }
