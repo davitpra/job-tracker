@@ -1,0 +1,13 @@
+# LinkedIn: Warner Liu (cofundador de Hextom), para app-331 y app-332
+
+## Invitación (día 0)
+Hi Warner! I tried applying for Hextom's Technical Support Engineer role, but the SmartRecruiters form is down. It says to retry in 2024. I build on Shopify from London, ON.
+
+## Primer mensaje (1 día después de que acepte)
+Thanks for connecting, Warner. Quick bug report first, since it fits the role: the apply form for both Hextom postings on SmartRecruiters says it's under a technical update and asks people to retry on 03/09/2024, so applications probably aren't getting through. I'd like to apply for the Technical Support Engineer role, and the Software Engineer one too if you think it fits. Could I send you my CV and cover letter here, or is there an email you'd prefer?
+
+## Seguimiento 1 (+4 días)
+One more thing that might help. I built Claw & Soul, a headless Shopify store that turns pet photos into AI art and talks to Shopify through its GraphQL APIs, with metaobjects for the catalog. It's on davitprado.com, next to my other projects. CV and cover letter are ready.
+
+## Seguimiento 2, cierre (+10 días)
+Last note from me, Warner. If the Technical Support Engineer or Software Engineer posting gets a working form on SmartRecruiters again, I'll apply there right away. Rather see my CV first? Just reply here and I'll send it with the Claw & Soul demo. Thanks.

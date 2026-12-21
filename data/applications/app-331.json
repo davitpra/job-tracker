@@ -49,7 +49,7 @@
   ],
   "rubrica": "2026-12-17"
  },
- "contacto": "",
+ "contacto": "Warner Liu, cofundador de Hextom (por confirmar en LinkedIn que sigue en la empresa)",
  "createdAt": "2026-12-21T15:30:00Z",
  "cvAdaptada": "Sí",
  "empresa": "Hextom",
@@ -64,7 +64,7 @@
  "plataforma": "SmartRecruiters",
  "porQue": "Shopify como núcleo y como deseable: temas en Liquid para clientes freelance, con conflictos entre temas y apps (justo lo que pide el rol), más Claw & Soul y ClawPuzzle con Shopify headless (GraphQL, metaobjects, metafields). Llevas problemas de punta a punta, das soporte a usuarios y reportas bugs. HTML, CSS, JavaScript y jQuery. Encaja con la decisión del 19 dic de buscar soporte o implementación, sin salir del ecosistema Shopify.",
  "prioridad": 2,
- "proximoPaso": "El formulario de SmartRecruiters no funciona (mensaje de \"technical update\" con fecha de 2024). Probar la aplicación general de Hextom en SmartRecruiters (Get in touch: https://careers.smartrecruiters.com/hextominc?oga=true) o escribir por LinkedIn a alguien de Hextom con el CV.",
+ "proximoPaso": "El formulario de SmartRecruiters no funciona. Mandar la invitación de LinkedIn a Warner Liu (cofundador) y, al día siguiente de que acepte, el primer mensaje con los dos puestos (app-331 y app-332); seguimientos a +4 y +10 días. Mensajes en job-tracker/aplicaciones/app-331_hextom/linkedin-dm.txt. También se puede probar la aplicación general (Get in touch: https://careers.smartrecruiters.com/hextominc?oga=true).",
  "publicada": "",
  "puesto": "Technical Support Engineer",
  "salario": "No indicado (\"competitive compensation\"). JobLeads lo lista en CAD 55.000–75.000, sin confirmar",
@@ -78,5 +78,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "North York, ON (opción remota)",
- "updatedAt": "2026-12-21T16:00:00Z"
+ "updatedAt": "2026-12-21T16:06:00Z"
 }

@@ -1,0 +1,79 @@
+{
+ "anios": "No indica (cuenta prácticas)",
+ "brechas": "Python como núcleo: en aprendizaje (Django es ventaja, no obligatorio) → 🟡. Título universitario: por la regla de no poner Ingeniería Civil en el CV, se cubre con el diploma de Fanshawe más la experiencia (\"or equivalent\"). El formulario de SmartRecruiters de Hextom no funciona (ver app-331).",
+ "clasif": {
+  "max": 12,
+  "pct": 92,
+  "prioridad": {
+   "ajustes": [],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "Diploma en Internet Applications and Web Development (Fanshawe) más 6+ años de experiencia",
+    "n": 2,
+    "r": "Título en Computer Science o ingeniería, o equivalente"
+   },
+   {
+    "e": "Idukay, Kruger, Delphi y 2+ años como independiente",
+    "n": 2,
+    "r": "Experiencia en desarrollo de software"
+   },
+   {
+    "e": "Python básico, en aprendizaje; sin proyecto en Python en el CV",
+    "n": 1,
+    "r": "Python (Django es ventaja)"
+   },
+   {
+    "e": "React en todos los proyectos recientes; Angular confirmado por David",
+    "n": 2,
+    "r": "Angular o React"
+   },
+   {
+    "e": "HTML5, CSS, Sass, JavaScript y TypeScript",
+    "n": 2,
+    "r": "JavaScript, CSS y HTML"
+   },
+   {
+    "e": "Startups y dominios variados",
+    "n": 2,
+    "r": "Adaptabilidad en entorno de ritmo rápido"
+   }
+  ],
+  "rubrica": "2026-12-17"
+ },
+ "contacto": "",
+ "createdAt": "2026-12-21T16:05:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Hextom",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "Web de la empresa (SmartRecruiters)",
+ "link": "https://jobs.smartrecruiters.com/hextominc/743999757801576-software-engineer",
+ "modalidad": "Remoto",
+ "n": 332,
+ "notas": "2026-12-21: encontrada al revisar la página de empleos de Hextom en SmartRecruiters (2 puestos abiertos: este y Technical Support Engineer, app-331). Hextom: unos 15 empleados, 13 apps de Shopify, fundada en 2015 por Warner Liu y Aaron Lin (blog de Shopify Partners). Pide experiencia \"incluidas prácticas\": nivel probablemente junior o intermedio.",
+ "perfilSugerido": "Shopify + IA",
+ "plataforma": "SmartRecruiters",
+ "porQue": "Shopify es el centro de la empresa y deseable en la oferta: Claw & Soul y ClawPuzzle con Shopify headless (GraphQL, metaobjects, metafields) y temas en Liquid para clientes freelance. React de sobra y Angular confirmado; JavaScript, HTML y CSS. Experiencia construyendo features a partir del feedback de usuarios y haciendo code review (Kruger, Idukay).",
+ "prioridad": 1,
+ "proximoPaso": "El formulario de SmartRecruiters probablemente no funciona (igual que app-331). Escribirle por LinkedIn a Warner Liu, cofundador de Hextom, mencionando los dos puestos (mensajes en job-tracker/aplicaciones/app-331_hextom/linkedin-dm.txt). Si pide el CV, adaptar uno para este puesto.",
+ "publicada": "",
+ "puesto": "Software Engineer",
+ "salario": "No indicado (\"competitive compensation\")",
+ "solicitantes": "",
+ "stack": "Python (Django es ventaja), Angular o React, JavaScript, HTML, CSS; apps para comerciantes de Shopify, backend de apps con mucho tráfico, code review; deseable: Shopify, BigCommerce o WooCommerce",
+ "techReq": [
+  "Python",
+  "Django",
+  "React",
+  "Angular",
+  "JavaScript",
+  "Shopify"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "North York, ON (opción remota)",
+ "updatedAt": "2026-12-21T16:05:00Z"
+}
