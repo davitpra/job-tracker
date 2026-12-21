@@ -44,7 +44,7 @@
   ],
   "rubrica": "2026-12-17"
  },
- "contacto": "",
+ "contacto": "Warner Liu, cofundador de Hextom (invitación de LinkedIn enviada el 21 dic)",
  "createdAt": "2026-12-21T16:05:00Z",
  "cvAdaptada": "No",
  "empresa": "Hextom",
@@ -54,12 +54,12 @@
  "link": "https://jobs.smartrecruiters.com/hextominc/743999757801576-software-engineer",
  "modalidad": "Remoto",
  "n": 332,
- "notas": "2026-12-21: encontrada al revisar la página de empleos de Hextom en SmartRecruiters (2 puestos abiertos: este y Technical Support Engineer, app-331). Hextom: unos 15 empleados, 13 apps de Shopify, fundada en 2015 por Warner Liu y Aaron Lin (blog de Shopify Partners). Pide experiencia \"incluidas prácticas\": nivel probablemente junior o intermedio.",
+ "notas": "2026-12-21: encontrada al revisar la página de empleos de Hextom en SmartRecruiters (2 puestos abiertos: este y Technical Support Engineer, app-331). Hextom: unos 15 empleados, 13 apps de Shopify, fundada en 2015 por Warner Liu y Aaron Lin (blog de Shopify Partners). Pide experiencia \"incluidas prácticas\": nivel probablemente junior o intermedio.\n2026-12-21: David envió la invitación de LinkedIn a Warner Liu; el primer mensaje menciona los dos puestos.",
  "perfilSugerido": "Shopify + IA",
  "plataforma": "SmartRecruiters",
  "porQue": "Shopify es el centro de la empresa y deseable en la oferta: Claw & Soul y ClawPuzzle con Shopify headless (GraphQL, metaobjects, metafields) y temas en Liquid para clientes freelance. React de sobra y Angular confirmado; JavaScript, HTML y CSS. Experiencia construyendo features a partir del feedback de usuarios y haciendo code review (Kruger, Idukay).",
  "prioridad": 1,
- "proximoPaso": "El formulario de SmartRecruiters probablemente no funciona (igual que app-331). Escribirle por LinkedIn a Warner Liu, cofundador de Hextom, mencionando los dos puestos (mensajes en job-tracker/aplicaciones/app-331_hextom/linkedin-dm.txt). Si pide el CV, adaptar uno para este puesto.",
+ "proximoPaso": "Invitación de LinkedIn enviada a Warner Liu el 21 dic (seguimiento en app-331). Si pide el CV para este puesto, adaptar uno de desarrollo con Python (basic) y Angular.",
  "publicada": "",
  "puesto": "Software Engineer",
  "salario": "No indicado (\"competitive compensation\")",
@@ -75,5 +75,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "North York, ON (opción remota)",
- "updatedAt": "2026-12-21T16:05:00Z"
+ "updatedAt": "2026-12-21T16:10:00Z"
 }
