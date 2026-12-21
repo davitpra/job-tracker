@@ -1,0 +1,31 @@
+# required
+Customer Support Analyst | customer support
+technical support | troubleshooting
+technical business requirements | requirements documentation
+invoices
+purchase orders | orders
+attention to detail | errors
+root cause
+Excel
+Outlook
+Word
+document processes | process documentation | documentation
+team | Agile/Scrum
+customer accounts | clients
+English
+# preferred
+CSV
+XML
+Excel
+JIRA | Jira
+Computer Science | Web Development
+# gaps
+Salesforce
+Zendesk
+EDI
+X12
+EDIFACT
+FTP
+AS2
+ERP
+French

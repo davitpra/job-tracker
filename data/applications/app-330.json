@@ -1,0 +1,111 @@
+{
+ "anios": "No indica (entry level)",
+ "brechas": "Filtro: presencial; con la rúbrica actual iría a Descartada, pero se acepta por la decisión del 19 dic (plan B de soporte/implementación en London). Soporte por teléfono 🟡: atendió clientes en Idukay, pero en español. Sin EDI (X12/EDIFACT), FTP/AS2/VAN, ERPs, Salesforce ni Zendesk (deseables). Sin francés (deseable). Riesgo de sobrecalificación: el CV maestro dice Senior Full-Stack 6+ años; hace falta un CV con título de soporte y explicar en la carta por qué este puesto. El aviso se repostea seguido: preguntar por la rotación en la entrevista.",
+ "clasif": {
+  "filtro": "Presencial en London: fuera de la rúbrica actual (pensada para desarrollo); aceptado por la decisión del 19 dic de buscar soporte o implementación",
+  "max": 22,
+  "pct": 95,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "residencia",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 21,
+  "requisitos": [
+   {
+    "e": "Specs antes del código, 12 ADRs, requisitos levantados con H&S y RR. HH. (Greenhouses)",
+    "n": 2,
+    "r": "Entender documentos de requisitos técnicos de negocio"
+   },
+   {
+    "e": "Facturas electrónicas XML con el SRI (Idukay); órdenes, cobros y conciliación de contra entrega (Kruger)",
+    "n": 2,
+    "r": "Facturas, órdenes de compra y sus confirmaciones"
+   },
+   {
+    "e": "Horizon Place eliminó errores de alergias y dietas; auditoría inmutable en Greenhouses",
+    "n": 2,
+    "r": "Atención al detalle y prevención de problemas"
+   },
+   {
+    "e": "Atendió clientes en Idukay, pero en español; no hay soporte telefónico en inglés en el CV",
+    "n": 1,
+    "r": "Habilidad verbal y rapport por teléfono"
+   },
+   {
+    "e": "Equipo de 3 en Kruger; Scrum distribuido en Delphi",
+    "n": 2,
+    "r": "Trabajo en equipo"
+   },
+   {
+    "e": "Confirmado por David el 2026-12-21 (no estaba en el CV maestro)",
+    "n": 2,
+    "r": "Excel, Outlook y Word"
+   },
+   {
+    "e": "ADRs y documentación de arquitectura",
+    "n": 2,
+    "r": "Documentar procesos y procedimientos"
+   },
+   {
+    "e": "Trabajo en dominios variados (logística, educación, salud ocupacional, e-commerce)",
+    "n": 2,
+    "r": "Disposición a tomar tareas nuevas"
+   },
+   {
+    "e": "2+ años como independiente, de los requisitos a producción",
+    "n": 2,
+    "r": "Autogestión en entorno profesional"
+   },
+   {
+    "e": "Inglés profesional",
+    "n": 2,
+    "r": "Inglés fluido (lectura y escritura)"
+   },
+   {
+    "e": "Lo cumple",
+    "n": 2,
+    "r": "Permiso para trabajar en Canadá"
+   }
+  ],
+  "rubrica": "2026-12-17"
+ },
+ "contacto": "",
+ "createdAt": "2026-12-21T15:15:00Z",
+ "cvAdaptada": "Sí",
+ "empresa": "LBMX",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "Web de la empresa (BambooHR)",
+ "link": "https://lbmx.bamboohr.com/careers/131",
+ "modalidad": "Presencial",
+ "moneda": "CAD",
+ "n": 330,
+ "notas": "2026-12-21: agregada a pedido de David desde la web de empleos de LBMX (BambooHR). Empresa de London (148 Fullarton St.) con plataforma B2B para grupos de compra: EDI (OneConnect), PIM, reembolsos y analítica. 2 vacantes. Built In la marca como reposteada hace ~11 días; también publicada en CareerBeacon, Indeed y 4dayweek. LBMX también busca un Manager, EDI ($70–80K): posible camino interno. Perfil sugerido queda en Full-stack solo porque la rúbrica no tiene un perfil de soporte o implementación.\n2026-12-21: CV adaptado listo (1 página, título Customer Support Analyst | Software Developer, ATS 14/14 = 100%). Se agregaron Excel, Outlook, Word, soporte a clientes en Idukay (en español), tickets en Jira e importaciones/exportaciones CSV (confirmados por David). Quedan como brecha Salesforce, Zendesk, EDI, FTP/AS2, ERPs y francés. Materiales en job-tracker/aplicaciones/app-330_lbmx/.",
+ "perfilSugerido": "Full-stack",
+ "periodo": "año",
+ "plataforma": "BambooHR",
+ "porQue": "Cumple casi todo lo obligatorio: entiende documentos de requisitos técnicos (specs y 12 ADRs); conoce facturas y órdenes (facturas XML con el SRI en Idukay, cobros y conciliación en Kruger); documenta procesos; usa Excel, Outlook y Word. Atendió clientes en Idukay, lleva tickets en Jira y ha hecho importaciones y exportaciones CSV (deseables). Exige permiso para trabajar en Canadá, que cumple. Puesto de entrada a tiempo completo en London, alineado con su decisión del 19 dic de buscar soporte o implementación.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar en BambooHR (lbmx.bamboohr.com/careers/131) con el CV adaptado (falta la carta de presentación si David la quiere). Después buscar en LinkedIn a alguien de Customer Experience de LBMX y escribirle.",
+ "publicada": "",
+ "puesto": "Customer Support Analyst",
+ "salMax": 55000,
+ "salMin": 50000,
+ "salario": "CA$50,000–55,000/año",
+ "solicitantes": "",
+ "stack": "Soporte técnico B2B (email, teléfono, video), configuración de cuentas, errores de archivos diarios (EDI), facturas y órdenes de compra, Excel/Outlook/Word, Jira, Salesforce, Zendesk; deseables: CSV/Excel/XML, EDI (X12, EDIFACT), FTP/AS2/VAN, ERPs (Infor SXe, Epicor Eclipse, SAP)",
+ "techReq": [
+  "Soporte técnico",
+  "EDI",
+  "Excel"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "London, ON (oficina, presencial)",
+ "updatedAt": "2026-12-21T15:35:00Z"
+}
