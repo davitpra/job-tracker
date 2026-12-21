@@ -74,13 +74,17 @@
  "cvAdaptada": "No",
  "empresa": "Robert Half",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4504025511",
  "linkedinId": "4504025511",
  "modalidad": "No indica (Mississauga)",
+ "motivoDescarte": [
+  "Otra brecha técnica",
+  "Modalidad no indicada"
+ ],
  "n": 372,
- "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Level 2 de Dynamics 365 F&O para un cliente de Robert Half. Ajuste de prioridad limitado a ±2 (+3 calculado).",
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Level 2 de Dynamics 365 F&O para un cliente de Robert Half. Ajuste de prioridad limitado a ±2 (+3 calculado).\n2026-12-21: descartada por falta de encaje (decisión de David): pide 2+ años con Dynamics 365 F&O o un ERP similar.",
  "perfilSugerido": "Soporte técnico",
  "porQue": "Troubleshooting y resolución de incidentes como desarrollador único en producción. Tickets en Jira. Roles y permisos: auditoría y control de acceso en Greenhouses.",
  "prioridad": 1,
@@ -100,5 +104,5 @@
  ],
  "tipo": "Temporal",
  "ubicacion": "Mississauga, Ontario, Canada",
- "updatedAt": "2026-12-21T18:50:00Z"
+ "updatedAt": "2026-12-21T19:26:00Z"
 }

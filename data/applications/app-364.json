@@ -59,14 +59,17 @@
  "cvAdaptada": "No",
  "empresa": "A+W Software North America",
  "encaje": "Bajo",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4504823798",
  "linkedinId": "4504823798",
  "modalidad": "Remoto (hasta 60 % de viajes)",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Otra brecha técnica"
+ ],
  "n": 364,
- "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). A+W Software (Constellation). CA$110–120K más bono.",
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). A+W Software (Constellation). CA$110–120K más bono.\n2026-12-21: descartada por falta de encaje (decisión de David): implementaciones en manufactura, OPC UA y PLC son el núcleo; hasta 60 % de viajes.",
  "perfilSugerido": "Implementación",
  "periodo": "año",
  "porQue": "Troubleshooting de aplicaciones de punta a punta. SQL (PostgreSQL). Capacitación de usuarios y documentación.",
@@ -85,5 +88,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Canada",
- "updatedAt": "2026-12-21T18:50:00Z"
+ "updatedAt": "2026-12-21T19:26:00Z"
 }

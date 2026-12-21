@@ -60,14 +60,18 @@
  "cvAdaptada": "No",
  "empresa": "White Owl Family Office Group",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4495830129",
  "linkedinId": "4495830129",
  "modalidad": "No indica (Markham, con visitas a clientes)",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Otra brecha técnica",
+  "Modalidad no indicada"
+ ],
  "n": 370,
- "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). ERP Specialist / Application Support del MSP interno del grupo White Owl.",
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). ERP Specialist / Application Support del MSP interno del grupo White Owl.\n2026-12-21: descartada por falta de encaje (decisión de David): pide 3+ años administrando un ERP (Dayforce, Sage, Business Central).",
  "perfilSugerido": "Soporte técnico",
  "periodo": "año",
  "porQue": "Documentación de flujos de trabajo e integraciones (ADRs, diagramas de datos). Explica cambios técnicos en lenguaje de negocio (H&S, RR. HH.). Varios clientes a la vez como independiente.",
@@ -85,5 +89,5 @@
  "techReq": [],
  "tipo": "Permanente",
  "ubicacion": "Markham, Ontario, Canada",
- "updatedAt": "2026-12-21T18:50:00Z"
+ "updatedAt": "2026-12-21T19:26:00Z"
 }
