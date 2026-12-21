@@ -66,12 +66,12 @@
  "modalidad": "Híbrido (2 días en North York)",
  "moneda": "CAD",
  "n": 390,
- "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Cents (Laundroworks): sistema de pago NFC para lavanderías. CA$66K. 2026-12-21: aplicado con CV Support & QA adaptado (título Technical Support Specialist, 1 página; ATS 13/13). Brechas que no se agregaron: hardware, kioscos, NFC, módulos de red. Materiales en job-tracker/aplicaciones/app-390_cents/.",
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Cents (Laundroworks): sistema de pago NFC para lavanderías. CA$66K. 2026-12-21: aplicado con CV Support & QA adaptado (título Technical Support Specialist, 1 página; ATS 13/13). Brechas que no se agregaron: hardware, kioscos, NFC, módulos de red. Materiales en job-tracker/aplicaciones/app-390_cents/.\n2026-12-21: Aplicado también en la web de la empresa el 2026-12-21.",
  "perfilSugerido": "Soporte técnico",
  "periodo": "año",
  "porQue": "Diagnóstico lógico de problemas técnicos: único desarrollador de sistemas en producción, del usuario a la base de datos. Atención a clientes en Idukay y soporte en inglés a los ~30 usuarios del piloto de Greenhouses. Aprende sistemas nuevos rápido (logística, educación, salud ocupacional, e-commerce).",
  "prioridad": 1,
- "proximoPaso": "Aplicar en la web de la empresa: página de empleos de Cents (trycents.com), oferta Hardware Support Specialist, Toronto. Después: buscar a alguien del equipo de soporte de Laundroworks en LinkedIn y escribirle.",
+ "proximoPaso": "Buscar a alguien del equipo de soporte de Laundroworks en LinkedIn y escribirle.",
  "publicada": "2026-12-21",
  "puesto": "Hardware Support Specialist",
  "rolObjetivo": "Soporte técnico",
@@ -83,5 +83,5 @@
  "techReq": [],
  "tipo": "Permanente",
  "ubicacion": "North York, Ontario, Canada",
- "updatedAt": "2026-12-21T18:57:00Z"
+ "updatedAt": "2026-12-21T19:00:00Z"
 }

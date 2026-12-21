@@ -1,0 +1,99 @@
+{
+ "anios": "3+",
+ "brechas": "Lenguajes de ejemplo Go, Java o Python 🟡 (TypeScript cuenta como lenguaje; no exigen experiencia en su stack). RAG, agentes y evals en producción 🟡. 87 solicitantes.",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 16,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "empresa suma al CV",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 16,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa; Kruger (5.000+ envíos/día)",
+    "n": 2,
+    "r": "3+ años con sistemas en producción para clientes"
+   },
+   {
+    "e": "TypeScript; code reviews en Idukay, Kruger y Delphi",
+    "n": 2,
+    "r": "Fundamentos sólidos en un lenguaje y code review"
+   },
+   {
+    "e": "NestJS + React en todo el CV",
+    "n": 2,
+    "r": "Features end to end: backend, APIs y web"
+   },
+   {
+    "e": "Pipeline de fal.ai con visión y prompting dinámico; servidor MCP de Claw Puzzle",
+    "n": 2,
+    "r": "IA nativa: LLMs en productos, agentes o evals"
+   },
+   {
+    "e": "Datadog, Sentry y Kibana en Kruger; tests en CI",
+    "n": 2,
+    "r": "Datos, logs y tests para investigar y validar"
+   },
+   {
+    "e": "Desarrollador único de Greenhouse",
+    "n": 2,
+    "r": "Proyectos moderadamente complejos en solitario"
+   },
+   {
+    "e": "Equipos distribuidos en Delphi; usuarios no técnicos",
+    "n": 2,
+    "r": "Comunicación y colaboración"
+   },
+   {
+    "e": "Proyectos propios desde el problema del cliente",
+    "n": 2,
+    "r": "Criterio de producto y ganas de aprender"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "Sí",
+ "empresa": "Samsara",
+ "encaje": "Muy alto",
+ "estado": "Aplicado",
+ "fechaAplicacion": "2026-11-24",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493953902",
+ "linkedinId": "4493953902",
+ "modalidad": "Remoto",
+ "n": 160,
+ "notas": "2026-11-24: run diario. Productos de seguridad vial con LLMs, agentes y experiencias conversacionales. También salieron Sr. Software Engineer I (4493977031, app-185) y Sr SE I/II Operational AI (4493932326, Ottawa). 2026-11-24: aplicado con CV adaptado (1 página, título Full-Stack Software Engineer, ATS 22/22 = 100%) y cover letter (humanize 78 PASS).\n2026-12-21: Aplicado también en la web de la empresa el 2026-12-21.",
+ "porQue": "Remoto en Canadá. Pide 3+ años y features end to end en backend, APIs y web; TypeScript y React están en el stack del equipo. IA nativa: pipeline de fal.ai en producción y servidor MCP de Claw Puzzle; Claude Code y Codex a diario. Monitoreo y debugging con Datadog y Sentry en Kruger.",
+ "prioridad": 1,
+ "proximoPaso": "Buscar a alguien del equipo Safety Triage & Insights en LinkedIn y escribirle. Revisar el portal a los 7 y 14 días.",
+ "publicada": "2026-11-24",
+ "puesto": "Software Engineer II (Safety Triage & Insights)",
+ "salario": "",
+ "solicitantes": "87",
+ "stack": "Go, GraphQL, TypeScript, React, React Native, MySQL (no exigen experiencia previa); LLMs, agentes, RAG y evals en productos de seguridad vial",
+ "techDes": [
+  "Go",
+  "GraphQL",
+  "TypeScript",
+  "React",
+  "React Native",
+  "MySQL",
+  "RAG"
+ ],
+ "techReq": [
+  "REST APIs",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en EE.UU. y Canadá (aviso de Toronto)",
+ "updatedAt": "2026-12-21T19:00:00Z"
+}

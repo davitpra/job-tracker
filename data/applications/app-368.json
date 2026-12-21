@@ -63,14 +63,17 @@
  "cvAdaptada": "No",
  "empresa": "SimCorp",
  "encaje": "Medio",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4504549768",
  "linkedinId": "4504549768",
  "modalidad": "Híbrido (2 días en Toronto)",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Otra brecha técnica"
+ ],
  "n": 368,
- "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Soporte global a clientes de Axioma (analítica de riesgo y carteras). Hasta CA$91.380 en Toronto. SimCorp suma al CV. Ajuste de prioridad limitado a ±2 (+3 calculado).",
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Soporte global a clientes de Axioma (analítica de riesgo y carteras). Hasta CA$91.380 en Toronto. SimCorp suma al CV. Ajuste de prioridad limitado a ±2 (+3 calculado).\n2026-12-21: descartada por David por encaje (piden título en finanzas o matemáticas y base cuantitativa de riesgo y carteras).",
  "perfilSugerido": "Soporte técnico",
  "periodo": "año",
  "porQue": "Abiertos a candidatos con 1–2 años y algo de código: TypeScript y JavaScript de sobra, Python básico. Explicar ideas complejas a usuarios no técnicos (requisitos con H&S y RR. HH.). Resolver problemas de raíz como desarrollador único.",
@@ -88,5 +91,5 @@
  "techReq": [],
  "tipo": "Permanente",
  "ubicacion": "Toronto, Ontario, Canada",
- "updatedAt": "2026-12-21T18:50:00Z"
+ "updatedAt": "2026-12-21T19:00:00Z"
 }
