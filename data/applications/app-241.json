@@ -69,14 +69,17 @@
  "cvAdaptada": "No",
  "empresa": "Knotch",
  "encaje": "Alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4499857693",
  "linkedinId": "4499857693",
  "modalidad": "Remoto",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 241,
- "notas": "2026-12-08: run diario. Knotch ya había salido en octubre (Sr FE remoto, tracker anterior).",
+ "notas": "2026-12-08: run diario. Knotch ya había salido en octubre (Sr FE remoto, tracker anterior).\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Por aplicar).",
  "periodo": "año",
  "porQue": "React, TypeScript y Next.js son su núcleo (migración a Next.js SSR/SSG en Delphi; ClawPuzzle y Claw & Soul); Tailwind, WCAG y Lighthouse 45→90 en Delphi; trabajo autónomo documentado con ADRs; Claude Code y Codex a diario.",
  "prioridad": 1,
@@ -106,5 +109,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto en Canadá (EST preferido; vía employer of record)",
- "updatedAt": "2026-12-08T12:45:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

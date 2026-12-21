@@ -65,13 +65,16 @@
  "cvAdaptada": "No",
  "empresa": "Netomi",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4499828291",
  "linkedinId": "4499828291",
  "modalidad": "",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 249,
- "notas": "2026-12-08: run diario. Respaldada por Y Combinator.",
+ "notas": "2026-12-08: run diario. Respaldada por Y Combinator.\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Evaluar).",
  "porQue": "Piden 3–6 años construyendo UI (cumple el mínimo); React y TypeScript; APIs REST e integraciones; Jest y Cypress; Vite y webpack; Node.js como backend (NestJS).",
  "prioridad": 2,
  "proximoPaso": "Confirmar la modalidad; si es remoto o híbrido en Toronto, aplicar en la web de Netomi.",
@@ -95,5 +98,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (modalidad no indicada)",
- "updatedAt": "2026-12-08T12:45:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

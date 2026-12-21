@@ -49,12 +49,15 @@
  "cvAdaptada": "No",
  "empresa": "Hextom",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "Web de la empresa (SmartRecruiters)",
  "link": "https://jobs.smartrecruiters.com/hextominc/743999757801576-software-engineer",
  "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 332,
- "notas": "2026-12-21: encontrada al revisar la página de empleos de Hextom en SmartRecruiters (2 puestos abiertos: este y Technical Support Engineer, app-331). Hextom: unos 15 empleados, 13 apps de Shopify, fundada en 2015 por Warner Liu y Aaron Lin (blog de Shopify Partners). Pide experiencia \"incluidas prácticas\": nivel probablemente junior o intermedio.\n2026-12-21: David envió la invitación de LinkedIn a Warner Liu; el primer mensaje menciona los dos puestos.",
+ "notas": "2026-12-21: encontrada al revisar la página de empleos de Hextom en SmartRecruiters (2 puestos abiertos: este y Technical Support Engineer, app-331). Hextom: unos 15 empleados, 13 apps de Shopify, fundada en 2015 por Warner Liu y Aaron Lin (blog de Shopify Partners). Pide experiencia \"incluidas prácticas\": nivel probablemente junior o intermedio.\n2026-12-21: David envió la invitación de LinkedIn a Warner Liu; el primer mensaje menciona los dos puestos.\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Por aplicar).",
  "perfilSugerido": "Shopify + IA",
  "plataforma": "SmartRecruiters",
  "porQue": "Shopify es el centro de la empresa y deseable en la oferta: Claw & Soul y ClawPuzzle con Shopify headless (GraphQL, metaobjects, metafields) y temas en Liquid para clientes freelance. React de sobra y Angular confirmado; JavaScript, HTML y CSS. Experiencia construyendo features a partir del feedback de usuarios y haciendo code review (Kruger, Idukay).",
@@ -75,5 +78,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "North York, ON (opción remota)",
- "updatedAt": "2026-12-21T16:10:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

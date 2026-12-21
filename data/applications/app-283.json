@@ -50,13 +50,16 @@
  "cvAdaptada": "No",
  "empresa": "Autodesk",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4499312241",
  "linkedinId": "4499312241",
  "modalidad": "",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 283,
- "notas": "2026-12-09: run diario. Mismo aviso en Fairview, AB (4499026161, 38 solicitantes).",
+ "notas": "2026-12-09: run diario. Mismo aviso en Fairview, AB (4499026161, 38 solicitantes).\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Evaluar).",
  "porQue": "Acepta TypeScript como lenguaje backend; Lambda y API Gateway con AWS SAM, S3 y webhooks de Shopify (Claw & Soul); e-commerce (Claw & Soul, ClawPuzzle); mentoría y code review (Kruger).",
  "prioridad": 2,
  "proximoPaso": "Confirmar en la web de Autodesk si acepta remoto en Canadá; si sí, aplicar.",
@@ -75,5 +78,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Gran Vancouver, BC (modalidad no indicada)",
- "updatedAt": "2026-12-09T14:50:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

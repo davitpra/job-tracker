@@ -50,13 +50,16 @@
  "cvAdaptada": "No",
  "empresa": "Coveo",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4496491157",
  "linkedinId": "4496491157",
  "modalidad": "",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 250,
- "notas": "2026-12-08: run diario. En octubre salió \"Coveo Launch\" (tracker anterior).",
+ "notas": "2026-12-08: run diario. En octubre salió \"Coveo Launch\" (tracker anterior).\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Evaluar).",
  "porQue": "Shopify a fondo (GraphQL, headless, metaobjects y metafields en Claw & Soul y ClawPuzzle), y el equipo mantiene el conector de Shopify; backend en Node/NestJS (lenguaje comparable) y frontend React/TypeScript.",
  "prioridad": 2,
  "proximoPaso": "Confirmar si acepta remoto desde Ontario; si sí, aplicar en la web de Coveo y escribir a alguien del equipo Launch.",
@@ -79,5 +82,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Gran Montreal (Coveo ofrece presencial, híbrido y remoto; el aviso no dice cuál)",
- "updatedAt": "2026-12-08T12:45:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

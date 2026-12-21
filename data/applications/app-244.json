@@ -64,14 +64,17 @@
  "cvAdaptada": "No",
  "empresa": "Jobber",
  "encaje": "Medio",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4496847927",
  "linkedinId": "4496847927",
  "modalidad": "Remoto",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 244,
- "notas": "2026-12-08: run diario. Salió en dos avisos (Kitchener 4496847927 y Edmonton 4496868348), la misma oferta.",
+ "notas": "2026-12-08: run diario. Salió en dos avisos (Kitchener 4496847927 y Edmonton 4496868348), la misma oferta.\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Por aplicar).",
  "periodo": "año",
  "porQue": "Construyó productos de punta a punta y respondió por el resultado (Claw & Soul, Greenhouse, Horizon Place); full stack real; rigor financiero: cobros, contra entrega y conciliación en Kruger; agentes de código a diario con specs y tests; foco en el producto y el cliente.",
  "prioridad": 2,
@@ -95,5 +98,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto en Canadá (híbrido 1 día solo en Edmonton, Toronto, Vancouver o Kitchener-Waterloo)",
- "updatedAt": "2026-12-08T12:45:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

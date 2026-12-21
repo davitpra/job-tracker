@@ -70,13 +70,16 @@
  "cvAdaptada": "No",
  "empresa": "BeyondTrust",
  "encaje": "Alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4491538846",
  "linkedinId": "4491538846",
  "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 272,
- "notas": "2026-12-09: run diario. Equipo Web Development dentro de Brand.",
+ "notas": "2026-12-09: run diario. Equipo Web Development dentro de Brand.\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Por aplicar).",
  "porQue": "Rol de nivel intermedio para el sitio de marketing (beyondtrust.com): React, TypeScript y Next.js son su núcleo; migración de WordPress a Next.js con Lighthouse 45→90, SEO técnico y conversiones en Delphi; WCAG; CMS headless (Strapi) y GraphQL (Shopify headless); Tailwind; usan Claude Code a diario, como él.",
  "prioridad": 2,
  "proximoPaso": "Aplicar hoy en la web de BeyondTrust y escribir el mismo día a alguien del equipo de Web Development (reporta al Sr. Manager, UX/UI & Digital Experience).",
@@ -99,5 +102,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto en Canadá",
- "updatedAt": "2026-12-09T14:50:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

@@ -79,13 +79,16 @@
  "cvAdaptada": "No",
  "empresa": "Jobgether (cliente fintech no revelado)",
  "encaje": "Medio",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4499098673",
  "linkedinId": "4499098673",
  "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 276,
- "notas": "2026-12-09: run diario.",
+ "notas": "2026-12-09: run diario.\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Por aplicar).",
  "porQue": "Fuera de los años, encaja en casi todo: TypeScript/Node con PostgreSQL, agentes de código a diario con skills, hooks y subagentes, colas con reintentos e idempotencia (BullMQ, pg-boss, outbox), soporte de producción de alto volumen con Datadog, Sentry y Kibana (Urbano, 5.000+ envíos/día) y conciliación de pagos (Kruger).",
  "prioridad": 2,
  "proximoPaso": "Aplicar por Jobgether; en el CV, poner primero colas, reintentos, observabilidad y agentes de código.",
@@ -105,5 +108,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto (zona horaria UTC-4 a UTC-9)",
- "updatedAt": "2026-12-09T14:50:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

@@ -5,13 +5,16 @@
  "cvAdaptada": "Sí",
  "empresa": "Benji's Plants",
  "encaje": "Alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "Indeed",
  "link": "https://www.indeed.com/viewjob?jk=422d9b2afd002904",
  "modalidad": "Remoto",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 329,
- "notas": "2026-12-17: verificada como real (Benji's Interior Plant Sales and Maintenance Inc., benjis.com; correo de aplicación en su dominio). Publicada el 2026-12-08 según la búsqueda de Indeed. CV adaptado listo (1 página, título Full-Stack AI Developer, ATS 17/17 = 100%). Se agregaron Cursor, OpenCode, hooks/subagents, Vitest/Playwright, code review y CRM/leads/cotizaciones/agenda de campo (confirmados por David). Materiales en job-tracker/aplicaciones/app-329_benjis-plants/.\n2026-12-17: cover letter lista (plantilla Word, li-human PASS 76).",
+ "notas": "2026-12-17: verificada como real (Benji's Interior Plant Sales and Maintenance Inc., benjis.com; correo de aplicación en su dominio). Publicada el 2026-12-08 según la búsqueda de Indeed. CV adaptado listo (1 página, título Full-Stack AI Developer, ATS 17/17 = 100%). Se agregaron Cursor, OpenCode, hooks/subagents, Vitest/Playwright, code review y CRM/leads/cotizaciones/agenda de campo (confirmados por David). Materiales en job-tracker/aplicaciones/app-329_benjis-plants/.\n2026-12-17: cover letter lista (plantilla Word, li-human PASS 76).\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Por aplicar).",
  "periodo": "hora",
  "plataforma": "Indeed",
  "porQue": "Pide justo lo que haces a diario: dirigir agentes de IA (Claude Code) y revisar su salida, con portafolio y trabajo remoto asíncrono. Contrato part-time, válido para ti. Empresa real (benjis.com, 40 años, Toronto y Vancouver). Tarifa baja ($20–30/h) y el campo de pago de Indeed la contradice: confirmarla.",
@@ -30,5 +33,5 @@
  ],
  "tipo": "Contrato",
  "ubicacion": "Remoto (oficinas en Toronto y Vancouver)",
- "updatedAt": "2026-12-17T16:25:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

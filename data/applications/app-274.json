@@ -47,14 +47,17 @@
  "cvAdaptada": "No",
  "empresa": "Fortech Engineering Ltd.",
  "encaje": "Alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4499030850",
  "linkedinId": "4499030850",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 274,
- "notas": "2026-12-09: run diario.",
+ "notas": "2026-12-09: run diario.\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Evaluar).",
  "periodo": "año",
  "porQue": "Interfaces React rápidas para muchos datos (vistas de operaciones en Kruger, reportes en Idukay), full stack de un problema a software en producción (Greenhouse, Claw & Soul), y validar resultados con los usuarios (Greenhouse: encontró por qué se abandonó la herramienta anterior). Software para ingenieros de edificios.",
  "prioridad": 1,
@@ -79,5 +82,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Canadá (modalidad no indicada)",
- "updatedAt": "2026-12-09T14:50:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

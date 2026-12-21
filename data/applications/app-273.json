@@ -69,14 +69,17 @@
  "cvAdaptada": "No",
  "empresa": "Trexo Robotics",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4499067848",
  "linkedinId": "4499067848",
  "modalidad": "Híbrido",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 273,
- "notas": "2026-12-09: run diario. Aviso nuevo (publicado hoy). Trexo ya había publicado un AI Engineer parecido (app-85, descartado el 24 nov por antigüedad).",
+ "notas": "2026-12-09: run diario. Aviso nuevo (publicado hoy). Trexo ya había publicado un AI Engineer parecido (app-85, descartado el 24 nov por antigüedad).\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Por aplicar).",
  "periodo": "año",
  "porQue": "Primer puesto de herramientas internas: diagnosticar cuellos de botella con los equipos y automatizarlos de punta a punta, como en Greenhouse (requisitos con H&S y RR. HH.) y la app de comidas de Horizon Place. Pipeline de IA en producción (Claw & Soul), integraciones con webhooks y APIs (Shopify, SRI), reportes (Idukay), Claude Code y Codex a diario. Encaja con el mismo relato de la aplicación a Tailscale (GTM tooling).",
  "prioridad": 1,
@@ -104,5 +107,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Mississauga, ON (3 días en oficina)",
- "updatedAt": "2026-12-09T14:50:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

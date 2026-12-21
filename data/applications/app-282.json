@@ -60,13 +60,16 @@
  "cvAdaptada": "No",
  "empresa": "Centraprise (cliente no revelado)",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4499011068",
  "linkedinId": "4499011068",
  "modalidad": "",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 282,
- "notas": "2026-12-09: run diario.",
+ "notas": "2026-12-09: run diario.\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Evaluar).",
  "porQue": "Apps full stack en TypeScript/Node/React sobre una plataforma agéntica; colas y eventos (BullMQ, pg-boss, outbox), tiempo real con Socket.IO, servidor MCP de ClawPuzzle.",
  "prioridad": 1,
  "proximoPaso": "Escribir a Mandeep Vohra: modalidad, duración, tarifa y si LangGraph es excluyente.",
@@ -91,5 +94,5 @@
  ],
  "tipo": "Contrato",
  "ubicacion": "Toronto, ON (modalidad no indicada)",
- "updatedAt": "2026-12-09T14:50:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

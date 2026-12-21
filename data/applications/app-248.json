@@ -65,13 +65,16 @@
  "cvAdaptada": "No",
  "empresa": "bolt",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4499442134",
  "linkedinId": "4499442134",
  "modalidad": "",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 248,
- "notas": "2026-12-08: run diario. Insurtech con 35+ mercados.",
+ "notas": "2026-12-08: run diario. Insurtech con 35+ mercados.\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Evaluar).",
  "porQue": "Integraciones con terceros (Shopify GraphQL, servicios del SRI con manejo de errores); PostgreSQL con migraciones y RLS; soporte de producción en Kruger; prompts y pipelines de IA en Claw & Soul; aceptan un lenguaje tipado equivalente a C#.",
  "prioridad": 2,
  "proximoPaso": "Preguntar la modalidad y el tipo de contrato; si es remoto, aplicar.",
@@ -95,5 +98,5 @@
  ],
  "tipo": "Contrato",
  "ubicacion": "Ontario, Canadá (modalidad no indicada)",
- "updatedAt": "2026-12-08T12:45:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

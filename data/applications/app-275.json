@@ -65,14 +65,17 @@
  "cvAdaptada": "No",
  "empresa": "IBM (Confluent)",
  "encaje": "Alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4490886152",
  "linkedinId": "4490886152",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 275,
- "notas": "2026-12-09: run diario. Equipo de Observability de Confluent (ahora parte de IBM).",
+ "notas": "2026-12-09: run diario. Equipo de Observability de Confluent (ahora parte de IBM).\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Evaluar).",
  "periodo": "año",
  "porQue": "Pide 1–2+ años y criterio de UX para herramientas internas: requisitos con usuarios no técnicos y piloto con ~30 usuarios (Greenhouse), soporte de producción con Datadog, Sentry y Kibana (Kruger), features de punta a punta.",
  "prioridad": 1,
@@ -92,5 +95,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Bedford, NS (modalidad no indicada)",
- "updatedAt": "2026-12-09T14:50:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

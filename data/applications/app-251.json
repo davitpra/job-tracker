@@ -45,14 +45,17 @@
  "cvAdaptada": "No",
  "empresa": "The University of British Columbia",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4499444201",
  "linkedinId": "4499444201",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 251,
- "notas": "2026-12-08: run diario.",
+ "notas": "2026-12-08: run diario.\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Evaluar).",
  "periodo": "mes",
  "porQue": "Encaja con la mudanza a BC: apps e integraciones con APIs, PostgreSQL/MySQL, auth e identidad, y desarrollo asistido por IA (Claude Code); Node.js y JavaScript entre los lenguajes aceptados.",
  "prioridad": 2,
@@ -80,5 +83,5 @@
  "techReq": [],
  "tipo": "Contrato",
  "ubicacion": "Vancouver, BC (modalidad no indicada)",
- "updatedAt": "2026-12-08T12:45:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }

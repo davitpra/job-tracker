@@ -40,13 +40,16 @@
  "cvAdaptada": "No",
  "empresa": "Crewlia",
  "encaje": "Muy alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4500279867",
  "linkedinId": "4500279867",
  "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Fuera del objetivo"
+ ],
  "n": 284,
- "notas": "2026-12-09: run diario. Otros avisos de Crewlia el mismo día con el mismo formato: Software Engineer, Product Engineering (4500278943), Senior Full-Stack Software Engineer contrato (4500282876) y Senior Fullstack Engineer contrato (4500291659).",
+ "notas": "2026-12-09: run diario. Otros avisos de Crewlia el mismo día con el mismo formato: Software Engineer, Product Engineering (4500278943), Senior Full-Stack Software Engineer contrato (4500282876) y Senior Fullstack Engineer contrato (4500291659).\n2026-12-21: descartada en la limpieza de Por aplicar y Evaluar (pedido de David; estaba en Evaluar).",
  "porQue": "Los requisitos son exactamente su stack: Node.js, React, Next.js, PostgreSQL, AWS, REST y CI/CD.",
  "prioridad": 1,
  "proximoPaso": "Buscar Crewlia en LinkedIn y en la web; si es real, aplicar por Easy Apply.",
@@ -67,5 +70,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto",
- "updatedAt": "2026-12-09T14:50:00Z"
+ "updatedAt": "2026-12-21T18:25:00Z"
 }
