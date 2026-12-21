@@ -1,0 +1,82 @@
+{
+ "anios": "No indica (Built In lo marca entry level)",
+ "brechas": "Soporte técnico 🟡: nunca tuviste el cargo; hay atención a clientes en Idukay (en español), soporte en inglés a los ~30 usuarios del piloto en Greenhouses y tickets en Jira. Publicada hace más de 2 semanas (se repostea desde jul 2025) → prioridad −1; preguntar por la rotación. Riesgo de sobrecalificación: puesto entry level; CV sin \"Senior\" y la carta explica por qué soporte.",
+ "clasif": {
+  "max": 12,
+  "pct": 92,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "publicada hace más de 2 semanas (reposteada)",
+     "v": -1
+    }
+   ],
+   "base": 1,
+   "final": 2
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "Sin el cargo; atención a clientes en Idukay (en español), soporte en inglés a ~30 usuarios del piloto en Greenhouses, soporte de despliegue en Kruger, tickets en Jira",
+    "n": 1,
+    "r": "Experiencia en soporte técnico en empresa de software"
+   },
+   {
+    "e": "Requisitos con H&S y RR. HH.; presentó la solución a la dirección (Horizon Place)",
+    "n": 2,
+    "r": "Inglés fluido y buena comunicación escrita y oral"
+   },
+   {
+    "e": "Desarrollador único de varios sistemas, del usuario a producción",
+    "n": 2,
+    "r": "Proactivo, dueño del problema de punta a punta, detallista"
+   },
+   {
+    "e": "HTML5, CSS, Sass, JavaScript; jQuery confirmado por David el 2026-12-21",
+    "n": 2,
+    "r": "HTML, CSS, JavaScript/jQuery"
+   },
+   {
+    "e": "Temas en Liquid para clientes freelance, incluidos conflictos entre temas y apps (confirmado por David el 2026-12-21)",
+    "n": 2,
+    "r": "Liquid"
+   },
+   {
+    "e": "Startups y dominios variados (logística, educación, salud ocupacional, e-commerce)",
+    "n": 2,
+    "r": "Adaptabilidad en entorno de ritmo rápido"
+   }
+  ],
+  "rubrica": "2026-12-17"
+ },
+ "contacto": "",
+ "createdAt": "2026-12-21T15:30:00Z",
+ "cvAdaptada": "Sí",
+ "empresa": "Hextom",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "Web de la empresa (SmartRecruiters)",
+ "link": "https://jobs.smartrecruiters.com/hextominc/743999757801539-technical-support-engineer",
+ "modalidad": "Remoto",
+ "n": 331,
+ "notas": "2026-12-21: agregada a pedido de David. Hextom (North York) hace apps de Shopify (70.000+ usuarios, partner de Shopify). El aviso se repite: y-axis lo tenía publicado el 1 jul 2025, copia de SmartRecruiters del 4 oct 2026 y Built In lo muestra como reciente; lo marca entry level. La descripción lo presenta como puerta de entrada al desarrollo front-end. En el estudio de roles alternativos (12 dic), Technical Support Engineer sacó 2,93.\n2026-12-21: CV adaptado listo (1 página, título Technical Support Engineer | Shopify & Front-End Developer, ATS 10/10 = 100%). Se agregaron jQuery, temas en Liquid para clientes freelance, conflictos entre temas y apps, reporte de bugs y soporte en inglés a los usuarios del piloto de Greenhouses (confirmados por David). Con eso el encaje sube a 92 % (Muy alto). Materiales en job-tracker/aplicaciones/app-331_hextom/.\n2026-12-21: cover letter lista (plantilla Word, li-human PASS 85).",
+ "perfilSugerido": "Shopify + IA",
+ "plataforma": "SmartRecruiters",
+ "porQue": "Shopify como núcleo y como deseable: temas en Liquid para clientes freelance, con conflictos entre temas y apps (justo lo que pide el rol), más Claw & Soul y ClawPuzzle con Shopify headless (GraphQL, metaobjects, metafields). Llevas problemas de punta a punta, das soporte a usuarios y reportas bugs. HTML, CSS, JavaScript y jQuery. Encaja con la decisión del 19 dic de buscar soporte o implementación, sin salir del ecosistema Shopify.",
+ "prioridad": 2,
+ "proximoPaso": "Aplicar en SmartRecruiters con el CV y la cover letter adaptados. Después: buscar a alguien de soporte o al fundador de Hextom en LinkedIn y escribirle.",
+ "publicada": "",
+ "puesto": "Technical Support Engineer",
+ "salario": "No indicado (\"competitive compensation\"). JobLeads lo lista en CAD 55.000–75.000, sin confirmar",
+ "solicitantes": "",
+ "stack": "Soporte técnico de apps de Shopify (tickets y usuarios), troubleshooting de conflictos con temas y otras apps, HTML, CSS, JavaScript/jQuery, Liquid, reporte y documentación de bugs; deseable: modificación de temas de Shopify",
+ "techReq": [
+  "Soporte técnico",
+  "Shopify",
+  "Liquid",
+  "JavaScript"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "North York, ON (opción remota)",
+ "updatedAt": "2026-12-21T15:55:00Z"
+}
