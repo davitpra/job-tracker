@@ -1,0 +1,29 @@
+{
+ "anios": "3+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "EA SPORTS",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4458013595",
+ "linkedinId": "4458013595",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otro stack como núcleo"
+ ],
+ "n": 384,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Híbrido en Vancouver; C++.",
+ "publicada": "2026-12-20",
+ "puesto": "Online Software Engineer - EA SPORTS™ NHL",
+ "salario": "",
+ "solicitantes": "117",
+ "techDes": [],
+ "techReq": [
+  "C++"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Vancouver, British Columbia, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

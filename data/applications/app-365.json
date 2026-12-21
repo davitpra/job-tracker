@@ -1,0 +1,31 @@
+{
+ "anios": "5+",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "BURGEON IT SERVICES",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4502896544",
+ "linkedinId": "4502896544",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Senior o 5+ años",
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 365,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Saskatoon; 5+ años de application support con .NET.",
+ "publicada": "2026-12-21",
+ "puesto": "Application Support Engineer with COTS & .NET Applications",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [
+  "SQL"
+ ],
+ "techReq": [
+  "C# / .NET"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Saskatoon, Saskatchewan, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

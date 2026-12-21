@@ -1,0 +1,38 @@
+{
+ "anios": "4+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Superhuman",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4494285912",
+ "linkedinId": "4494285912",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "200+ solicitantes",
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 388,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). 200+ solicitantes; backend en Java, 4+ años. Híbrido en Toronto.",
+ "periodo": "año",
+ "publicada": "2026-12-21",
+ "puesto": "Software Engineer, Backend - GPTZero (Toronto)",
+ "salMax": 226800,
+ "salMin": 128000,
+ "salario": "CA$128,000.00/yr - CA$226,800.00/yr",
+ "solicitantes": "200",
+ "techDes": [],
+ "techReq": [
+  "Java",
+  "TypeScript",
+  "Node.js",
+  "React",
+  "AWS",
+  "SQL"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

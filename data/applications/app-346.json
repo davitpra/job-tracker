@@ -1,0 +1,35 @@
+{
+ "anios": "5+",
+ "busqueda": "qa",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Dawn InfoTek",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4504025087",
+ "linkedinId": "4504025087",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 346,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). 5+ años de QA; híbrido 3 días en Toronto.",
+ "publicada": "2026-12-21",
+ "puesto": "QA Automation Engineer – Vulnerability Remediation",
+ "salario": "",
+ "solicitantes": "31",
+ "techDes": [
+  "Python",
+  "Azure"
+ ],
+ "techReq": [
+  "JavaScript",
+  "Java",
+  "REST APIs",
+  "CI/CD",
+  "Selenium"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

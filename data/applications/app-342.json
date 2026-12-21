@@ -1,0 +1,30 @@
+{
+ "anios": "8+",
+ "busqueda": "qa",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Virtusa",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4502834995",
+ "linkedinId": "4502834995",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 342,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Lead; 8+ años de TI. También publicado en Montreal.",
+ "publicada": "2026-12-21",
+ "puesto": "Lead Software Engineer",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "SQL",
+  "AWS",
+  "Terraform",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

@@ -1,0 +1,104 @@
+{
+ "anios": "2+ con D365 F&O o ERP similar",
+ "brechas": "Modalidad no indicada (Mississauga): preguntar al reclutador. 2+ años con Dynamics 365 F&O o un ERP similar ❌. Soporte a usuarios finales en un ERP 🟡. Puesto temporal por agencia (Robert Half).",
+ "busqueda": "soporte",
+ "clasif": {
+  "filtro": "Dudoso: Mississauga sin modalidad",
+  "max": 16,
+  "pct": 69,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "soporte técnico",
+     "v": 1
+    },
+    {
+     "t": "publicada hoy, menos de 50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "contrato (temporal, agencia)",
+     "v": 1
+    }
+   ],
+   "base": 2,
+   "final": 1
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "No",
+    "n": 0,
+    "r": "2+ años con D365 F&O, Dynamics AX o ERP similar"
+   },
+   {
+    "e": "Soporte a clientes en Idukay y al piloto de Greenhouses, sin el cargo",
+    "n": 1,
+    "r": "Experiencia en application, ERP o IT support"
+   },
+   {
+    "e": "Desarrollador único en producción",
+    "n": 2,
+    "r": "Troubleshooting de workflows y problemas de usuarios"
+   },
+   {
+    "e": "Jira",
+    "n": 2,
+    "r": "Ticketing (ServiceNow, Jira, Zendesk…)"
+   },
+   {
+    "e": "Piloto de Greenhouses",
+    "n": 1,
+    "r": "Soporte a usuarios e incidentes hasta la resolución"
+   },
+   {
+    "e": "Control de acceso por roles en Greenhouses",
+    "n": 1,
+    "r": "Accesos, roles de seguridad y permisos"
+   },
+   {
+    "e": "Atención a clientes en Idukay",
+    "n": 2,
+    "r": "Comunicación y servicio al cliente"
+   },
+   {
+    "e": "2+ años como independiente",
+    "n": 2,
+    "r": "Trabajo independiente con varias prioridades"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Robert Half",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4504025511",
+ "linkedinId": "4504025511",
+ "modalidad": "No indica (Mississauga)",
+ "n": 372,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Level 2 de Dynamics 365 F&O para un cliente de Robert Half. Ajuste de prioridad limitado a ±2 (+3 calculado).",
+ "perfilSugerido": "Soporte técnico",
+ "porQue": "Troubleshooting y resolución de incidentes como desarrollador único en producción. Tickets en Jira. Roles y permisos: auditoría y control de acceso en Greenhouses.",
+ "prioridad": 1,
+ "proximoPaso": "",
+ "publicada": "2026-12-21",
+ "puesto": "Application Support Analyst (Dynamics 365 F&O)",
+ "salario": "",
+ "solicitantes": "28",
+ "techDes": [
+  "SQL"
+ ],
+ "techReq": [
+  "Jira",
+  "Dynamics 365",
+  "ServiceNow",
+  "Zendesk"
+ ],
+ "tipo": "Temporal",
+ "ubicacion": "Mississauga, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

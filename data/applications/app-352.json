@@ -1,0 +1,34 @@
+{
+ "anios": "5+",
+ "busqueda": "qa",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Genesys",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4476842941",
+ "linkedinId": "4476842941",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 352,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Senior; 5+ años.",
+ "publicada": "2026-12-21",
+ "puesto": "Senior Software Engineer",
+ "salario": "",
+ "solicitantes": "189",
+ "techDes": [
+  "AWS",
+  "IA / LLM"
+ ],
+ "techReq": [
+  "Python",
+  "Java",
+  "REST APIs",
+  "Microservicios",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

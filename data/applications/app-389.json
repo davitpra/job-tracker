@@ -1,0 +1,36 @@
+{
+ "busqueda": "backend",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "TechDoQuest",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4502899513",
+ "linkedinId": "4502899513",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 389,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Java 17 y Spring Boot como núcleo. Híbrido 3 días en Toronto.",
+ "publicada": "2026-12-21",
+ "puesto": "Unified Engineer",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "Python",
+  "Java",
+  "SQL",
+  "GraphQL",
+  "REST APIs",
+  "CI/CD",
+  "IA / LLM",
+  "Playwright",
+  "Postman",
+  "Spring Boot"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

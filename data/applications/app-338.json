@@ -1,0 +1,88 @@
+{
+ "anios": "3+ con ERP",
+ "brechas": "3+ años con ERP o administración funcional ❌. Contabilidad funcional (libro mayor, cuentas por pagar, intercompañía) ❌. Implementaciones de sistemas 🟡. Agencia (Kassen Recruitment): no hay web de la empresa. 163 solicitantes.",
+ "busqueda": "implementation",
+ "clasif": {
+  "max": 18,
+  "pct": 61,
+  "prioridad": {
+   "ajustes": [],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "Diploma de Fanshawe más experiencia",
+    "n": 2,
+    "r": "Título o experiencia práctica equivalente"
+   },
+   {
+    "e": "No",
+    "n": 0,
+    "r": "3+ años con ERP, administración funcional o implementaciones"
+   },
+   {
+    "e": "Implementó sus propios sistemas; no como ERP de terceros",
+    "n": 1,
+    "r": "Apoyo a implementaciones o troubleshooting complejo"
+   },
+   {
+    "e": "Solo facturación y cobros",
+    "n": 0,
+    "r": "Conocimiento funcional de sistemas financieros (GL, AP, banca)"
+   },
+   {
+    "e": "No",
+    "n": 0,
+    "r": "Principios contables detrás de la configuración"
+   },
+   {
+    "e": "Specs y ADRs; H&S y RR. HH.",
+    "n": 2,
+    "r": "Levantar requisitos y traducirlos a soluciones"
+   },
+   {
+    "e": "Varios proyectos como independiente",
+    "n": 2,
+    "r": "Coordinar varias iniciativas a la vez"
+   },
+   {
+    "e": "Horizon Place, Greenhouses",
+    "n": 2,
+    "r": "Comunicación con usuarios no técnicos y dirección"
+   },
+   {
+    "e": "Desarrollador único de punta a punta",
+    "n": 2,
+    "r": "Proactivo y dueño del problema"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Kassen Recruitment",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4496087888",
+ "linkedinId": "4496087888",
+ "modalidad": "Remoto",
+ "n": 338,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Finance Systems Specialist, 100 % remoto, para un grupo de varias empresas (cliente no revelado).",
+ "perfilSugerido": "Implementación",
+ "porQue": "Levantar requisitos y traducirlos a especificaciones (specs antes del código, 12 ADRs en Greenhouses). Facturación electrónica con el SRI en Idukay y cobros y conciliación en Kruger. Coordina proyectos solo, de los requisitos a producción.",
+ "prioridad": 2,
+ "proximoPaso": "",
+ "publicada": "2026-12-21",
+ "puesto": "Finance Systems Specialist",
+ "salario": "",
+ "solicitantes": "163",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Mississauga, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

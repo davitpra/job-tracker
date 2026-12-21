@@ -1,0 +1,30 @@
+{
+ "anios": "5+",
+ "busqueda": "implementation",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "TechDoQuest",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4503103990",
+ "linkedinId": "4503103990",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 340,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Senior; 5+ años de Salesforce Public Sector.",
+ "publicada": "2026-12-21",
+ "puesto": "Solutions Designer CRM Senior",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [
+  "Azure"
+ ],
+ "techReq": [
+  "Salesforce"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

@@ -1,0 +1,25 @@
+{
+ "busqueda": "implementation",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Harris Global Business Services (GBS)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4503107742",
+ "linkedinId": "4503107742",
+ "motivoDescarte": [
+  "Francés",
+  "Híbrido o presencial"
+ ],
+ "n": 337,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Formador de software en Quebec, en francés.",
+ "publicada": "2026-12-21",
+ "puesto": "Formateur logiciel (conseiller en implantation)",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Quebec, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

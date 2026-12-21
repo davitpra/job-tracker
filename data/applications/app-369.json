@@ -1,0 +1,29 @@
+{
+ "anios": "5+",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Pantheon",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4477728885",
+ "linkedinId": "4477728885",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial"
+ ],
+ "n": 369,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Senior; 5+ años; híbrido en Vancouver.",
+ "publicada": "2026-12-21",
+ "puesto": "Senior IT Support Engineer",
+ "salario": "",
+ "solicitantes": "188",
+ "techDes": [
+  "Python"
+ ],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Vancouver, British Columbia, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

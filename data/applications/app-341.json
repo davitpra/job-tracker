@@ -1,0 +1,37 @@
+{
+ "anios": "Senior",
+ "busqueda": "qa",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Leading Real Estate Co",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4503107005",
+ "linkedinId": "4503107005",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 341,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Pide experiencia de nivel Senior en QA, idealmente como líder técnico (Azure DevOps, JMeter/Locust). Playwright y TypeScript solo deseables. CA$85–110K.",
+ "periodo": "año",
+ "publicada": "2026-12-21",
+ "puesto": "Quality Assurance Automation Engineer",
+ "salMax": 110000,
+ "salMin": 85000,
+ "salario": "CA$85,000.00/yr - CA$110,000.00/yr",
+ "solicitantes": "36",
+ "techDes": [
+  "TypeScript",
+  "IA / LLM",
+  "Playwright"
+ ],
+ "techReq": [
+  "Azure",
+  "CI/CD",
+  "JMeter"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

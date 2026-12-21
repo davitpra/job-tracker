@@ -1,0 +1,26 @@
+{
+ "busqueda": "qa",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Nutanix",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4504836728",
+ "linkedinId": "4504836728",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "n": 348,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Vancouver, sin opción remota.",
+ "publicada": "2026-12-21",
+ "puesto": "Member of Technical Staff 2 QA LCM Framework",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "Python"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Vancouver, British Columbia, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

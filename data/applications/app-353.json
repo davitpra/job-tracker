@@ -1,0 +1,37 @@
+{
+ "busqueda": "qa",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Familiprix",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498612081",
+ "linkedinId": "4498612081",
+ "motivoDescarte": [
+  "Francés",
+  "Híbrido o presencial"
+ ],
+ "n": 353,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). QA en Quebec, en francés.",
+ "publicada": "2026-12-21",
+ "puesto": "Analyste assurance qualité - logiciel Priorx",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [
+  "Azure",
+  "Docker",
+  "Kubernetes",
+  "Postman",
+  "Jira"
+ ],
+ "techReq": [
+  "C# / .NET",
+  "React",
+  "Microservicios",
+  "CI/CD",
+  "Playwright"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Québec, Quebec, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

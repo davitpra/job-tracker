@@ -1,0 +1,31 @@
+{
+ "busqueda": "backend",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "ALDO Group",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4487392948",
+ "linkedinId": "4487392948",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial"
+ ],
+ "n": 379,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Desarrollador principal en Montreal.",
+ "publicada": "2026-12-21",
+ "puesto": "Développeur principal Full-Stack",
+ "salario": "",
+ "solicitantes": "81",
+ "techDes": [
+  "TypeScript",
+  "React",
+  "Node.js",
+  "AWS",
+  "Shopify"
+ ],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

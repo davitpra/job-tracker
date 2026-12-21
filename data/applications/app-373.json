@@ -1,0 +1,26 @@
+{
+ "anios": "5",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Ignition",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4504059144",
+ "linkedinId": "4504059144",
+ "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 373,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Remoto, pero exige 5 años de soporte IT en Mac.",
+ "publicada": "2026-12-21",
+ "puesto": "Mac MSP Help Desk Support Guru (work from home)",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

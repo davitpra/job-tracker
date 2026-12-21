@@ -1,0 +1,36 @@
+{
+ "anios": "4+",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Sentry",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4427126179",
+ "linkedinId": "4427126179",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "200+ solicitantes"
+ ],
+ "n": 377,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). 200+ solicitantes y encaje Medio: pide 4+ años y un perfil veterano (líder de Agentic Ops). CA$100–125K.",
+ "periodo": "año",
+ "publicada": "2026-12-21",
+ "puesto": "Technical Support Engineer",
+ "salMax": 125000,
+ "salMin": 100000,
+ "salario": "CA$100.000–125.000/año (según la descripción)",
+ "solicitantes": "200",
+ "techDes": [],
+ "techReq": [
+  "JavaScript",
+  "Python",
+  "Java",
+  "Ruby / Rails",
+  "Microservicios",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

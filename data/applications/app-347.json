@@ -1,0 +1,27 @@
+{
+ "busqueda": "qa",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Epsilon Solutions Ltd.",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4504826654",
+ "linkedinId": "4504826654",
+ "motivoDescarte": [
+  "Otra brecha técnica"
+ ],
+ "n": 347,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Exige experiencia fuerte en Temenos T24 (core bancario).",
+ "publicada": "2026-12-21",
+ "puesto": "T24 Migration Test Analyst",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "SQL",
+  "Jira"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

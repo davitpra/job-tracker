@@ -1,0 +1,28 @@
+{
+ "busqueda": "soporte",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Wepoint",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4504052030",
+ "linkedinId": "4504052030",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Francés",
+  "Híbrido o presencial"
+ ],
+ "n": 371,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Montreal, en francés.",
+ "publicada": "2026-12-21",
+ "puesto": "Analyste en soutien applicatif de production (APS)",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [
+  "SQL"
+ ],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

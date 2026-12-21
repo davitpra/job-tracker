@@ -1,0 +1,78 @@
+{
+ "anios": "4+",
+ "brechas": "Rol de arquitectura de tecnología operativa (OT), fuera de los cuatro roles objetivo: los requisitos obligatorios son genéricos y dan 80 %, pero en la práctica piden infraestructura, redes, SCADA y ciberseguridad OT (deseables). 4+ años → 🟡 (3,8 en empresa). Cierra el 25 dic.",
+ "busqueda": "london-soporte",
+ "clasif": {
+  "filtro": "Dudoso: rol de arquitectura OT, no es uno de los cuatro roles objetivo",
+  "max": 10,
+  "pct": 80,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "en London ON",
+     "v": 1
+    },
+    {
+     "t": "publicada hoy, menos de 50 solicitantes",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 8,
+  "requisitos": [
+   {
+    "e": "~3,8 años en empresa, en aplicaciones",
+    "n": 1,
+    "r": "4+ años de TI u OT diseñando o implementando infraestructura, aplicaciones, redes o SCADA"
+   },
+   {
+    "e": "Solo equipos de aplicaciones",
+    "n": 1,
+    "r": "Trabajo con equipos de infraestructura, redes, ciberseguridad y aplicaciones"
+   },
+   {
+    "e": "Specs, ADRs y diagramas",
+    "n": 2,
+    "r": "Análisis, documentación técnica y diseño de soluciones"
+   },
+   {
+    "e": "Horizon Place, Greenhouses",
+    "n": 2,
+    "r": "Comunicar conceptos técnicos a públicos técnicos y no técnicos"
+   },
+   {
+    "e": "Delphi, Kruger",
+    "n": 2,
+    "r": "Colaborar entre equipos técnicos y de negocio"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Enbridge",
+ "encaje": "Alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4503107523",
+ "linkedinId": "4503107523",
+ "modalidad": "Híbrido (FlexWork, London)",
+ "n": 335,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Advisor TIS OT Resiliency (Enbridge Gas), London ON.",
+ "perfilSugerido": "Implementación",
+ "porQue": "Diseño de soluciones y documentación técnica: specs, 12 ADRs, diagramas y flujos de datos en Greenhouses. Comunica conceptos técnicos a la dirección y a usuarios no técnicos. Trabajo con varios equipos (Scrum distribuido en Delphi).",
+ "prioridad": 1,
+ "proximoPaso": "",
+ "publicada": "2026-12-21",
+ "puesto": "Operational Technology System Architecture",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "London, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

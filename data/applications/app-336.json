@@ -1,0 +1,30 @@
+{
+ "anios": "8–10+",
+ "busqueda": "implementation",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "KGHM International",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4473775806",
+ "linkedinId": "4473775806",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 336,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Senior; 8–10+ años de JD Edwards.",
+ "publicada": "2026-12-21",
+ "puesto": "Senior JD Edwards ERP & Enterprise Solutions Specialist (Functional + Technical Lead)",
+ "salario": "",
+ "solicitantes": "46",
+ "techDes": [],
+ "techReq": [
+  "SQL",
+  "Kafka / colas"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Vaughan, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

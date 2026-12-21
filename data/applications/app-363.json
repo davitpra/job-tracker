@@ -1,0 +1,26 @@
+{
+ "busqueda": "implementation",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Kainos",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4480517495",
+ "linkedinId": "4480517495",
+ "motivoDescarte": [
+  "Otra brecha técnica"
+ ],
+ "n": 363,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Exige certificación de Workday HCM. Publicado en tres provincias (4480516595, 4480527202).",
+ "publicada": "2026-12-21",
+ "puesto": "Workday EDM Forward Deployed Engineer (HCM Consultant)",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "Workday"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

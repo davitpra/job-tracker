@@ -1,0 +1,89 @@
+{
+ "anios": "No indica",
+ "brechas": "Implementaciones en manufactura ❌ y conocimiento de procesos de planta ❌ (es el núcleo). Interfaces con máquinas, OPC UA, PLC ❌. Windows Server 🟡. Hasta 60 % de viajes por Norteamérica y fuera de horario. Encaje Bajo: probablemente no vale la pena salvo que te interese el rol.",
+ "busqueda": "implementation",
+ "clasif": {
+  "max": 12,
+  "pct": 33,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    },
+    {
+     "t": "publicada hoy, menos de 50 solicitantes",
+     "v": 1
+    }
+   ],
+   "base": 3,
+   "final": 1
+  },
+  "pts": 4,
+  "requisitos": [
+   {
+    "e": "No",
+    "n": 0,
+    "r": "Implementar software o automatización en manufactura compleja"
+   },
+   {
+    "e": "No",
+    "n": 0,
+    "r": "Conocer flujos de producción y de materiales"
+   },
+   {
+    "e": "Requisitos con usuarios; equipos distribuidos en Delphi",
+    "n": 2,
+    "r": "Relación con clientes y equipos técnicos"
+   },
+   {
+    "e": "No",
+    "n": 0,
+    "r": "Configurar ERP, MES o planificación; protocolos con máquinas"
+   },
+   {
+    "e": "PostgreSQL; Windows Server no",
+    "n": 1,
+    "r": "SQL y Windows Server"
+   },
+   {
+    "e": "Debugging de producción, no en sitio",
+    "n": 1,
+    "r": "Diagnosticar errores en sitio o por acceso remoto"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "A+W Software North America",
+ "encaje": "Bajo",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4504823798",
+ "linkedinId": "4504823798",
+ "modalidad": "Remoto (hasta 60 % de viajes)",
+ "moneda": "CAD",
+ "n": 364,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). A+W Software (Constellation). CA$110–120K más bono.",
+ "perfilSugerido": "Implementación",
+ "periodo": "año",
+ "porQue": "Troubleshooting de aplicaciones de punta a punta. SQL (PostgreSQL). Capacitación de usuarios y documentación.",
+ "prioridad": 1,
+ "proximoPaso": "",
+ "publicada": "2026-12-21",
+ "puesto": "Smart Factory Implementation Specialist",
+ "salMax": 120000,
+ "salMin": 110000,
+ "salario": "CA$110.000–120.000/año más bono (según la descripción)",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "SQL",
+  "Windows Server"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

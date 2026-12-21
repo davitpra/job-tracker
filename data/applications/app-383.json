@@ -1,0 +1,37 @@
+{
+ "busqueda": "backend",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Artefact",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4454853080",
+ "linkedinId": "4454853080",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "n": 383,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Montreal.",
+ "publicada": "2026-12-21",
+ "puesto": "AI Applied Engineer",
+ "salario": "",
+ "solicitantes": "151",
+ "techDes": [
+  "Terraform",
+  "Machine learning"
+ ],
+ "techReq": [
+  "TypeScript",
+  "JavaScript",
+  "Python",
+  "React",
+  "AWS",
+  "GCP",
+  "Azure",
+  "CI/CD",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

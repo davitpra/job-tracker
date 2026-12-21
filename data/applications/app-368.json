@@ -1,0 +1,92 @@
+{
+ "anios": "1–2",
+ "brechas": "Dominio cuantitativo como núcleo: Máster o título en finanzas, matemáticas o economía ❌; análisis de riesgo y construcción de carteras ❌. Python o R 🟡 (básico). Activos multiclase (deseable) ❌. Sin el título de Ingeniería Civil en el CV, la base matemática no se puede mostrar.",
+ "busqueda": "soporte",
+ "clasif": {
+  "max": 12,
+  "pct": 67,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "soporte técnico",
+     "v": 1
+    },
+    {
+     "t": "salario 50K+",
+     "v": 1
+    },
+    {
+     "t": "publicada hoy, 40 solicitantes",
+     "v": 1
+    }
+   ],
+   "base": 2,
+   "final": 1
+  },
+  "pts": 8,
+  "requisitos": [
+   {
+    "e": "Diploma de Fanshawe; no es del área",
+    "n": 0,
+    "r": "Título en finanzas, finanzas cuantitativas, economía o matemáticas"
+   },
+   {
+    "e": "Sin evidencia en el CV",
+    "n": 0,
+    "r": "Base de matemáticas y estadística (riesgo, carteras)"
+   },
+   {
+    "e": "Desarrollador full-stack; Python básico",
+    "n": 2,
+    "r": "Exposición al código (R o Python; Java es un plus)"
+   },
+   {
+    "e": "Requisitos con H&S y RR. HH.; presentó a la dirección en Horizon Place",
+    "n": 2,
+    "r": "Comunicar ideas complejas por escrito y en conversación"
+   },
+   {
+    "e": "Desarrollador único en producción",
+    "n": 2,
+    "r": "Resolver problemas de raíz para el cliente"
+   },
+   {
+    "e": "Soporte al piloto de Greenhouses; capacitación de usuarios",
+    "n": 2,
+    "r": "Ganas de compartir conocimiento y ayudar al cliente"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "SimCorp",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4504549768",
+ "linkedinId": "4504549768",
+ "modalidad": "Híbrido (2 días en Toronto)",
+ "moneda": "CAD",
+ "n": 368,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Soporte global a clientes de Axioma (analítica de riesgo y carteras). Hasta CA$91.380 en Toronto. SimCorp suma al CV. Ajuste de prioridad limitado a ±2 (+3 calculado).",
+ "perfilSugerido": "Soporte técnico",
+ "periodo": "año",
+ "porQue": "Abiertos a candidatos con 1–2 años y algo de código: TypeScript y JavaScript de sobra, Python básico. Explicar ideas complejas a usuarios no técnicos (requisitos con H&S y RR. HH.). Resolver problemas de raíz como desarrollador único.",
+ "prioridad": 1,
+ "proximoPaso": "",
+ "publicada": "2026-12-21",
+ "puesto": "Fintech Client Consultant",
+ "salMax": 91380,
+ "salario": "Hasta CA$91.380/año en Toronto (según la descripción)",
+ "solicitantes": "40",
+ "techDes": [
+  "Python",
+  "Java"
+ ],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

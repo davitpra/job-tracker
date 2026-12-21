@@ -1,0 +1,89 @@
+{
+ "anios": "3+",
+ "brechas": "Modalidad no indicada y visitas presenciales a empresas del grupo: preguntar. 3+ años administrando aplicaciones de negocio en un ERP o MSP ❌. Dayforce, Sage o Business Central ❌. Procesos de negocio (finanzas, RR. HH., compras) 🟡. El salario publicado (CA$90–100 \"al año\") parece un error: probablemente 90–100K.",
+ "busqueda": "soporte",
+ "clasif": {
+  "filtro": "Dudoso: Markham sin modalidad; visitas presenciales",
+  "max": 12,
+  "pct": 58,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "soporte técnico",
+     "v": 1
+    },
+    {
+     "t": "salario 50K+ (si son 90–100K)",
+     "v": 1
+    }
+   ],
+   "base": 2,
+   "final": 1
+  },
+  "pts": 7,
+  "requisitos": [
+   {
+    "e": "No",
+    "n": 0,
+    "r": "3+ años administrando aplicaciones de negocio en ERP o MSP"
+   },
+   {
+    "e": "No",
+    "n": 0,
+    "r": "Experiencia con dos de: Dayforce, Sage, Business Central o similar"
+   },
+   {
+    "e": "Facturación (Idukay), RR. HH. y H&S (Greenhouses)",
+    "n": 1,
+    "r": "Procesos de negocio: finanzas, RR. HH., compras, gastos"
+   },
+   {
+    "e": "12 ADRs y documentación de arquitectura",
+    "n": 2,
+    "r": "Documentar flujos de negocio y de integración"
+   },
+   {
+    "e": "Requisitos con H&S y RR. HH.",
+    "n": 2,
+    "r": "Comunicación con usuarios finales"
+   },
+   {
+    "e": "Clientes freelance en paralelo",
+    "n": 2,
+    "r": "Varios clientes y prioridades a la vez"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "White Owl Family Office Group",
+ "encaje": "Medio",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4495830129",
+ "linkedinId": "4495830129",
+ "modalidad": "No indica (Markham, con visitas a clientes)",
+ "moneda": "CAD",
+ "n": 370,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). ERP Specialist / Application Support del MSP interno del grupo White Owl.",
+ "perfilSugerido": "Soporte técnico",
+ "periodo": "año",
+ "porQue": "Documentación de flujos de trabajo e integraciones (ADRs, diagramas de datos). Explica cambios técnicos en lenguaje de negocio (H&S, RR. HH.). Varios clientes a la vez como independiente.",
+ "prioridad": 1,
+ "proximoPaso": "",
+ "publicada": "2026-12-21",
+ "puesto": "Enterprise Resources Planning Specialist/Application Support Specialist",
+ "salMax": 100000,
+ "salMin": 90000,
+ "salario": "CA$90.00/yr - CA$100.00/yr",
+ "solicitantes": "97",
+ "techDes": [
+  "Dynamics 365"
+ ],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Markham, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

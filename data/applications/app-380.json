@@ -1,0 +1,30 @@
+{
+ "busqueda": "backend",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Thomson Reuters",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4503643377",
+ "linkedinId": "4503643377",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 380,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Lead.",
+ "publicada": "2026-12-21",
+ "puesto": "Lead Software Engineer – Applied AI- (FDE)",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "TypeScript",
+  "Python",
+  "React",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}

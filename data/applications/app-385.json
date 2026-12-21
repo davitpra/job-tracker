@@ -1,0 +1,39 @@
+{
+ "busqueda": "backend",
+ "createdAt": "2026-12-21T18:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Hays",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4504852424",
+ "linkedinId": "4504852424",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Otra brecha técnica"
+ ],
+ "n": 385,
+ "notas": "2026-12-21: run diario (Apify LyBZiyp3R6NP1ioCv, objetivo nuevo). Exige IBM Verify/CIAM, experiencia en contact centers y habilitación de seguridad del gobierno.",
+ "periodo": "hora",
+ "publicada": "2026-12-21",
+ "puesto": "Full Stack Application Developer (IBM Verify / CIAM)",
+ "salMax": 95,
+ "salMin": 90,
+ "salario": "CA$90.00/hr - CA$95.00/hr",
+ "solicitantes": "25",
+ "techDes": [
+  "Microservicios"
+ ],
+ "techReq": [
+  "JavaScript",
+  "Python",
+  "Java",
+  "PHP",
+  "HTML / CSS",
+  "Node.js",
+  "REST APIs"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Canada",
+ "updatedAt": "2026-12-21T18:50:00Z"
+}
