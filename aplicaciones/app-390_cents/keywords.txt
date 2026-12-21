@@ -1,0 +1,26 @@
+# required
+technical support | Technical Support
+troubleshooting
+customer support
+diagnose | diagnosed
+installing | installation
+deployments | deployed
+connectivity
+mobile app | mobile apps
+setup | setting it up
+configuration | configuring
+ticketing | Jira
+CRM
+production support
+# preferred
+HubSpot
+field
+documentation
+Sentry
+# gaps
+hardware troubleshooting
+connected devices
+kiosks
+network-connected modules
+NFC
+laundry machines
