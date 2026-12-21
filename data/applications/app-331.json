@@ -59,12 +59,12 @@
  "link": "https://jobs.smartrecruiters.com/hextominc/743999757801539-technical-support-engineer",
  "modalidad": "Remoto",
  "n": 331,
- "notas": "2026-12-21: agregada a pedido de David. Hextom (North York) hace apps de Shopify (70.000+ usuarios, partner de Shopify). El aviso se repite: y-axis lo tenía publicado el 1 jul 2025, copia de SmartRecruiters del 4 oct 2026 y Built In lo muestra como reciente; lo marca entry level. La descripción lo presenta como puerta de entrada al desarrollo front-end. En el estudio de roles alternativos (12 dic), Technical Support Engineer sacó 2,93.\n2026-12-21: CV adaptado listo (1 página, título Technical Support Engineer | Shopify & Front-End Developer, ATS 10/10 = 100%). Se agregaron jQuery, temas en Liquid para clientes freelance, conflictos entre temas y apps, reporte de bugs y soporte en inglés a los usuarios del piloto de Greenhouses (confirmados por David). Con eso el encaje sube a 92 % (Muy alto). Materiales en job-tracker/aplicaciones/app-331_hextom/.\n2026-12-21: cover letter lista (plantilla Word, li-human PASS 85).",
+ "notas": "2026-12-21: agregada a pedido de David. Hextom (North York) hace apps de Shopify (70.000+ usuarios, partner de Shopify). El aviso se repite: y-axis lo tenía publicado el 1 jul 2025, copia de SmartRecruiters del 4 oct 2026 y Built In lo muestra como reciente; lo marca entry level. La descripción lo presenta como puerta de entrada al desarrollo front-end. En el estudio de roles alternativos (12 dic), Technical Support Engineer sacó 2,93.\n2026-12-21: CV adaptado listo (1 página, título Technical Support Engineer | Shopify & Front-End Developer, ATS 10/10 = 100%). Se agregaron jQuery, temas en Liquid para clientes freelance, conflictos entre temas y apps, reporte de bugs y soporte en inglés a los usuarios del piloto de Greenhouses (confirmados por David). Con eso el encaje sube a 92 % (Muy alto). Materiales en job-tracker/aplicaciones/app-331_hextom/.\n2026-12-21: cover letter lista (plantilla Word, li-human PASS 85).\n2026-12-21: al aplicar, SmartRecruiters dice que el formulario no está disponible por una actualización técnica y pide reintentar el 03/09/2024. La oferta sigue listada en la página de empleos de Hextom (2 puestos: este y Software Engineer). Hextom tiene unos 15 empleados (Built In).",
  "perfilSugerido": "Shopify + IA",
  "plataforma": "SmartRecruiters",
  "porQue": "Shopify como núcleo y como deseable: temas en Liquid para clientes freelance, con conflictos entre temas y apps (justo lo que pide el rol), más Claw & Soul y ClawPuzzle con Shopify headless (GraphQL, metaobjects, metafields). Llevas problemas de punta a punta, das soporte a usuarios y reportas bugs. HTML, CSS, JavaScript y jQuery. Encaja con la decisión del 19 dic de buscar soporte o implementación, sin salir del ecosistema Shopify.",
  "prioridad": 2,
- "proximoPaso": "Aplicar en SmartRecruiters con el CV y la cover letter adaptados. Después: buscar a alguien de soporte o al fundador de Hextom en LinkedIn y escribirle.",
+ "proximoPaso": "El formulario de SmartRecruiters no funciona (mensaje de \"technical update\" con fecha de 2024). Probar la aplicación general de Hextom en SmartRecruiters (Get in touch: https://careers.smartrecruiters.com/hextominc?oga=true) o escribir por LinkedIn a alguien de Hextom con el CV.",
  "publicada": "",
  "puesto": "Technical Support Engineer",
  "salario": "No indicado (\"competitive compensation\"). JobLeads lo lista en CAD 55.000–75.000, sin confirmar",
@@ -78,5 +78,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "North York, ON (opción remota)",
- "updatedAt": "2026-12-21T15:55:00Z"
+ "updatedAt": "2026-12-21T16:00:00Z"
 }
