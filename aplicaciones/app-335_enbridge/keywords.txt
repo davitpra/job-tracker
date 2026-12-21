@@ -1,0 +1,40 @@
+# required
+solution design | solution designs
+architecture diagrams
+data flows
+dependency maps
+interface documentation
+design decisions
+technical documentation
+infrastructure
+network
+security
+resiliency | resilient
+technology products
+vendor solutions
+supportability
+lifecycle
+integrations | integrated
+stakeholders
+non-technical
+requirements
+modernization | modernized
+applications
+# preferred
+diploma
+# gaps
+Operational Technology | OT
+SCADA
+Industrial Control Systems | ICS
+telemetry
+field automation
+industrial communications
+IEC 62443
+ISA-95
+ISA-99
+NIST Cybersecurity Framework
+Purdue Model
+critical infrastructure | energy | utility | oil & gas
+technology roadmaps
+technical debt
+cybersecurity
