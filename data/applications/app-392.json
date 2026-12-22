@@ -120,6 +120,14 @@
    ],
    "resumen": "1 página. Título Technical Support Specialist | Software Developer. Resumen y habilidades hacia atención al cliente, cuentas, licencias y suscripciones; app de salud y seguridad destacada. ATS 100% (17/17).",
    "subidoEl": "2026-12-22T14:31:00Z"
+  },
+  {
+   "archivo": "Cover Letter - David Prado - SiteDocs.pdf",
+   "assetId": "6b31f114a011941897bcc909e0ab1260",
+   "base": "Plantilla CoverLetter - David",
+   "cambios": [],
+   "resumen": "Cover letter, título David Prado – Technical Support Specialist. App de inspecciones de Greenhouses, por qué soporte, Idukay, caso del repartidor de Kruger; dice que no ha usado SiteDocs. li-human PASS 78.",
+   "subidoEl": "2026-12-22T14:32:41Z"
   }
  ],
  "empresa": "SiteDocs (vía Haystack)",
@@ -131,7 +139,7 @@
  "modalidad": "Remoto",
  "moneda": "CAD",
  "n": 392,
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El aviso original es de SiteDocs (GoCanvas, grupo Nemetschek), del 1 dic 2026.\n2026-12-22: David pasó el texto del aviso de SiteDocs. CV Support & QA adaptado (1 página; ATS 17/17). Materiales en job-tracker/aplicaciones/app-392_sitedocs/.\n2026-12-22: David confirmó: crear y actualizar cuentas, licencias y suscripciones, migrar datos de cuentas, escalar casos, registrar interacciones en CRM, pasar feedback al producto (no dijo en qué trabajo) y uso fluido de Windows.",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El aviso original es de SiteDocs (GoCanvas, grupo Nemetschek), del 1 dic 2026.\n2026-12-22: David pasó el texto del aviso de SiteDocs. CV Support & QA adaptado (1 página; ATS 17/17). Con cover letter (li-human PASS 78). Materiales en job-tracker/aplicaciones/app-392_sitedocs/.\n2026-12-22: David confirmó: crear y actualizar cuentas, licencias y suscripciones, migrar datos de cuentas, escalar casos, registrar interacciones en CRM, pasar feedback al producto (no dijo en qué trabajo) y uso fluido de Windows.",
  "perfilSugerido": "Soporte técnico",
  "periodo": "año",
  "porQue": "El producto es software de seguridad laboral y David construyó una app de inspecciones de salud y seguridad (Greenhouses, ~30 usuarios de piloto). Soporte de alto volumen a clientes B2B de un SaaS en Idukay, con HubSpot. Exige poder trabajar en Canadá sin patrocinio: lo cumple.",
@@ -149,5 +157,5 @@
  "techReq": [],
  "tipo": "Permanente",
  "ubicacion": "Abbotsford BC, remoto en Canadá",
- "updatedAt": "2026-12-22T14:31:31Z"
+ "updatedAt": "2026-12-22T14:32:41Z"
 }
