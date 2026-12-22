@@ -188,12 +188,12 @@
   "modalidad": "Remoto",
   "moneda": "CAD",
   "n": 394,
-  "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). EverCommerce (EverPro, producto Joist).\n2026-12-22: CV Support & QA adaptado (título Customer Onboarding & Support Specialist | Software Developer, 1 página; ATS 17/17, sin \"escalate\"). Con cover letter (li-human PASS 78). Materiales en job-tracker/aplicaciones/app-394_evercommerce/.\n2026-12-22: David confirmó onboarding de clientes, trato con clientes molestos, conversaciones consultivas, temas de facturación, cobros y pagos, y clientes pequeños y contratistas (no dijo en qué trabajo). El soporte en Idukay fue cerca de un año.\n2026-12-22: aplicado. El formulario preguntó la definición de éxito en el rol (respuesta en claude/historias-entrevista.md).",
+  "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). EverCommerce (EverPro, producto Joist).\n2026-12-22: CV Support & QA adaptado (título Customer Onboarding & Support Specialist | Software Developer, 1 página; ATS 17/17, sin \"escalate\"). Con cover letter (li-human PASS 78). Materiales en job-tracker/aplicaciones/app-394_evercommerce/.\n2026-12-22: David confirmó onboarding de clientes, trato con clientes molestos, conversaciones consultivas, temas de facturación, cobros y pagos, y clientes pequeños y contratistas (no dijo en qué trabajo). El soporte en Idukay fue cerca de un año.\n2026-12-22: aplicado en la web de EverCommerce. El formulario preguntó la definición de éxito en el rol (respuesta en claude/historias-entrevista.md).",
   "perfilSugerido": "Implementación",
   "periodo": "año",
   "porQue": "Guió a los usuarios del piloto de Greenhouses en la instalación y configuración. Facturación electrónica en Idukay (60–70 facturas al mes). Experiencia propia con flujos de cotización y trabajo de campo. Exige poder trabajar en Canadá sin patrocinio: lo cumple.",
   "prioridad": 1,
-  "proximoPaso": "Confirmar si la aplicación fue en la web de EverCommerce o en LinkedIn; si fue en LinkedIn, aplicar también en https://www.evercommerce.com/about-us/careers/. Buscar en LinkedIn a un recruiter o alguien del equipo de Joist y escribirle. Revisar el correo a los 7 y 14 días (29 dic y 5 ene).",
+  "proximoPaso": "Buscar en LinkedIn a un recruiter o alguien del equipo de Joist y escribirle. Revisar el correo a los 7 y 14 días (29 dic y 5 ene).",
   "publicada": "2026-12-22",
   "puesto": "Everpro - Joist Activation & Payments Specialist (Remote Canada)",
   "rolObjetivo": "Implementación",
@@ -205,5 +205,5 @@
   "techReq": [],
   "tipo": "Permanente",
   "ubicacion": "Canada",
-  "updatedAt": "2026-12-22T14:20:00Z"
+  "updatedAt": "2026-12-22T14:22:00Z"
 }
