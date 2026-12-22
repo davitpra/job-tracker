@@ -1,0 +1,39 @@
+# required
+customer-facing
+discovery
+deployment
+production
+backend | NestJS
+data models | data model | data modeling
+APIs
+testing | integration tests
+debugging | troubleshooting
+reliability
+permissions
+access controls
+data integrations
+applications
+AI workflows | AI-enabled workflows
+acceptance criteria
+scope | scoping
+messy data
+source data
+model behavior
+monitoring
+documented | documentation
+code reviews | review code
+# preferred
+Python
+SQL
+full-stack
+TypeScript
+React
+agents | agent workflows
+evaluation
+manufacturing
+quality
+supply chain | supply-chain
+maintenance
+corrective action
+Forward Deployed
+# gaps
