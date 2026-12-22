@@ -1,0 +1,28 @@
+# required
+Software Engineer
+Node.js
+TypeScript
+React
+SaaS
+automated tests
+code reviews | code review
+DevOps
+CI/CD
+system architecture
+Agile
+software development lifecycle
+production support
+technical debt
+risks
+trade-offs
+mentored | mentor
+educational technology
+code quality
+monitoring | monitored
+web applications | web application
+non-technical
+# preferred
+cross-functional
+Product
+Design
+infrastructure

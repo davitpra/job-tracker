@@ -6,7 +6,7 @@ Contact: London, ON | (phone, email and links come from templates/cv-template.do
 Senior Full-Stack Developer with 6+ years of experience, almost 4 of them on company teams. For the last 2, I’ve worked independently: I talk to the users, make the technical decisions and ship to production myself. That covers the architecture, data model, APIs and branded interfaces; I document why each solution is chosen, define specs before writing code, and ensure quality with automated tests. I work with TypeScript, React, Next.js, NestJS and PostgreSQL, plus generative AI pipelines. I’ve digitized manual processes across different domains: health and safety inspections with auditable offline records, meal management at a care residence, and automated image generation for e-commerce. Technical lead for the order module of a logistics platform processing 5,000+ shipments per day.
 
 ## TECHNICAL SKILLS
-**Core stack:** TypeScript, JavaScript, React, Next.js (SSR/SSG), Node.js, NestJS, PostgreSQL
+**Core stack:** TypeScript, JavaScript, React, Next.js (SSR/SSG), Node.js, NestJS, PostgreSQL, Python
 **Frontend:** Vite, React Query / TanStack, PWA, Service Workers (Serwist), IndexedDB (Dexie), Tailwind, HTML5, CSS, Sass, Axios, webpack
 **Backend & data:** REST APIs, GraphQL, Express, Prisma, Drizzle, MongoDB, Strapi, Socket.IO, Redis, BullMQ, pg-boss, Row-Level Security
 **Architecture:** Offline-first (outbox pattern), modular monolith, monorepos (pnpm), immutable audit trails, Strategy pattern
@@ -14,7 +14,8 @@ Senior Full-Stack Developer with 6+ years of experience, almost 4 of them on com
 **AI-assisted development:** Claude Code, Codex, agentic coding workflows, spec-driven development
 **Testing:** Jest, Cypress, integration testing
 **DevOps & cloud:** Docker, Kubernetes, CI/CD, Git, GitHub, Bitbucket, Vercel, Railway, Render, Linux VPS
-**Quality & practices:** WCAG, technical SEO, web performance (Lighthouse), Agile/Scrum, ADRs, Jira
+**Quality & practices:** WCAG, technical SEO, web performance (Lighthouse), Agile/Scrum, ADRs, Jira (tickets)
+**Support & office tools:** Customer support, CSV imports and exports, Excel, Outlook, Word
 
 ## PROFESSIONAL EXPERIENCE
 
@@ -63,7 +64,7 @@ Kruger Corp | Quito, Ecuador
 ### Software Developer | Jan 2020 – Oct 2021
 Idukay | Quito, Ecuador
 - Integrated a professional training platform (MERN) with the web services of the SRI, Ecuador's tax authority, for electronic invoicing: XML invoice generation, status and error handling, and automatic delivery to users, processing **60–70 invoices per month**.
-- Built the reporting module end to end, with backend and React frontend, for **~50 students and 8 courses**: progress, grades, and pass rates per course for instructors and administrators, plus a progress map for students. Tested critical logic with Jest.
+- Built the reporting module end to end, with backend and React frontend, for **~50 students and 8 courses**: progress, grades, and pass rates per course for instructors and administrators, plus a progress map for students. Tested critical logic with Jest. Provided customer support in Spanish to the platform's clients.
 
 ## EDUCATION
 

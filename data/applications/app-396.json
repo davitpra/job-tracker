@@ -1,7 +1,7 @@
 {
  "n": 396,
- "empresa": "SoTalent",
- "puesto": "Software Engineer",
+ "empresa": "Pearson (vía SoTalent)",
+ "puesto": "Software Engineer III",
  "link": "https://www.linkedin.com/jobs/view/4503118628",
  "linkedinId": "4503118628",
  "fuente": "LinkedIn (Apify)",
@@ -11,9 +11,9 @@
  "ubicacion": "Canada",
  "tipo": "Permanente",
  "salario": "CA$90.000–120.000/año",
- "cvAdaptada": "No",
+ "cvAdaptada": "Sí",
  "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T14:15:00Z",
  "estado": "Por aplicar",
  "encaje": "Muy alto",
  "prioridad": 1,
@@ -23,7 +23,7 @@
  "porQue": "Node.js, TypeScript y React son su stack principal. Tests con Jest, Cypress e integración en CI. Lleva funciones de punta a punta sin supervisión.",
  "brechas": "4+ años de desarrollo comercial 🟡 (en empresa, 3,8). \"III\" es nivel intermedio-alto. 104 solicitantes.",
  "proximoPaso": "Aplicar en la web de Pearson, no en SoTalent: https://pearson.jobs/virtual-can/software-engineer-iii/53B28F3EFE694675B8E3D69643F861F0/job/ (Req 25972).",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia SoTalent. El empleador casi seguro es Pearson: mismos requisitos, casi con las mismas palabras. El salario sale del aviso de Pearson en edtech.com, no del de LinkedIn. Publicado por Pearson hacia el 16 dic.",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia SoTalent. El empleador casi seguro es Pearson: mismos requisitos, casi con las mismas palabras. El salario sale del aviso de Pearson. Publicado por Pearson hacia el 16 dic.\n2026-12-22: David pasó el texto del aviso de Pearson: remoto, CA$90.000–120.000 más bono anual, cierra el 4 de enero de 2027. CV maestro adaptado (título Full-Stack Software Engineer, 2 páginas; ATS 22/22). Con cover letter (li-human PASS). Materiales en job-tracker/aplicaciones/app-396_pearson/.",
  "techReq": [
   "Node.js",
   "TypeScript",
@@ -32,76 +32,159 @@
  ],
  "techDes": [],
  "clasif": {
-  "pts": 19,
   "max": 20,
   "pct": 95,
-  "requisitos": [
-   {
-    "r": "Licenciatura en computación o experiencia equivalente",
-    "n": 2,
-    "e": "Diploma en desarrollo web más experiencia"
-   },
-   {
-    "r": "4+ años de desarrollo comercial",
-    "n": 1,
-    "e": "~3,8 en empresa"
-   },
-   {
-    "r": "3+ años de SaaS con Node.js, TypeScript y React",
-    "n": 2,
-    "e": "Idukay, Kruger, Delphi y proyectos propios"
-   },
-   {
-    "r": "Dominio de JS, TS, Node.js y React",
-    "n": 2,
-    "e": "Stack principal"
-   },
-   {
-    "r": "Entregar funciones de forma independiente",
-    "n": 2,
-    "e": "Desarrollador único en Greenhouses"
-   },
-   {
-    "r": "Tests automatizados",
-    "n": 2,
-    "e": "Jest, Cypress, integración en CI"
-   },
-   {
-    "r": "OOP y código limpio",
-    "n": 2,
-    "e": "NestJS, monolito modular"
-   },
-   {
-    "r": "Prácticas DevOps",
-    "n": 2,
-    "e": "Docker, GitHub Actions"
-   },
-   {
-    "r": "Arquitectura del sistema",
-    "n": 2,
-    "e": "12 ADRs"
-   },
-   {
-    "r": "Agile y equipos multidisciplinarios",
-    "n": 2,
-    "e": "Kruger, Delphi"
-   }
-  ],
   "prioridad": {
-   "base": 1,
    "ajustes": [
     {
      "t": "salario 50K+",
      "v": 1
     }
    ],
+   "base": 1,
    "final": 1
   },
+  "pts": 19,
+  "requisitos": [
+   {
+    "e": "Diploma en desarrollo web más experiencia",
+    "n": 2,
+    "r": "Licenciatura en computación o experiencia equivalente"
+   },
+   {
+    "e": "~3,8 en empresa",
+    "n": 1,
+    "r": "4+ años de desarrollo comercial"
+   },
+   {
+    "e": "Idukay, Kruger, Delphi y proyectos propios",
+    "n": 2,
+    "r": "3+ años de SaaS con Node.js, TypeScript y React"
+   },
+   {
+    "e": "Stack principal",
+    "n": 2,
+    "r": "Dominio de JS, TS, Node.js y React"
+   },
+   {
+    "e": "Desarrollador único en Greenhouses",
+    "n": 2,
+    "r": "Entregar funciones de forma independiente"
+   },
+   {
+    "e": "Jest, Cypress, integración en CI",
+    "n": 2,
+    "r": "Tests automatizados"
+   },
+   {
+    "e": "NestJS, monolito modular",
+    "n": 2,
+    "r": "OOP y código limpio"
+   },
+   {
+    "e": "Docker, GitHub Actions",
+    "n": 2,
+    "r": "Prácticas DevOps"
+   },
+   {
+    "e": "12 ADRs",
+    "n": 2,
+    "r": "Arquitectura del sistema"
+   },
+   {
+    "e": "Kruger, Delphi",
+    "n": 2,
+    "r": "Agile y equipos multidisciplinarios"
+   }
+  ],
   "rubrica": "2026-12-21"
  },
  "contacto": null,
  "salMin": 90000,
  "salMax": 120000,
  "moneda": "CAD",
- "periodo": "año"
+ "periodo": "año",
+ "cvVersiones": [
+  {
+   "archivo": "Resume - David Prado - Pearson.pdf",
+   "assetId": "a133f05c006b4d13783c07cf45a490af",
+   "base": "CV maestro (master-cv.md)",
+   "cambios": [
+    {
+     "s": "Título",
+     "t": "h"
+    },
+    {
+     "s": "Senior Full-Stack Developer",
+     "t": "-"
+    },
+    {
+     "s": "Full-Stack Software Engineer",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL SUMMARY",
+     "t": "h"
+    },
+    {
+     "s": "Arquitectura, IA generativa y digitalización de procesos manuales",
+     "t": "-"
+    },
+    {
+     "s": "SaaS con TypeScript, Node.js y React; ciclo completo de desarrollo; tecnología educativa; code reviews y mentoría",
+     "t": "+"
+    },
+    {
+     "s": "TECHNICAL SKILLS",
+     "t": "h"
+    },
+    {
+     "s": "Testing & code quality: Vitest, Playwright, code reviews, SonarQube, ESLint, Prettier",
+     "t": "+"
+    },
+    {
+     "s": "DevOps y monitoreo: GitHub Actions, AWS, Sentry, Datadog, CloudWatch, alertas",
+     "t": "+"
+    },
+    {
+     "s": "Líneas de IA y e-commerce, y de soporte y ofimática; Python",
+     "t": "-"
+    },
+    {
+     "s": "PROFESSIONAL EXPERIENCE",
+     "t": "h"
+    },
+    {
+     "s": "Greenhouses (va primero): Sentry y alertas, tests en CI/CD, riesgos y trade-offs en 12 ADRs",
+     "t": "+"
+    },
+    {
+     "s": "ClawPuzzle: flujo en producción con tests unitarios y de integración; reducción de deuda técnica",
+     "t": "+"
+    },
+    {
+     "s": "Claw & Soul: auditoría de autenticación de todos los endpoints",
+     "t": "+"
+    },
+    {
+     "s": "Claw & Soul: metaobjects de Shopify y generador de paint-by-numbers",
+     "t": "-"
+    },
+    {
+     "s": "Delphi: code reviews, GitHub Actions y SonarQube",
+     "t": "+"
+    },
+    {
+     "s": "Kruger: pedidos perdidos sin conexión, mentoría, code reviews, monitoreo y AWS",
+     "t": "+"
+    },
+    {
+     "s": "Idukay: plataforma SaaS de capacitación primero; code reviews y mentoría",
+     "t": "+"
+    }
+   ],
+   "resumen": "Enfocado en Node.js, TypeScript y React, tests, monitoreo de producción, deuda técnica, mentoría y tecnología educativa (Idukay). 2 páginas.",
+   "subidoEl": "2026-12-22T14:15:00Z"
+  }
+ ]
 }
