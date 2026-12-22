@@ -1,100 +1,209 @@
 {
- "n": 394,
- "empresa": "EverCommerce",
- "puesto": "Everpro - Joist Activation & Payments Specialist (Remote Canada)",
- "link": "https://www.linkedin.com/jobs/view/4505110960",
- "linkedinId": "4505110960",
- "fuente": "LinkedIn (Apify)",
- "busqueda": "implementation",
- "publicada": "2026-12-22",
- "solicitantes": "44",
- "ubicacion": "Canada",
- "tipo": "Permanente",
- "salario": "CA$79.000–93.000/año",
- "cvAdaptada": "No",
- "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T12:47:24Z",
- "estado": "Por aplicar",
- "encaje": "Medio",
- "prioridad": 1,
- "perfilSugerido": "Implementación",
- "modalidad": "Remoto",
- "anios": "2+ de trato con clientes en SaaS",
- "porQue": "Guió a los usuarios del piloto de Greenhouses en la instalación y configuración. Facturación electrónica en Idukay (60–70 facturas al mes). Experiencia propia con flujos de cotización y trabajo de campo. Exige poder trabajar en Canadá sin patrocinio: lo cumple.",
- "brechas": "2+ años de trato con clientes en SaaS 🟡. Parte del rol es promover Joist Payments (venta consultiva) 🟡. Manejo de clientes molestos 🟡. Posibles viajes a Denver.",
- "proximoPaso": "Aplicar en la web de EverCommerce: https://www.evercommerce.com/about-us/careers/",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). EverCommerce (EverPro, producto Joist).",
- "techReq": [],
- "techDes": [],
- "clasif": {
-  "pts": 12,
-  "max": 16,
-  "pct": 75,
-  "requisitos": [
-   {
-    "r": "2+ años con clientes en soporte, onboarding o customer success SaaS",
-    "n": 1,
-    "e": "Soporte a clientes en Idukay; onboarding del piloto de Greenhouses"
-   },
-   {
-    "r": "Conversaciones consultivas que llevan a adoptar el producto",
-    "n": 1,
-    "e": "Requisitos con usuarios; no ventas"
-   },
-   {
-    "r": "Aprender flujos de software y explicarlos",
-    "n": 2,
-    "e": "Guió a los usuarios en instalar y configurar la PWA"
-   },
-   {
-    "r": "Hablar de facturación, cobros y pagos con dueños de negocio",
-    "n": 1,
-    "e": "Facturación electrónica en Idukay; clientes pequeños"
-   },
-   {
-    "r": "Troubleshooting y manejo de clientes molestos",
-    "n": 1,
-    "e": "Troubleshooting sí; lo segundo no figura en el CV"
-   },
-   {
-    "r": "Seguimiento de procesos de varios pasos",
-    "n": 2,
-    "e": "Varios proyectos a la vez como independiente"
-   },
-   {
-    "r": "Comunicación profesional",
-    "n": 2,
-    "e": "Inglés profesional"
-   },
-   {
-    "r": "Autorizado para trabajar sin patrocinio",
-    "n": 2,
-    "e": "Residente en Canadá"
-   }
-  ],
-  "prioridad": {
-   "base": 2,
-   "ajustes": [
-    {
-     "t": "salario 50K+",
-     "v": 1
+  "anios": "2+ de trato con clientes en SaaS",
+  "brechas": "2+ años de trato con clientes en SaaS 🟡. Parte del rol es promover Joist Payments (venta consultiva) 🟡. Manejo de clientes molestos 🟡. Posibles viajes a Denver.",
+  "busqueda": "implementation",
+  "clasif": {
+    "max": 16,
+    "pct": 75,
+    "prioridad": {
+      "ajustes": [
+        {
+          "t": "salario 50K+",
+          "v": 1
+        },
+        {
+          "t": "publicada hoy o ayer, menos de 50 solicitantes",
+          "v": 1
+        },
+        {
+          "t": "residencia",
+          "v": 1
+        }
+      ],
+      "base": 2,
+      "final": 1
     },
-    {
-     "t": "publicada hoy o ayer, menos de 50 solicitantes",
-     "v": 1
-    },
-    {
-     "t": "residencia",
-     "v": 1
-    }
-   ],
-   "final": 1
+    "pts": 12,
+    "requisitos": [
+      {
+        "e": "Soporte a clientes en Idukay; onboarding del piloto de Greenhouses",
+        "n": 1,
+        "r": "2+ años con clientes en soporte, onboarding o customer success SaaS"
+      },
+      {
+        "e": "Requisitos con usuarios; no ventas",
+        "n": 1,
+        "r": "Conversaciones consultivas que llevan a adoptar el producto"
+      },
+      {
+        "e": "Guió a los usuarios en instalar y configurar la PWA",
+        "n": 2,
+        "r": "Aprender flujos de software y explicarlos"
+      },
+      {
+        "e": "Facturación electrónica en Idukay; clientes pequeños",
+        "n": 1,
+        "r": "Hablar de facturación, cobros y pagos con dueños de negocio"
+      },
+      {
+        "e": "Troubleshooting sí; lo segundo no figura en el CV",
+        "n": 1,
+        "r": "Troubleshooting y manejo de clientes molestos"
+      },
+      {
+        "e": "Varios proyectos a la vez como independiente",
+        "n": 2,
+        "r": "Seguimiento de procesos de varios pasos"
+      },
+      {
+        "e": "Inglés profesional",
+        "n": 2,
+        "r": "Comunicación profesional"
+      },
+      {
+        "e": "Residente en Canadá",
+        "n": 2,
+        "r": "Autorizado para trabajar sin patrocinio"
+      }
+    ],
+    "rubrica": "2026-12-21"
   },
-  "rubrica": "2026-12-21"
- },
- "contacto": null,
- "salMin": 79000,
- "salMax": 93000,
- "moneda": "CAD",
- "periodo": "año"
+  "contacto": null,
+  "createdAt": "2026-12-22T12:47:24Z",
+  "cvAdaptada": "Sí",
+  "cvVersiones": [
+    {
+      "archivo": "Resume - David Prado - EverCommerce.pdf",
+      "assetId": "5b3fcde3bde1665f6db9c0e2c996ecc5",
+      "base": "Support & QA (master-cv-support-qa.md)",
+      "cambios": [
+        {
+          "s": "Título",
+          "t": "h"
+        },
+        {
+          "s": "Technical Support & QA Specialist",
+          "t": "-"
+        },
+        {
+          "s": "Customer Onboarding & Support Specialist | Software Developer",
+          "t": "+"
+        },
+        {
+          "s": "PROFESSIONAL SUMMARY",
+          "t": "h"
+        },
+        {
+          "s": "I know systems from the inside (APIs, databases, queues, webhooks), so I can trace an issue to its cause and explain it in plain words. I test with Jest and Cypress, track work in Jira tickets, and have given customer support in Spanish.",
+          "t": "-"
+        },
+        {
+          "s": "I’ve onboarded and supported SaaS customers, with consultative conversations that led to product adoption and follow-up until each issue was solved. I’ve discussed invoicing, collections, cash flow and online payments with clients, and worked with small businesses and contractors.",
+          "t": "+"
+        },
+        {
+          "s": "TECHNICAL SKILLS",
+          "t": "h"
+        },
+        {
+          "s": "5 líneas: soporte y herramientas, testing y QA, troubleshooting, web, plataformas",
+          "t": "-"
+        },
+        {
+          "s": "Customer onboarding: Account configuration, hands-on product guidance, needs-based conversations",
+          "t": "+"
+        },
+        {
+          "s": "Customer support: Phone, video calls, email and chat, SaaS and B2B support, troubleshooting, de-escalation, bilingual (EN/ES)",
+          "t": "+"
+        },
+        {
+          "s": "Payments & business workflows: Invoicing, collections, cash flow, online payments, quoting, scheduling",
+          "t": "+"
+        },
+        {
+          "s": "Tools & documentation: HubSpot CRM, Jira tickets, Excel, Outlook, Word, user guides, FAQs, documentation",
+          "t": "+"
+        },
+        {
+          "s": "Technical background: REST APIs, webhooks, SQL (PostgreSQL), Shopify, Sentry, Datadog, JavaScript, React",
+          "t": "+"
+        },
+        {
+          "s": "PROFESSIONAL EXPERIENCE",
+          "t": "h"
+        },
+        {
+          "s": "Greenhouses: tests en CI, Sentry y 12 ADRs",
+          "t": "-"
+        },
+        {
+          "s": "Greenhouses: guided its ~30 pilot users through installing and configuring it on their phones",
+          "t": "+"
+        },
+        {
+          "s": "Claw & Soul: Connected the store to Shopify and traced failed jobs across webhooks and queues to their cause.",
+          "t": "+"
+        },
+        {
+          "s": "Horizon Place: presented the app to leadership, earning approval from the manager and regional coordinator",
+          "t": "+"
+        },
+        {
+          "s": "Delphi: Lighthouse de 45 a 90, SEO y accesibilidad",
+          "t": "-"
+        },
+        {
+          "s": "Kruger: despliegues con Datadog, Sentry y CloudWatch",
+          "t": "-"
+        },
+        {
+          "s": "Kruger: Built payment collection and cash-on-delivery reconciliation services, plus customer views.",
+          "t": "+"
+        },
+        {
+          "s": "Idukay: Provided high-volume customer support in Spanish to the B2B clients of a SaaS training platform, using HubSpot CRM.",
+          "t": "+"
+        }
+      ],
+      "resumen": "1 página. Título Customer Onboarding & Support Specialist | Software Developer. Resumen y habilidades hacia onboarding, soporte SaaS y pagos. ATS 100% (17/17). Sin \"escalate\".",
+      "subidoEl": "2026-12-22T14:20:00Z"
+    },
+    {
+      "archivo": "Cover Letter - David Prado - EverCommerce.pdf",
+      "assetId": "168effd4bc030a1c42fffbd50e2dbe13",
+      "base": "Plantilla CoverLetter - David",
+      "cambios": [],
+      "resumen": "Cover letter, título David Prado – Joist Activation & Payments Specialist. Resolver primero, Idukay, app offline de Greenhouses, facturación y pagos; dice que no ha usado Joist con clientes. li-human PASS 78.",
+      "subidoEl": "2026-12-22T14:20:00Z"
+    }
+  ],
+  "empresa": "EverCommerce",
+  "encaje": "Medio",
+  "estado": "Aplicado",
+  "fechaAplicacion": "2026-12-22",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505110960",
+  "linkedinId": "4505110960",
+  "modalidad": "Remoto",
+  "moneda": "CAD",
+  "n": 394,
+  "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). EverCommerce (EverPro, producto Joist).\n2026-12-22: CV Support & QA adaptado (título Customer Onboarding & Support Specialist | Software Developer, 1 página; ATS 17/17, sin \"escalate\"). Con cover letter (li-human PASS 78). Materiales en job-tracker/aplicaciones/app-394_evercommerce/.\n2026-12-22: David confirmó onboarding de clientes, trato con clientes molestos, conversaciones consultivas, temas de facturación, cobros y pagos, y clientes pequeños y contratistas (no dijo en qué trabajo). El soporte en Idukay fue cerca de un año.\n2026-12-22: aplicado. El formulario preguntó la definición de éxito en el rol (respuesta en claude/historias-entrevista.md).",
+  "perfilSugerido": "Implementación",
+  "periodo": "año",
+  "porQue": "Guió a los usuarios del piloto de Greenhouses en la instalación y configuración. Facturación electrónica en Idukay (60–70 facturas al mes). Experiencia propia con flujos de cotización y trabajo de campo. Exige poder trabajar en Canadá sin patrocinio: lo cumple.",
+  "prioridad": 1,
+  "proximoPaso": "Confirmar si la aplicación fue en la web de EverCommerce o en LinkedIn; si fue en LinkedIn, aplicar también en https://www.evercommerce.com/about-us/careers/. Buscar en LinkedIn a un recruiter o alguien del equipo de Joist y escribirle. Revisar el correo a los 7 y 14 días (29 dic y 5 ene).",
+  "publicada": "2026-12-22",
+  "puesto": "Everpro - Joist Activation & Payments Specialist (Remote Canada)",
+  "rolObjetivo": "Implementación",
+  "salMax": 93000,
+  "salMin": 79000,
+  "salario": "CA$79.000–93.000/año",
+  "solicitantes": "44",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Canada",
+  "updatedAt": "2026-12-22T14:20:00Z"
 }
