@@ -13,8 +13,8 @@
  "salario": "CA$65.000–70.000/año",
  "cvAdaptada": "Sí",
  "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T13:48:17Z",
- "estado": "Por aplicar",
+ "updatedAt": "2026-12-22T13:58:00Z",
+ "estado": "Aplicado",
  "encaje": "Muy alto",
  "prioridad": 1,
  "perfilSugerido": "Soporte técnico",
@@ -22,8 +22,8 @@
  "anios": "No indica",
  "porQue": "Diagnostica fallas de punta a punta (APIs, base de datos, colas). Atención a clientes en Idukay. Escribe documentación y reportes de bugs claros para desarrollo.",
  "brechas": "Sin Intercom ni industria de paisajismo o arbolado (los dos deseables). Riesgo de sobrecalificación: viene de desarrollo.",
- "proximoPaso": "Aplicar en la web de Granum, no en Haystack: https://job-boards.greenhouse.io/granum/jobs/8920561002 (confirmar que siga abierto).",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El empleador casi seguro es Granum (LMN, SingleOps, Greenius): mismo puesto, salario e industria. Granum tiene un aviso permanente para armar una lista de candidatos, así que quizá no haya una vacante inmediata.\n2026-12-22: David pasó el texto del aviso de Granum. CV Support & QA adaptado (título Customer Support Specialist | Software Developer, 1 página; ATS 16/16). Con cover letter (li-human PASS 77). Materiales en job-tracker/aplicaciones/app-393_granum/.",
+ "proximoPaso": "Buscar en LinkedIn a alguien del equipo de soporte de Granum (gerente de soporte o recruiter) y escribirle. Revisar el correo a los 7 y 14 días (29 dic y 5 ene).",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El empleador casi seguro es Granum (LMN, SingleOps, Greenius): mismo puesto, salario e industria. Granum tiene un aviso permanente para armar una lista de candidatos, así que quizá no haya una vacante inmediata.\n2026-12-22: David pasó el texto del aviso de Granum. CV Support & QA adaptado (título Customer Support Specialist | Software Developer, 1 página; ATS 16/16). Con cover letter (li-human PASS 77). Materiales en job-tracker/aplicaciones/app-393_granum/.\n2026-12-22: aplicado con el CV adaptado, la cover letter y una respuesta del formulario (problema técnico para un cliente B2B: el repartidor sin internet, Kruger). Aplicado también en la web de la empresa el 2026-12-22.",
  "techReq": [],
  "techDes": [
   "Zendesk"
@@ -83,5 +83,107 @@
  "salMin": 65000,
  "salMax": 70000,
  "moneda": "CAD",
- "periodo": "año"
+ "periodo": "año",
+ "cvVersiones": [
+  {
+   "archivo": "Resume - David Prado - Granum.pdf",
+   "assetId": "a1b464735a8b0fd4117e5113d3cb6eab",
+   "base": "Support & QA (master-cv-support-qa.md)",
+   "cambios": [
+    {
+     "s": "Título",
+     "t": "h"
+    },
+    {
+     "s": "Technical Support & QA Specialist",
+     "t": "-"
+    },
+    {
+     "s": "Customer Support Specialist | Software Developer",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL SUMMARY",
+     "t": "h"
+    },
+    {
+     "s": "I know systems from the inside (APIs, databases, queues, webhooks), so I can trace an issue to its cause and explain it in plain words. I test with Jest and Cypress, track work in Jira tickets, and have given customer support in Spanish.",
+     "t": "-"
+    },
+    {
+     "s": "I’ve supported B2B clients of a SaaS product in a high-volume role, and have helped customers by phone, email and chat in English and Spanish. I troubleshoot an issue down to its cause, resolve it, explain the fix in plain words and write the bug report or help article that comes out of it.",
+     "t": "+"
+    },
+    {
+     "s": "TECHNICAL SKILLS",
+     "t": "h"
+    },
+    {
+     "s": "5 líneas: soporte y herramientas, testing y QA, troubleshooting, web, plataformas",
+     "t": "-"
+    },
+    {
+     "s": "Customer support: Phone, email, chat and ticketing system (Jira), B2B and SaaS support, HubSpot CRM, bilingual (EN/ES)",
+     "t": "+"
+    },
+    {
+     "s": "Technical writing: User guides, FAQs, Help Center content, internal documentation, bug reports",
+     "t": "+"
+    },
+    {
+     "s": "Troubleshooting: REST APIs, webhooks, SQL (PostgreSQL), Sentry, Datadog, Kibana logs, CSV imports and exports, mobile apps",
+     "t": "+"
+    },
+    {
+     "s": "Tools & web stack: Excel, Outlook, Word, JavaScript, TypeScript, React, Node.js, Jest, Cypress, Python (basic)",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL EXPERIENCE",
+     "t": "h"
+    },
+    {
+     "s": "Greenhouses: requisitos con H&S y RR. HH., y app piloteada como único desarrollador",
+     "t": "-"
+    },
+    {
+     "s": "Greenhouses: Built an offline-first inspection app and supported its ~30 pilot users in English, guiding them through installing and configuring it on their phones and tablets.",
+     "t": "+"
+    },
+    {
+     "s": "Claw & Soul: Diagnosed failed jobs across Shopify webhooks, queues and AWS Lambda, tracing each one to its cause.",
+     "t": "+"
+    },
+    {
+     "s": "Delphi: Lighthouse de 45 a 90, SEO y accesibilidad",
+     "t": "-"
+    },
+    {
+     "s": "Kruger: vistas de operaciones (cobros, reintentos de entrega, tasa de éxito)",
+     "t": "-"
+    },
+    {
+     "s": "Kruger: including scheduling and dispatch of field work",
+     "t": "+"
+    },
+    {
+     "s": "Idukay: Provided high-volume customer support in Spanish to the B2B clients of a SaaS training platform, using HubSpot CRM.",
+     "t": "+"
+    }
+   ],
+   "resumen": "1 página. Título Customer Support Specialist | Software Developer. Resumen y habilidades hacia soporte B2B SaaS (teléfono, email, chat, tickets) y redacción técnica. ATS 100% (16/16). Sin Intercom ni paisajismo.",
+   "subidoEl": "2026-12-22T14:00:00Z"
+  },
+  {
+   "archivo": "Cover Letter - David Prado - Granum.pdf",
+   "assetId": "a4246bce36a78382fbdcd916b1267b27",
+   "base": "Plantilla CoverLetter - David",
+   "cambios": [],
+   "resumen": "Cover letter, título David Prado – Customer Support Specialist. Por qué soporte, Idukay (B2B SaaS), app offline de Greenhouses, Kruger y facturación; dice que no ha trabajado en paisajismo. li-human PASS 77.",
+   "subidoEl": "2026-12-22T14:00:00Z"
+  }
+ ],
+ "fechaAplicacion": "2026-12-22",
+ "plataforma": "Greenhouse",
+ "rolObjetivo": "Soporte técnico"
 }
