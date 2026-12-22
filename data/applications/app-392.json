@@ -1,61 +1,11 @@
 {
- "n": 392,
- "empresa": "Haystack",
- "puesto": "Technical Support Specialist",
- "link": "https://www.linkedin.com/jobs/view/4504415277",
- "linkedinId": "4504415277",
- "fuente": "LinkedIn (Apify)",
- "busqueda": "soporte",
- "publicada": "2026-12-22",
- "solicitantes": "37",
- "ubicacion": "Canada",
- "tipo": "Permanente",
- "salario": "CA$70.534–75.000/año",
- "cvAdaptada": "No",
- "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T12:47:24Z",
- "estado": "Por aplicar",
- "encaje": "Alto",
- "prioridad": 1,
- "perfilSugerido": "Soporte técnico",
- "modalidad": "Remoto",
  "anios": "2+ de atención al cliente",
- "porQue": "El producto es software de seguridad laboral y David construyó una app de inspecciones de salud y seguridad (Greenhouses, ~30 usuarios de piloto). Atendió clientes en Idukay. Tickets en Jira.",
- "brechas": "2+ años de atención al cliente 🟡: lo hizo junto con desarrollo. Riesgo de sobrecalificación.",
- "proximoPaso": "Aplicar en la web del empleador, no en Haystack: buscar \"SiteDocs Technical Support Specialist\" en GoCanvas / Nemetschek. Aviso: https://www.jobs.ca/graphisoft/jobs/technical-support-specialist-remote-canada-ade927711020",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El empleador casi seguro es SiteDocs (GoCanvas, grupo Nemetschek): mismo salario, puesto y producto. El aviso original es del 1 dic 2026.",
- "techReq": [],
- "techDes": [
-  "Windows"
- ],
+ "brechas": "El soporte en Idukay fue cerca de un año; el resto de la atención al cliente es con clientes independientes. Riesgo de sobrecalificación: viene de desarrollo.",
+ "busqueda": "soporte",
  "clasif": {
-  "pts": 7,
   "max": 8,
-  "pct": 88,
-  "requisitos": [
-   {
-    "r": "2+ años de atención al cliente",
-    "n": 1,
-    "e": "Soporte a clientes en Idukay y al piloto de Greenhouses, sin ser el cargo principal"
-   },
-   {
-    "r": "Resolución de problemas y atención al detalle",
-    "n": 2,
-    "e": "Diagnóstico de fallas en producción"
-   },
-   {
-    "r": "Comunicación escrita y oral",
-    "n": 2,
-    "e": "Inglés profesional; usuarios del piloto en inglés"
-   },
-   {
-    "r": "Manejo de computadora y tipeo",
-    "n": 2,
-    "e": "Desarrollador"
-   }
-  ],
+  "pct": 100,
   "prioridad": {
-   "base": 1,
    "ajustes": [
     {
      "t": "soporte técnico",
@@ -70,13 +20,134 @@
      "v": 1
     }
    ],
+   "base": 1,
    "final": 1
   },
+  "pts": 8,
+  "requisitos": [
+   {
+    "e": "Soporte B2B de un SaaS en Idukay (cerca de un año) más clientes independientes desde 2024 (confirmado por David el 2026-12-22)",
+    "n": 2,
+    "r": "2+ años de atención al cliente"
+   },
+   {
+    "e": "Diagnóstico de fallas en producción",
+    "n": 2,
+    "r": "Resolución de problemas y atención al detalle"
+   },
+   {
+    "e": "Inglés profesional; usuarios del piloto en inglés",
+    "n": 2,
+    "r": "Comunicación escrita y oral"
+   },
+   {
+    "e": "Desarrollador; usa Windows con soltura",
+    "n": 2,
+    "r": "Manejo de computadora y tipeo"
+   }
+  ],
   "rubrica": "2026-12-21"
  },
  "contacto": null,
- "salMin": 70534,
- "salMax": 75000,
+ "createdAt": "2026-12-22T12:47:24Z",
+ "cvAdaptada": "Sí",
+ "cvVersiones": [
+  {
+   "archivo": "Resume - David Prado - SiteDocs.pdf",
+   "assetId": "2c459e8b9fd08519d174a8624e761f5b",
+   "base": "Support & QA (master-cv-support-qa.md)",
+   "cambios": [
+    {
+     "s": "Título",
+     "t": "h"
+    },
+    {
+     "s": "Technical Support & QA Specialist",
+     "t": "-"
+    },
+    {
+     "s": "Technical Support Specialist | Software Developer",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL SUMMARY",
+     "t": "h"
+    },
+    {
+     "s": "I know systems from the inside (APIs, databases, queues, webhooks), so I can trace an issue to its cause and explain it in plain words. I test with Jest and Cypress, track work in Jira tickets, and have given customer support in Spanish.",
+     "t": "-"
+    },
+    {
+     "s": "I’ve given customer service by telephone, chat and email at a SaaS company and to my own clients, including accounts, licenses and subscriptions. I also built a workplace health and safety inspection app. I solve the problem or escalate it with the full history, and explain it in plain words.",
+     "t": "+"
+    },
+    {
+     "s": "TECHNICAL SKILLS",
+     "t": "h"
+    },
+    {
+     "s": "5 líneas: soporte y herramientas, testing y QA, troubleshooting, web, plataformas",
+     "t": "-"
+    },
+    {
+     "s": "5 líneas: Customer support, Account management, Documentation & feedback, Tools (con Microsoft Windows), Technical background",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL EXPERIENCE",
+     "t": "h"
+    },
+    {
+     "s": "Greenhouses: tests en CI, Sentry y 12 ADRs",
+     "t": "-"
+    },
+    {
+     "s": "Greenhouses: Supported its ~30 pilot users in English, guiding them through installing and configuring it.",
+     "t": "+"
+    },
+    {
+     "s": "Delphi: Lighthouse de 45 a 90, SEO y accesibilidad",
+     "t": "-"
+    },
+    {
+     "s": "Kruger: Traced a customer's missing orders to a courier losing internet; the team fixed it with an offline mode.",
+     "t": "+"
+    },
+    {
+     "s": "Idukay: Provided high-volume customer support in Spanish to the B2B clients of a SaaS training platform, using HubSpot CRM.",
+     "t": "+"
+    }
+   ],
+   "resumen": "1 página. Título Technical Support Specialist | Software Developer. Resumen y habilidades hacia atención al cliente, cuentas, licencias y suscripciones; app de salud y seguridad destacada. ATS 100% (17/17).",
+   "subidoEl": "2026-12-22T14:31:00Z"
+  }
+ ],
+ "empresa": "SiteDocs (vía Haystack)",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4504415277",
+ "linkedinId": "4504415277",
+ "modalidad": "Remoto",
  "moneda": "CAD",
- "periodo": "año"
+ "n": 392,
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El aviso original es de SiteDocs (GoCanvas, grupo Nemetschek), del 1 dic 2026.\n2026-12-22: David pasó el texto del aviso de SiteDocs. CV Support & QA adaptado (1 página; ATS 17/17). Materiales en job-tracker/aplicaciones/app-392_sitedocs/.\n2026-12-22: David confirmó: crear y actualizar cuentas, licencias y suscripciones, migrar datos de cuentas, escalar casos, registrar interacciones en CRM, pasar feedback al producto (no dijo en qué trabajo) y uso fluido de Windows.",
+ "perfilSugerido": "Soporte técnico",
+ "periodo": "año",
+ "porQue": "El producto es software de seguridad laboral y David construyó una app de inspecciones de salud y seguridad (Greenhouses, ~30 usuarios de piloto). Soporte de alto volumen a clientes B2B de un SaaS en Idukay, con HubSpot. Exige poder trabajar en Canadá sin patrocinio: lo cumple.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar en la web del empleador, no en Haystack: buscar \"SiteDocs Technical Support Specialist\" en GoCanvas / Nemetschek. Aviso: https://www.jobs.ca/graphisoft/jobs/technical-support-specialist-remote-canada-ade927711020",
+ "publicada": "2026-12-22",
+ "puesto": "Technical Support Specialist",
+ "salMax": 75000,
+ "salMin": 70534,
+ "salario": "CA$70.534–75.000/año",
+ "solicitantes": "37",
+ "techDes": [
+  "Windows"
+ ],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Abbotsford BC, remoto en Canadá",
+ "updatedAt": "2026-12-22T14:31:31Z"
 }
