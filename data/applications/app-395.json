@@ -13,8 +13,8 @@
  "salario": "CA$80.000–100.000/año",
  "cvAdaptada": "No",
  "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T12:47:24Z",
- "estado": "Por aplicar",
+ "updatedAt": "2026-12-22T14:49:00Z",
+ "estado": "Descartada",
  "encaje": "Medio",
  "prioridad": 1,
  "perfilSugerido": "Implementación",
@@ -22,43 +22,14 @@
  "anios": "3–6 en implementación de software",
  "porQue": "Integraciones entre sistemas (facturación electrónica en Idukay, Shopify). Levantó requisitos y flujos de trabajo con H&S y RR. HH. Capacitó a los usuarios de un piloto.",
  "brechas": "3–6 años de implementación 🟡: no tuvo ese cargo. 15–20 implementaciones simultáneas 🟡. Capacitación formal 🟡. Flujos de compras y contabilidad poco presentes en el CV.",
- "proximoPaso": "Averiguar quién es el empleador antes de aplicar por Haystack.",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. Cliente no revelado: tecnología para construcción, con equity.",
+ "proximoPaso": "",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. Cliente no revelado: tecnología para construcción, con equity.\n2026-12-22: descartada por decisión de David (estaba en Por aplicar). Paso pendiente: averiguar quién es el empleador antes de aplicar por Haystack.",
  "techReq": [],
  "techDes": [],
  "clasif": {
-  "pts": 7,
   "max": 10,
   "pct": 70,
-  "requisitos": [
-   {
-    "r": "3–6 años implementando software empresarial",
-    "n": 1,
-    "e": "~3,8 años en empresas de software, sin el cargo de implementación"
-   },
-   {
-    "r": "Gestión de muchos proyectos a la vez",
-    "n": 1,
-    "e": "Varios clientes como independiente; no 15–20"
-   },
-   {
-    "r": "Integraciones y flujos de negocio",
-    "n": 2,
-    "e": "Facturación electrónica, Shopify, webhooks"
-   },
-   {
-    "r": "Dar capacitación",
-    "n": 1,
-    "e": "Piloto de Greenhouses"
-   },
-   {
-    "r": "Viajes ocasionales a clientes",
-    "n": 2,
-    "e": "Sin impedimento"
-   }
-  ],
   "prioridad": {
-   "base": 2,
    "ajustes": [
     {
      "t": "salario 50K+",
@@ -69,13 +40,45 @@
      "v": 1
     }
    ],
+   "base": 2,
    "final": 1
   },
+  "pts": 7,
+  "requisitos": [
+   {
+    "e": "~3,8 años en empresas de software, sin el cargo de implementación",
+    "n": 1,
+    "r": "3–6 años implementando software empresarial"
+   },
+   {
+    "e": "Varios clientes como independiente; no 15–20",
+    "n": 1,
+    "r": "Gestión de muchos proyectos a la vez"
+   },
+   {
+    "e": "Facturación electrónica, Shopify, webhooks",
+    "n": 2,
+    "r": "Integraciones y flujos de negocio"
+   },
+   {
+    "e": "Piloto de Greenhouses",
+    "n": 1,
+    "r": "Dar capacitación"
+   },
+   {
+    "e": "Sin impedimento",
+    "n": 2,
+    "r": "Viajes ocasionales a clientes"
+   }
+  ],
   "rubrica": "2026-12-21"
  },
  "contacto": null,
  "salMin": 80000,
  "salMax": 100000,
  "moneda": "CAD",
- "periodo": "año"
+ "periodo": "año",
+ "motivoDescarte": [
+  "Otro"
+ ]
 }

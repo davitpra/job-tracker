@@ -13,8 +13,8 @@
  "salario": "CA$98.800–131.900/año",
  "cvAdaptada": "No",
  "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T12:47:24Z",
- "estado": "Evaluar",
+ "updatedAt": "2026-12-22T14:49:00Z",
+ "estado": "Descartada",
  "encaje": "Alto",
  "prioridad": 1,
  "perfilSugerido": "Full-stack",
@@ -22,8 +22,8 @@
  "anios": "3+",
  "porQue": "React y Node.js están en el stack. E-commerce: Claw & Soul y Shopify. Usa Claude Code a diario, que el aviso nombra.",
  "brechas": "Modalidad no indicada: preguntar. El stack también usa Java, Scala y Marko. Licenciatura 🟡. Diseño multi-servicio y sistemas distribuidos a gran escala 🟡.",
- "proximoPaso": "Confirmar si es híbrido en la web de empleos de eBay.",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). eBay, equipo de Advertising y Marketing Technology.",
+ "proximoPaso": "",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). eBay, equipo de Advertising y Marketing Technology.\n2026-12-22: descartada por decisión de David (estaba en Evaluar). Paso pendiente: confirmar si es híbrido en la web de empleos de eBay.",
  "techReq": [
   "React",
   "Node.js",
@@ -36,67 +36,70 @@
   "GraphQL"
  ],
  "clasif": {
-  "pts": 13,
+  "filtro": "Dudoso: Toronto sin modalidad",
   "max": 16,
   "pct": 81,
-  "requisitos": [
-   {
-    "r": "Licenciatura en computación o afín",
-    "n": 1,
-    "e": "Diploma en desarrollo web"
-   },
-   {
-    "r": "3+ años",
-    "n": 2,
-    "e": "~3,8 en empresa"
-   },
-   {
-    "r": "Aplicaciones web modernas a escala",
-    "n": 2,
-    "e": "React, Next.js; Kruger con 5.000+ envíos diarios"
-   },
-   {
-    "r": "Bases relacionales o NoSQL",
-    "n": 2,
-    "e": "PostgreSQL, MongoDB"
-   },
-   {
-    "r": "Diseño de sistemas y documentos técnicos",
-    "n": 1,
-    "e": "12 ADRs; no varios servicios"
-   },
-   {
-    "r": "Sistemas distribuidos escalables",
-    "n": 1,
-    "e": "Colas; no a escala de eBay"
-   },
-   {
-    "r": "Desarrollo asistido por IA",
-    "n": 2,
-    "e": "Claude Code a diario"
-   },
-   {
-    "r": "Llevar el trabajo de punta a punta",
-    "n": 2,
-    "e": "Desarrollador único"
-   }
-  ],
   "prioridad": {
-   "base": 1,
    "ajustes": [
     {
      "t": "salario 50K+",
      "v": 1
     }
    ],
+   "base": 1,
    "final": 1
   },
-  "rubrica": "2026-12-21",
-  "filtro": "Dudoso: Toronto sin modalidad"
+  "pts": 13,
+  "requisitos": [
+   {
+    "e": "Diploma en desarrollo web",
+    "n": 1,
+    "r": "Licenciatura en computación o afín"
+   },
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "3+ años"
+   },
+   {
+    "e": "React, Next.js; Kruger con 5.000+ envíos diarios",
+    "n": 2,
+    "r": "Aplicaciones web modernas a escala"
+   },
+   {
+    "e": "PostgreSQL, MongoDB",
+    "n": 2,
+    "r": "Bases relacionales o NoSQL"
+   },
+   {
+    "e": "12 ADRs; no varios servicios",
+    "n": 1,
+    "r": "Diseño de sistemas y documentos técnicos"
+   },
+   {
+    "e": "Colas; no a escala de eBay",
+    "n": 1,
+    "r": "Sistemas distribuidos escalables"
+   },
+   {
+    "e": "Claude Code a diario",
+    "n": 2,
+    "r": "Desarrollo asistido por IA"
+   },
+   {
+    "e": "Desarrollador único",
+    "n": 2,
+    "r": "Llevar el trabajo de punta a punta"
+   }
+  ],
+  "rubrica": "2026-12-21"
  },
  "contacto": null,
  "salMin": 98800,
  "salMax": 131900,
  "moneda": "CAD",
- "periodo": "año"
+ "periodo": "año",
+ "motivoDescarte": [
+  "Otro"
+ ]
 }
