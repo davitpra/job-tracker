@@ -13,8 +13,8 @@
  "salario": "CA$90.000–120.000/año",
  "cvAdaptada": "Sí",
  "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T14:15:00Z",
- "estado": "Por aplicar",
+ "updatedAt": "2026-12-22T14:04:00Z",
+ "estado": "Aplicado",
  "encaje": "Muy alto",
  "prioridad": 1,
  "perfilSugerido": "Full-stack",
@@ -22,8 +22,8 @@
  "anios": "4+ (3+ con Node/TS/React)",
  "porQue": "Node.js, TypeScript y React son su stack principal. Tests con Jest, Cypress e integración en CI. Lleva funciones de punta a punta sin supervisión.",
  "brechas": "4+ años de desarrollo comercial 🟡 (en empresa, 3,8). \"III\" es nivel intermedio-alto. 104 solicitantes.",
- "proximoPaso": "Aplicar en la web de Pearson, no en SoTalent: https://pearson.jobs/virtual-can/software-engineer-iii/53B28F3EFE694675B8E3D69643F861F0/job/ (Req 25972).",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia SoTalent. El empleador casi seguro es Pearson: mismos requisitos, casi con las mismas palabras. El salario sale del aviso de Pearson. Publicado por Pearson hacia el 16 dic.\n2026-12-22: David pasó el texto del aviso de Pearson: remoto, CA$90.000–120.000 más bono anual, cierra el 4 de enero de 2027. CV maestro adaptado (título Full-Stack Software Engineer, 2 páginas; ATS 22/22). Con cover letter (li-human PASS). Materiales en job-tracker/aplicaciones/app-396_pearson/.",
+ "proximoPaso": "Buscar en LinkedIn a un recruiter o alguien del equipo de ingeniería de Pearson en Canadá y escribirle. Revisar el correo y el portal a los 7 y 14 días (29 dic y 5 ene).",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia SoTalent. El empleador casi seguro es Pearson: mismos requisitos, casi con las mismas palabras. El salario sale del aviso de Pearson. Publicado por Pearson hacia el 16 dic.\n2026-12-22: David pasó el texto del aviso de Pearson: remoto, CA$90.000–120.000 más bono anual, cierra el 4 de enero de 2027. CV maestro adaptado (título Full-Stack Software Engineer, 2 páginas; ATS 22/22). Con cover letter (li-human PASS). Materiales en job-tracker/aplicaciones/app-396_pearson/.\n2026-12-22: aplicado directamente en la web de Pearson (Req 25972), no por SoTalent.",
  "techReq": [
   "Node.js",
   "TypeScript",
@@ -186,5 +186,7 @@
    "resumen": "Enfocado en Node.js, TypeScript y React, tests, monitoreo de producción, deuda técnica, mentoría y tecnología educativa (Idukay). 2 páginas.",
    "subidoEl": "2026-12-22T14:15:00Z"
   }
- ]
+ ],
+ "fechaAplicacion": "2026-12-22",
+ "rolObjetivo": "Full-stack"
 }
