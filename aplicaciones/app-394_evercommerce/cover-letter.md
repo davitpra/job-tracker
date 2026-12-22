@@ -3,7 +3,7 @@ Greeting: Dear EverCommerce Hiring Team,
 ---
 I'm applying for the Joist Activation & Payments Specialist role, working remotely from London, Ontario. You describe the job as solve first, then grow. That's how I like to work with customers: fix what's in their way, then talk about what else could help.
 
-My CV says developer, so you may wonder why activation. The part I enjoy most is helping someone get a new tool working in their own day. At Idukay, a SaaS training platform, I supported business clients in Spanish and handled a high volume of questions. I've also onboarded new customers, calmed down upset ones, and followed up until it was solved.
+My CV says developer, so you may wonder why activation. The part I enjoy most is helping someone get a new tool working in their own day. At Idukay, a SaaS training platform, I supported business clients in Spanish and handled a high volume of questions. I've also onboarded new customers, calmed down upset ones, and followed up until their issue was solved.
 
 I know why people give up on software. A greenhouse operation in Ontario had stopped using its inspection tool, so I asked Health & Safety and HR at both sites what went wrong. It was simple: there was no connection inside the greenhouses. I built an app that works offline, then guided about 30 pilot users through installing it and setting it up on their phones and tablets. Your first 14 days with a contractor look like the same kind of work to me.
 
