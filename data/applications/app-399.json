@@ -1,0 +1,80 @@
+{
+ "n": 399,
+ "empresa": "Axion",
+ "puesto": "Forward Deployed Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4505111437",
+ "linkedinId": "4505111437",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-21",
+ "solicitantes": "77",
+ "ubicacion": "Greater Toronto Area, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Evaluar",
+ "encaje": "Alto",
+ "prioridad": 1,
+ "perfilSugerido": "IA aplicada",
+ "modalidad": "No indica (GTA)",
+ "anios": "No indica",
+ "porQue": "Lleva el problema del usuario al despliegue: Greenhouses fue eso. TypeScript/React, SQL e integraciones. El aviso acepta ingenieros sin el título de FDE.",
+ "brechas": "Modalidad no indicada: preguntar. Python 🟡. IA con evaluación rigurosa 🟡. Sin experiencia en manufactura. El aviso avisa de fines de semana ocasionales. No indica años ni nivel.",
+ "proximoPaso": "Confirmar si es híbrido y qué nivel buscan.",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Axion (Axion Ray). Primer equipo de FDE.",
+ "techReq": [
+  "Python",
+  "SQL",
+  "TypeScript",
+  "React",
+  "IA / LLM"
+ ],
+ "techDes": [],
+ "clasif": {
+  "pts": 10,
+  "max": 12,
+  "pct": 83,
+  "requisitos": [
+   {
+    "r": "Fundamentos sólidos y software en producción",
+    "n": 2,
+    "e": "Greenhouses, Claw & Soul, Kruger"
+   },
+   {
+    "r": "Backend, datos, APIs, tests y debugging",
+    "n": 2,
+    "e": "NestJS, PostgreSQL, Jest"
+   },
+   {
+    "r": "SQL, TypeScript/React e integraciones",
+    "n": 2,
+    "e": "Stack principal"
+   },
+   {
+    "r": "Python",
+    "n": 1,
+    "e": "Básico, en aprendizaje"
+   },
+   {
+    "r": "IA aplicada con evaluación rigurosa",
+    "n": 1,
+    "e": "fal.ai en producción; sin evals"
+   },
+   {
+    "r": "Trato directo con clientes y criterio de alcance",
+    "n": 2,
+    "e": "Requisitos con H&S y RR. HH."
+   }
+  ],
+  "prioridad": {
+   "base": 1,
+   "ajustes": [],
+   "final": 1
+  },
+  "rubrica": "2026-12-21",
+  "filtro": "Dudoso: GTA sin modalidad"
+ },
+ "contacto": null
+}

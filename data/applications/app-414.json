@@ -1,0 +1,33 @@
+{
+ "n": 414,
+ "empresa": "London District Catholic School Board",
+ "puesto": "Permanent  - HRIS Business Analyst  -  1.0 FTE",
+ "link": "https://www.linkedin.com/jobs/view/4504068431",
+ "linkedinId": "4504068431",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "london-soporte",
+ "publicada": "2026-12-21",
+ "solicitantes": "25",
+ "ubicacion": "London, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$83.299–94.658/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel",
+  "Otro"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). London, permanente, CA$83.299–94.658. Pide la designación CHRP o CPP (o estar cursándola), 3 años con sistemas de RR. HH. o empresariales y tres supervisores como referencia.",
+ "techReq": [
+  "SQL",
+  "Excel"
+ ],
+ "techDes": [],
+ "anios": "3+",
+ "salMin": 83299,
+ "salMax": 94658,
+ "moneda": "CAD",
+ "periodo": "año"
+}

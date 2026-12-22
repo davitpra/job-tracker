@@ -1,0 +1,81 @@
+{
+ "n": 397,
+ "empresa": "Silent Witness",
+ "puesto": "Software Engineer, Full Stack",
+ "link": "https://www.linkedin.com/jobs/view/4504074024",
+ "linkedinId": "4504074024",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-21",
+ "solicitantes": "200",
+ "ubicacion": "Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Por aplicar",
+ "encaje": "Muy alto",
+ "prioridad": 2,
+ "perfilSugerido": "Full-stack",
+ "modalidad": "Remoto (por confirmar)",
+ "anios": "3+",
+ "porQue": "Colas y reintentos en producción (BullMQ, pg-boss, offline sync): el ejemplo del aviso es justo ese. Integró modelos de IA en un producto real. PostgreSQL y permisos por sitio.",
+ "brechas": "200+ solicitantes: pasa la excepción por encaje Muy alto y publicación reciente. No ha hecho evaluación formal de modelos. El aviso no dice la modalidad; otro puesto de la empresa es remoto en EE.UU. y Canadá. Go es deseable.",
+ "proximoPaso": "Aplicar y escribir el mismo día a Diego, cofundador y CTO, que el aviso nombra.",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Pasó el filtro de 200+ por la excepción (encaje Muy alto, menos de 5 días).",
+ "techReq": [
+  "SQL",
+  "JavaScript",
+  "TypeScript",
+  "Machine learning"
+ ],
+ "techDes": [
+  "Go"
+ ],
+ "clasif": {
+  "pts": 10,
+  "max": 10,
+  "pct": 100,
+  "requisitos": [
+   {
+    "r": "3+ años como desarrollador",
+    "n": 2,
+    "e": "~3,8 en empresa"
+   },
+   {
+    "r": "Backend en producción: APIs, SQL, trabajos asíncronos",
+    "n": 2,
+    "e": "NestJS, PostgreSQL, BullMQ, pg-boss"
+   },
+   {
+    "r": "Integrar un modelo de ML en un producto o evaluar salidas",
+    "n": 2,
+    "e": "Pipeline de generación de imágenes con fal.ai en Claw & Soul; evaluación formal no"
+   },
+   {
+    "r": "Frontend suficiente (JS/TS y framework)",
+    "n": 2,
+    "e": "React y Next.js"
+   },
+   {
+    "r": "Criterio en equipo pequeño",
+    "n": 2,
+    "e": "Desarrollador único y cofundador técnico"
+   }
+  ],
+  "prioridad": {
+   "base": 1,
+   "ajustes": [
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "final": 2
+  },
+  "rubrica": "2026-12-21",
+  "filtro": "Dudoso: el aviso no indica la modalidad"
+ },
+ "contacto": "Diego, cofundador y CTO (nombrado en el aviso; sin link)"
+}

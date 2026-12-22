@@ -1,0 +1,27 @@
+{
+ "n": 416,
+ "empresa": "ADP",
+ "puesto": "Consultant(e) Principal(e) de Paie , Implantation / Senior Payroll Consultant, Implementation",
+ "link": "https://www.linkedin.com/jobs/view/4487449322",
+ "linkedinId": "4487449322",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "tipo": "",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Francés",
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Montreal, francés obligatorio, 3+ años implementando ADP Workforce Now.",
+ "techReq": [],
+ "techDes": [],
+ "anios": "3+ con WFN"
+}

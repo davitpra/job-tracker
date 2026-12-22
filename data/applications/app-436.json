@@ -1,0 +1,40 @@
+{
+ "n": 436,
+ "empresa": "Solace",
+ "puesto": "Intermediate Software Developer",
+ "link": "https://www.linkedin.com/jobs/view/4495206370",
+ "linkedinId": "4495206370",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-21",
+ "solicitantes": "200",
+ "ubicacion": "Ottawa, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Java/Kotlin, .NET o C#",
+  "200+ solicitantes"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Ottawa, híbrido; Java obligatorio; 200+ solicitantes.",
+ "techReq": [
+  "Java",
+  "REST APIs",
+  "CI/CD",
+  "IA / LLM"
+ ],
+ "techDes": [
+  "Kubernetes",
+  "AWS",
+  "Docker",
+  "React",
+  "TypeScript",
+  "Python",
+  "Kafka / colas"
+ ],
+ "anios": "3+"
+}

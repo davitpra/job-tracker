@@ -1,0 +1,29 @@
+{
+ "n": 419,
+ "empresa": "Samsara",
+ "puesto": "Implementation Consultant",
+ "link": "https://www.linkedin.com/jobs/view/4505145056",
+ "linkedinId": "4505145056",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$79.205–102.500/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Francés"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Remoto en Canadá, CA$79.205–102.500, pero exige inglés y francés fluidos.",
+ "techReq": [],
+ "techDes": [],
+ "anios": "2–4+",
+ "salMin": 79205,
+ "salMax": 102500,
+ "moneda": "CAD",
+ "periodo": "año"
+}

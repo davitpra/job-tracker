@@ -1,0 +1,32 @@
+{
+ "n": 413,
+ "empresa": "PointClickCare",
+ "puesto": "Principal Solutions Analyst",
+ "link": "https://www.linkedin.com/jobs/view/4496205837",
+ "linkedinId": "4496205837",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Greater Montreal Metropolitan Area",
+ "tipo": "Permanente",
+ "salario": "CA$84,800.00/yr - CA$106,000.00/yr",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Rol distinto o por debajo del nivel"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Título Principal y experiencia de liderazgo demostrable; salud, turno de 11 a 20 h.",
+ "techReq": [
+  "Kibana"
+ ],
+ "techDes": [],
+ "anios": "3–4",
+ "salMin": 84800,
+ "salMax": 106000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

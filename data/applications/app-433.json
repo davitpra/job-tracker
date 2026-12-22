@@ -1,0 +1,36 @@
+{
+ "n": 433,
+ "empresa": "Qualcomm",
+ "puesto": "Software Engineer, Senior",
+ "link": "https://www.linkedin.com/jobs/view/4461987307",
+ "linkedinId": "4461987307",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "200",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "200+ solicitantes",
+  "Otro stack como núcleo"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Título Senior, 200+ solicitantes; pide C y C++.",
+ "techReq": [
+  "Python",
+  "JavaScript",
+  "React",
+  "C++"
+ ],
+ "techDes": [
+  "Node.js",
+  "PostgreSQL",
+  "MongoDB"
+ ],
+ "anios": "2+"
+}

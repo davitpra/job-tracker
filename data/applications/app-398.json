@@ -1,0 +1,78 @@
+{
+ "n": 398,
+ "empresa": "Jonas Club Software",
+ "puesto": "Product Support Technician",
+ "link": "https://www.linkedin.com/jobs/view/4504899190",
+ "linkedinId": "4504899190",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-21",
+ "solicitantes": "35",
+ "ubicacion": "Markham, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Evaluar",
+ "encaje": "Medio",
+ "prioridad": 1,
+ "perfilSugerido": "Soporte técnico",
+ "modalidad": "No indica (Markham)",
+ "anios": "2–3+",
+ "porQue": "Soporte de primera línea de un ERP en una empresa de software estable. Tickets en Jira. HTML, Office y HubSpot CRM, todos deseables.",
+ "brechas": "Modalidad no indicada: otro puesto del mismo equipo es híbrido (martes y jueves), pero avisos anteriores de este figuran como presenciales. Licenciatura 🟡. Contabilidad básica 🟡. Redes, Windows Server y Active Directory son solo deseables. Sin salario en el aviso; uno anterior daba CA$55–60K.",
+ "proximoPaso": "Confirmar si es híbrido o presencial. Si es presencial en Markham, se descarta.",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Jonas Club Software (Constellation). 2 vacantes.",
+ "techReq": [],
+ "techDes": [
+  "HTML / CSS",
+  "Windows Server",
+  "Active Directory",
+  "PowerShell"
+ ],
+ "clasif": {
+  "pts": 6,
+  "max": 8,
+  "pct": 75,
+  "requisitos": [
+   {
+    "r": "2–3+ años en soporte, atención al cliente o helpdesk",
+    "n": 2,
+    "e": "Regla de la rúbrica: años en empresa de software más soporte en Idukay"
+   },
+   {
+    "r": "Licenciatura en computación o afín",
+    "n": 1,
+    "e": "Diploma en desarrollo web"
+   },
+   {
+    "r": "Sistemas de tickets",
+    "n": 2,
+    "e": "Jira"
+   },
+   {
+    "r": "Contabilidad básica",
+    "n": 1,
+    "e": "Facturación electrónica en Idukay"
+   }
+  ],
+  "prioridad": {
+   "base": 2,
+   "ajustes": [
+    {
+     "t": "soporte técnico",
+     "v": 1
+    },
+    {
+     "t": "publicada hoy o ayer, menos de 50 solicitantes",
+     "v": 1
+    }
+   ],
+   "final": 1
+  },
+  "rubrica": "2026-12-21",
+  "filtro": "Dudoso: Markham sin modalidad"
+ },
+ "contacto": null
+}

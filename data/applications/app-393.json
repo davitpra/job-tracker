@@ -1,0 +1,87 @@
+{
+ "n": 393,
+ "empresa": "Haystack",
+ "puesto": "Customer Support Specialist",
+ "link": "https://www.linkedin.com/jobs/view/4504402269",
+ "linkedinId": "4504402269",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "45",
+ "ubicacion": "Canada",
+ "tipo": "Permanente",
+ "salario": "CA$65.000–70.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Por aplicar",
+ "encaje": "Muy alto",
+ "prioridad": 1,
+ "perfilSugerido": "Soporte técnico",
+ "modalidad": "Remoto",
+ "anios": "No indica",
+ "porQue": "Diagnostica fallas de punta a punta (APIs, base de datos, colas). Atención a clientes en Idukay. Escribe documentación y reportes de bugs claros para desarrollo.",
+ "brechas": "Soporte de alto volumen 🟡. No conoce la industria de paisajismo (deseable).",
+ "proximoPaso": "Aplicar en la web de Granum, no en Haystack: https://job-boards.greenhouse.io/granum/jobs/8920561002 (confirmar que siga abierto).",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El empleador casi seguro es Granum (LMN, SingleOps, Greenius): mismo puesto, salario e industria. Granum tiene un aviso permanente para armar una lista de candidatos, así que quizá no haya una vacante inmediata.",
+ "techReq": [],
+ "techDes": [
+  "Zendesk"
+ ],
+ "clasif": {
+  "pts": 9,
+  "max": 10,
+  "pct": 90,
+  "requisitos": [
+   {
+    "r": "Diagnosticar y resolver problemas técnicos de un software",
+    "n": 2,
+    "e": "Dueño de sistemas en producción; Sentry, logs, SQL"
+   },
+   {
+    "r": "Soporte o atención al cliente de alto volumen",
+    "n": 1,
+    "e": "Atención a clientes en Idukay; volumen no alto"
+   },
+   {
+    "r": "Comunicación clara y resolución de problemas",
+    "n": 2,
+    "e": "Explica cambios técnicos a H&S y RR. HH."
+   },
+   {
+    "r": "Aprender rápido herramientas nuevas",
+    "n": 2,
+    "e": "Logística, educación, e-commerce, salud ocupacional"
+   },
+   {
+    "r": "Licenciatura o experiencia equivalente",
+    "n": 2,
+    "e": "Diploma en desarrollo web más experiencia"
+   }
+  ],
+  "prioridad": {
+   "base": 1,
+   "ajustes": [
+    {
+     "t": "soporte técnico",
+     "v": 1
+    },
+    {
+     "t": "salario 50K+",
+     "v": 1
+    },
+    {
+     "t": "publicada hoy o ayer, menos de 50 solicitantes",
+     "v": 1
+    }
+   ],
+   "final": 1
+  },
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "salMin": 65000,
+ "salMax": 70000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

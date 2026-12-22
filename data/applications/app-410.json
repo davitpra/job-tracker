@@ -1,0 +1,29 @@
+{
+ "n": 410,
+ "empresa": "GO ROCK IT",
+ "puesto": "Soutien fonctionnel - ERP",
+ "link": "https://www.linkedin.com/jobs/view/4504890337",
+ "linkedinId": "4504890337",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-21",
+ "solicitantes": "25",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otra brecha técnica",
+  "Francés"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Montreal, aviso en francés. Soporte funcional de PeopleSoft.",
+ "techReq": [
+  "PeopleSoft"
+ ],
+ "techDes": [],
+ "anios": "1+ en ERP"
+}

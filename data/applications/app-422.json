@@ -1,0 +1,32 @@
+{
+ "n": 422,
+ "empresa": "Envision Technology Solutions",
+ "puesto": "Quality Assurance Automation Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4504067784",
+ "linkedinId": "4504067784",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-21",
+ "solicitantes": "33",
+ "ubicacion": "Richmond, British Columbia, Canada",
+ "tipo": "Contrato",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Richmond BC; 6–8 años. Mismo texto que Astra-North.",
+ "techReq": [
+  "Playwright",
+  "CI/CD",
+  "REST APIs"
+ ],
+ "techDes": [
+  "IA / LLM"
+ ],
+ "anios": "6–8"
+}

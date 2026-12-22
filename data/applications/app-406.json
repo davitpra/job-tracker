@@ -1,0 +1,25 @@
+{
+ "n": 406,
+ "empresa": "LifeLabs Medical Laboratory Services",
+ "puesto": "Lab Patient Technician - Part Time Float - London, ON",
+ "link": "https://www.linkedin.com/jobs/view/4505115730",
+ "linkedinId": "4505115730",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "london-soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "London, Ontario, Canada",
+ "tipo": "Part-time",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Técnico de laboratorio (extracciones de sangre), part-time.",
+ "techReq": [],
+ "techDes": [],
+ "anios": ""
+}

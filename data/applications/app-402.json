@@ -1,0 +1,28 @@
+{
+ "n": 402,
+ "empresa": "Scarborough Health Network",
+ "puesto": "Clinical Informatics Specialist",
+ "link": "https://www.linkedin.com/jobs/view/4504184702",
+ "linkedinId": "4504184702",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "66",
+ "ubicacion": "Scarborough, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel",
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Hospital en Scarborough; pide título en enfermería u otra profesión de salud regulada y experiencia clínica.",
+ "techReq": [],
+ "techDes": [
+  "Epic"
+ ],
+ "anios": ""
+}

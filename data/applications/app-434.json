@@ -1,0 +1,28 @@
+{
+ "n": 434,
+ "empresa": "RBC",
+ "puesto": "Senior Quality Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4489455047",
+ "linkedinId": "4489455047",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-22",
+ "solicitantes": "200",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "200+ solicitantes"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Título Senior y 6+ años; 200+ solicitantes.",
+ "techReq": [
+  "REST APIs"
+ ],
+ "techDes": [],
+ "anios": "6+"
+}

@@ -1,0 +1,102 @@
+{
+ "n": 400,
+ "empresa": "eBay",
+ "puesto": "Software Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4503124824",
+ "linkedinId": "4503124824",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-21",
+ "solicitantes": "76",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$98.800–131.900/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Evaluar",
+ "encaje": "Alto",
+ "prioridad": 1,
+ "perfilSugerido": "Full-stack",
+ "modalidad": "No indica (Toronto)",
+ "anios": "3+",
+ "porQue": "React y Node.js están en el stack. E-commerce: Claw & Soul y Shopify. Usa Claude Code a diario, que el aviso nombra.",
+ "brechas": "Modalidad no indicada: preguntar. El stack también usa Java, Scala y Marko. Licenciatura 🟡. Diseño multi-servicio y sistemas distribuidos a gran escala 🟡.",
+ "proximoPaso": "Confirmar si es híbrido en la web de empleos de eBay.",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). eBay, equipo de Advertising y Marketing Technology.",
+ "techReq": [
+  "React",
+  "Node.js",
+  "Java",
+  "Scala",
+  "SQL",
+  "IA / LLM"
+ ],
+ "techDes": [
+  "GraphQL"
+ ],
+ "clasif": {
+  "pts": 13,
+  "max": 16,
+  "pct": 81,
+  "requisitos": [
+   {
+    "r": "Licenciatura en computación o afín",
+    "n": 1,
+    "e": "Diploma en desarrollo web"
+   },
+   {
+    "r": "3+ años",
+    "n": 2,
+    "e": "~3,8 en empresa"
+   },
+   {
+    "r": "Aplicaciones web modernas a escala",
+    "n": 2,
+    "e": "React, Next.js; Kruger con 5.000+ envíos diarios"
+   },
+   {
+    "r": "Bases relacionales o NoSQL",
+    "n": 2,
+    "e": "PostgreSQL, MongoDB"
+   },
+   {
+    "r": "Diseño de sistemas y documentos técnicos",
+    "n": 1,
+    "e": "12 ADRs; no varios servicios"
+   },
+   {
+    "r": "Sistemas distribuidos escalables",
+    "n": 1,
+    "e": "Colas; no a escala de eBay"
+   },
+   {
+    "r": "Desarrollo asistido por IA",
+    "n": 2,
+    "e": "Claude Code a diario"
+   },
+   {
+    "r": "Llevar el trabajo de punta a punta",
+    "n": 2,
+    "e": "Desarrollador único"
+   }
+  ],
+  "prioridad": {
+   "base": 1,
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    }
+   ],
+   "final": 1
+  },
+  "rubrica": "2026-12-21",
+  "filtro": "Dudoso: Toronto sin modalidad"
+ },
+ "contacto": null,
+ "salMin": 98800,
+ "salMax": 131900,
+ "moneda": "CAD",
+ "periodo": "año"
+}

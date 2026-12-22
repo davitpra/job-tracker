@@ -1,0 +1,25 @@
+{
+ "n": 415,
+ "empresa": "General Dynamics Land Systems–Canada",
+ "puesto": "Specialist, Trainer Maintenance",
+ "link": "https://www.linkedin.com/jobs/view/4505139653",
+ "linkedinId": "4505139653",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "london-soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "London, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Entrenador de mantenimiento de vehículos militares; exige calificación militar.",
+ "techReq": [],
+ "techDes": [],
+ "anios": "3–5"
+}

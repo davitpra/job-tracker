@@ -1,0 +1,30 @@
+{
+ "n": 424,
+ "empresa": "HRConnects",
+ "puesto": "Bilingual IVR Automation Tester",
+ "link": "https://www.linkedin.com/jobs/view/4504859830",
+ "linkedinId": "4504859830",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-21",
+ "solicitantes": "25",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Francés",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Inglés y francés fluidos obligatorios; 4+ años con IVR y Cyara Velocity.",
+ "techReq": [
+  "Cyara Velocity"
+ ],
+ "techDes": [
+  "CI/CD"
+ ],
+ "anios": "4+"
+}

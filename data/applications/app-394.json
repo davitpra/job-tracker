@@ -1,0 +1,100 @@
+{
+ "n": 394,
+ "empresa": "EverCommerce",
+ "puesto": "Everpro - Joist Activation & Payments Specialist (Remote Canada)",
+ "link": "https://www.linkedin.com/jobs/view/4505110960",
+ "linkedinId": "4505110960",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "44",
+ "ubicacion": "Canada",
+ "tipo": "Permanente",
+ "salario": "CA$79.000–93.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Por aplicar",
+ "encaje": "Medio",
+ "prioridad": 1,
+ "perfilSugerido": "Implementación",
+ "modalidad": "Remoto",
+ "anios": "2+ de trato con clientes en SaaS",
+ "porQue": "Guió a los usuarios del piloto de Greenhouses en la instalación y configuración. Facturación electrónica en Idukay (60–70 facturas al mes). Experiencia propia con flujos de cotización y trabajo de campo. Exige poder trabajar en Canadá sin patrocinio: lo cumple.",
+ "brechas": "2+ años de trato con clientes en SaaS 🟡. Parte del rol es promover Joist Payments (venta consultiva) 🟡. Manejo de clientes molestos 🟡. Posibles viajes a Denver.",
+ "proximoPaso": "Aplicar en la web de EverCommerce: https://www.evercommerce.com/about-us/careers/",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). EverCommerce (EverPro, producto Joist).",
+ "techReq": [],
+ "techDes": [],
+ "clasif": {
+  "pts": 12,
+  "max": 16,
+  "pct": 75,
+  "requisitos": [
+   {
+    "r": "2+ años con clientes en soporte, onboarding o customer success SaaS",
+    "n": 1,
+    "e": "Soporte a clientes en Idukay; onboarding del piloto de Greenhouses"
+   },
+   {
+    "r": "Conversaciones consultivas que llevan a adoptar el producto",
+    "n": 1,
+    "e": "Requisitos con usuarios; no ventas"
+   },
+   {
+    "r": "Aprender flujos de software y explicarlos",
+    "n": 2,
+    "e": "Guió a los usuarios en instalar y configurar la PWA"
+   },
+   {
+    "r": "Hablar de facturación, cobros y pagos con dueños de negocio",
+    "n": 1,
+    "e": "Facturación electrónica en Idukay; clientes pequeños"
+   },
+   {
+    "r": "Troubleshooting y manejo de clientes molestos",
+    "n": 1,
+    "e": "Troubleshooting sí; lo segundo no figura en el CV"
+   },
+   {
+    "r": "Seguimiento de procesos de varios pasos",
+    "n": 2,
+    "e": "Varios proyectos a la vez como independiente"
+   },
+   {
+    "r": "Comunicación profesional",
+    "n": 2,
+    "e": "Inglés profesional"
+   },
+   {
+    "r": "Autorizado para trabajar sin patrocinio",
+    "n": 2,
+    "e": "Residente en Canadá"
+   }
+  ],
+  "prioridad": {
+   "base": 2,
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    },
+    {
+     "t": "publicada hoy o ayer, menos de 50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "residencia",
+     "v": 1
+    }
+   ],
+   "final": 1
+  },
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "salMin": 79000,
+ "salMax": 93000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

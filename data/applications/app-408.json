@@ -1,0 +1,28 @@
+{
+ "n": 408,
+ "empresa": "Generix",
+ "puesto": "Analyste principal en support applicatif - (CNP : 21222)",
+ "link": "https://www.linkedin.com/jobs/view/4472734839",
+ "linkedinId": "4472734839",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Montreal. Pide 24 meses con un WMS y leer código Java.",
+ "techReq": [
+  "Java"
+ ],
+ "techDes": [],
+ "anios": "2+"
+}

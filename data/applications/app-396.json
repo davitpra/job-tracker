@@ -1,0 +1,107 @@
+{
+ "n": 396,
+ "empresa": "SoTalent",
+ "puesto": "Software Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4503118628",
+ "linkedinId": "4503118628",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-21",
+ "solicitantes": "104",
+ "ubicacion": "Canada",
+ "tipo": "Permanente",
+ "salario": "CA$90.000–120.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Por aplicar",
+ "encaje": "Muy alto",
+ "prioridad": 1,
+ "perfilSugerido": "Full-stack",
+ "modalidad": "Remoto",
+ "anios": "4+ (3+ con Node/TS/React)",
+ "porQue": "Node.js, TypeScript y React son su stack principal. Tests con Jest, Cypress e integración en CI. Lleva funciones de punta a punta sin supervisión.",
+ "brechas": "4+ años de desarrollo comercial 🟡 (en empresa, 3,8). \"III\" es nivel intermedio-alto. 104 solicitantes.",
+ "proximoPaso": "Aplicar en la web de Pearson, no en SoTalent: https://pearson.jobs/virtual-can/software-engineer-iii/53B28F3EFE694675B8E3D69643F861F0/job/ (Req 25972).",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia SoTalent. El empleador casi seguro es Pearson: mismos requisitos, casi con las mismas palabras. El salario sale del aviso de Pearson en edtech.com, no del de LinkedIn. Publicado por Pearson hacia el 16 dic.",
+ "techReq": [
+  "Node.js",
+  "TypeScript",
+  "React",
+  "JavaScript"
+ ],
+ "techDes": [],
+ "clasif": {
+  "pts": 19,
+  "max": 20,
+  "pct": 95,
+  "requisitos": [
+   {
+    "r": "Licenciatura en computación o experiencia equivalente",
+    "n": 2,
+    "e": "Diploma en desarrollo web más experiencia"
+   },
+   {
+    "r": "4+ años de desarrollo comercial",
+    "n": 1,
+    "e": "~3,8 en empresa"
+   },
+   {
+    "r": "3+ años de SaaS con Node.js, TypeScript y React",
+    "n": 2,
+    "e": "Idukay, Kruger, Delphi y proyectos propios"
+   },
+   {
+    "r": "Dominio de JS, TS, Node.js y React",
+    "n": 2,
+    "e": "Stack principal"
+   },
+   {
+    "r": "Entregar funciones de forma independiente",
+    "n": 2,
+    "e": "Desarrollador único en Greenhouses"
+   },
+   {
+    "r": "Tests automatizados",
+    "n": 2,
+    "e": "Jest, Cypress, integración en CI"
+   },
+   {
+    "r": "OOP y código limpio",
+    "n": 2,
+    "e": "NestJS, monolito modular"
+   },
+   {
+    "r": "Prácticas DevOps",
+    "n": 2,
+    "e": "Docker, GitHub Actions"
+   },
+   {
+    "r": "Arquitectura del sistema",
+    "n": 2,
+    "e": "12 ADRs"
+   },
+   {
+    "r": "Agile y equipos multidisciplinarios",
+    "n": 2,
+    "e": "Kruger, Delphi"
+   }
+  ],
+  "prioridad": {
+   "base": 1,
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    }
+   ],
+   "final": 1
+  },
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "salMin": 90000,
+ "salMax": 120000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

@@ -1,0 +1,32 @@
+{
+ "n": 431,
+ "empresa": "Matador",
+ "puesto": "Ingénieur(e) senior(e) | Senior Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4505186523",
+ "linkedinId": "4505186523",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Laval, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Laval QC, híbrido, título Senior.",
+ "techReq": [
+  "Node.js",
+  "TypeScript",
+  "Python"
+ ],
+ "techDes": [
+  "IA / LLM"
+ ],
+ "anios": ""
+}

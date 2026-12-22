@@ -1,0 +1,30 @@
+{
+ "n": 425,
+ "empresa": "Explorance",
+ "puesto": "Quality Assurance Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4504879879",
+ "linkedinId": "4504879879",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-21",
+ "solicitantes": "25",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Montreal, presencial 5 días.",
+ "techReq": [
+  "REST APIs",
+  "SQL"
+ ],
+ "techDes": [
+  "CI/CD"
+ ],
+ "anios": ""
+}

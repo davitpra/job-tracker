@@ -1,0 +1,34 @@
+{
+ "n": 423,
+ "empresa": "Solink",
+ "puesto": "QA Engineer III (Internal Systems)",
+ "link": "https://www.linkedin.com/jobs/view/4504881823",
+ "linkedinId": "4504881823",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-21",
+ "solicitantes": "33",
+ "ubicacion": "Ottawa, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$86,203.00/yr - CA$102,366.00/yr",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Remoto en Canadá, pero es nivel Senior: 5+ años de QA y Salesforce obligatorio.",
+ "techReq": [
+  "CI/CD",
+  "Salesforce",
+  "REST APIs"
+ ],
+ "techDes": [],
+ "anios": "5+",
+ "salMin": 86203,
+ "salMax": 102366,
+ "moneda": "CAD",
+ "periodo": "año"
+}

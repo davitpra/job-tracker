@@ -1,0 +1,81 @@
+{
+ "n": 395,
+ "empresa": "Haystack",
+ "puesto": "Implementation Manager",
+ "link": "https://www.linkedin.com/jobs/view/4504090872",
+ "linkedinId": "4504090872",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Canada",
+ "tipo": "Permanente",
+ "salario": "CA$80.000–100.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Por aplicar",
+ "encaje": "Medio",
+ "prioridad": 1,
+ "perfilSugerido": "Implementación",
+ "modalidad": "Remoto",
+ "anios": "3–6 en implementación de software",
+ "porQue": "Integraciones entre sistemas (facturación electrónica en Idukay, Shopify). Levantó requisitos y flujos de trabajo con H&S y RR. HH. Capacitó a los usuarios de un piloto.",
+ "brechas": "3–6 años de implementación 🟡: no tuvo ese cargo. 15–20 implementaciones simultáneas 🟡. Capacitación formal 🟡. Flujos de compras y contabilidad poco presentes en el CV.",
+ "proximoPaso": "Averiguar quién es el empleador antes de aplicar por Haystack.",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. Cliente no revelado: tecnología para construcción, con equity.",
+ "techReq": [],
+ "techDes": [],
+ "clasif": {
+  "pts": 7,
+  "max": 10,
+  "pct": 70,
+  "requisitos": [
+   {
+    "r": "3–6 años implementando software empresarial",
+    "n": 1,
+    "e": "~3,8 años en empresas de software, sin el cargo de implementación"
+   },
+   {
+    "r": "Gestión de muchos proyectos a la vez",
+    "n": 1,
+    "e": "Varios clientes como independiente; no 15–20"
+   },
+   {
+    "r": "Integraciones y flujos de negocio",
+    "n": 2,
+    "e": "Facturación electrónica, Shopify, webhooks"
+   },
+   {
+    "r": "Dar capacitación",
+    "n": 1,
+    "e": "Piloto de Greenhouses"
+   },
+   {
+    "r": "Viajes ocasionales a clientes",
+    "n": 2,
+    "e": "Sin impedimento"
+   }
+  ],
+  "prioridad": {
+   "base": 2,
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    },
+    {
+     "t": "publicada hoy o ayer, menos de 50 solicitantes",
+     "v": 1
+    }
+   ],
+   "final": 1
+  },
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "salMin": 80000,
+ "salMax": 100000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

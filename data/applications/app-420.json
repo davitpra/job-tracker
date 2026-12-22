@@ -1,0 +1,29 @@
+{
+ "n": 420,
+ "empresa": "Atlassian",
+ "puesto": "Senior Solution Consultant, Cloud Platform",
+ "link": "https://www.linkedin.com/jobs/view/4503169477",
+ "linkedinId": "4503169477",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T12:47:24Z",
+ "estado": "Descartada",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Título Senior; 6–8 años en SaaS.",
+ "techReq": [
+  "Jira"
+ ],
+ "techDes": [
+  "IA / LLM"
+ ],
+ "anios": "6–8"
+}
