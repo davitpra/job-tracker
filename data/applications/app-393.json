@@ -1,6 +1,6 @@
 {
  "n": 393,
- "empresa": "Haystack",
+ "empresa": "Granum (vía Haystack)",
  "puesto": "Customer Support Specialist",
  "link": "https://www.linkedin.com/jobs/view/4504402269",
  "linkedinId": "4504402269",
@@ -11,9 +11,9 @@
  "ubicacion": "Canada",
  "tipo": "Permanente",
  "salario": "CA$65.000–70.000/año",
- "cvAdaptada": "No",
+ "cvAdaptada": "Sí",
  "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T12:47:24Z",
+ "updatedAt": "2026-12-22T13:46:00Z",
  "estado": "Por aplicar",
  "encaje": "Muy alto",
  "prioridad": 1,
@@ -21,46 +21,17 @@
  "modalidad": "Remoto",
  "anios": "No indica",
  "porQue": "Diagnostica fallas de punta a punta (APIs, base de datos, colas). Atención a clientes en Idukay. Escribe documentación y reportes de bugs claros para desarrollo.",
- "brechas": "Soporte de alto volumen 🟡. No conoce la industria de paisajismo (deseable).",
+ "brechas": "Sin Intercom ni industria de paisajismo o arbolado (los dos deseables). Riesgo de sobrecalificación: viene de desarrollo.",
  "proximoPaso": "Aplicar en la web de Granum, no en Haystack: https://job-boards.greenhouse.io/granum/jobs/8920561002 (confirmar que siga abierto).",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El empleador casi seguro es Granum (LMN, SingleOps, Greenius): mismo puesto, salario e industria. Granum tiene un aviso permanente para armar una lista de candidatos, así que quizá no haya una vacante inmediata.",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El empleador casi seguro es Granum (LMN, SingleOps, Greenius): mismo puesto, salario e industria. Granum tiene un aviso permanente para armar una lista de candidatos, así que quizá no haya una vacante inmediata.\n2026-12-22: David pasó el texto del aviso de Granum. CV Support & QA adaptado (título Customer Support Specialist | Software Developer, 1 página; ATS 16/16). Materiales en job-tracker/aplicaciones/app-393_granum/.",
  "techReq": [],
  "techDes": [
   "Zendesk"
  ],
  "clasif": {
-  "pts": 9,
   "max": 10,
-  "pct": 90,
-  "requisitos": [
-   {
-    "r": "Diagnosticar y resolver problemas técnicos de un software",
-    "n": 2,
-    "e": "Dueño de sistemas en producción; Sentry, logs, SQL"
-   },
-   {
-    "r": "Soporte o atención al cliente de alto volumen",
-    "n": 1,
-    "e": "Atención a clientes en Idukay; volumen no alto"
-   },
-   {
-    "r": "Comunicación clara y resolución de problemas",
-    "n": 2,
-    "e": "Explica cambios técnicos a H&S y RR. HH."
-   },
-   {
-    "r": "Aprender rápido herramientas nuevas",
-    "n": 2,
-    "e": "Logística, educación, e-commerce, salud ocupacional"
-   },
-   {
-    "r": "Licenciatura o experiencia equivalente",
-    "n": 2,
-    "e": "Diploma en desarrollo web más experiencia"
-   }
-  ],
+  "pct": 100,
   "prioridad": {
-   "base": 1,
    "ajustes": [
     {
      "t": "soporte técnico",
@@ -75,8 +46,37 @@
      "v": 1
     }
    ],
+   "base": 1,
    "final": 1
   },
+  "pts": 10,
+  "requisitos": [
+   {
+    "e": "Dueño de sistemas en producción; Sentry, logs, SQL",
+    "n": 2,
+    "r": "Diagnosticar y resolver problemas técnicos de un software"
+   },
+   {
+    "e": "Soporte B2B de alto volumen en Idukay, producto SaaS (confirmado por David el 2026-12-22)",
+    "n": 2,
+    "r": "Soporte o atención al cliente de alto volumen"
+   },
+   {
+    "e": "Explica cambios técnicos a H&S y RR. HH.",
+    "n": 2,
+    "r": "Comunicación clara y resolución de problemas"
+   },
+   {
+    "e": "Logística, educación, e-commerce, salud ocupacional",
+    "n": 2,
+    "r": "Aprender rápido herramientas nuevas"
+   },
+   {
+    "e": "Diploma en desarrollo web más experiencia",
+    "n": 2,
+    "r": "Licenciatura o experiencia equivalente"
+   }
+  ],
   "rubrica": "2026-12-21"
  },
  "contacto": null,
