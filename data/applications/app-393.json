@@ -13,7 +13,7 @@
  "salario": "CA$65.000–70.000/año",
  "cvAdaptada": "Sí",
  "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T13:46:00Z",
+ "updatedAt": "2026-12-22T13:48:17Z",
  "estado": "Por aplicar",
  "encaje": "Muy alto",
  "prioridad": 1,
@@ -23,7 +23,7 @@
  "porQue": "Diagnostica fallas de punta a punta (APIs, base de datos, colas). Atención a clientes en Idukay. Escribe documentación y reportes de bugs claros para desarrollo.",
  "brechas": "Sin Intercom ni industria de paisajismo o arbolado (los dos deseables). Riesgo de sobrecalificación: viene de desarrollo.",
  "proximoPaso": "Aplicar en la web de Granum, no en Haystack: https://job-boards.greenhouse.io/granum/jobs/8920561002 (confirmar que siga abierto).",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El empleador casi seguro es Granum (LMN, SingleOps, Greenius): mismo puesto, salario e industria. Granum tiene un aviso permanente para armar una lista de candidatos, así que quizá no haya una vacante inmediata.\n2026-12-22: David pasó el texto del aviso de Granum. CV Support & QA adaptado (título Customer Support Specialist | Software Developer, 1 página; ATS 16/16). Materiales en job-tracker/aplicaciones/app-393_granum/.",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El empleador casi seguro es Granum (LMN, SingleOps, Greenius): mismo puesto, salario e industria. Granum tiene un aviso permanente para armar una lista de candidatos, así que quizá no haya una vacante inmediata.\n2026-12-22: David pasó el texto del aviso de Granum. CV Support & QA adaptado (título Customer Support Specialist | Software Developer, 1 página; ATS 16/16). Con cover letter (li-human PASS 77). Materiales en job-tracker/aplicaciones/app-393_granum/.",
  "techReq": [],
  "techDes": [
   "Zendesk"
