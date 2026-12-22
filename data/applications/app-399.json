@@ -13,8 +13,8 @@
  "salario": "",
  "cvAdaptada": "Sí",
  "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T14:44:00Z",
- "estado": "Evaluar",
+ "updatedAt": "2026-12-22T14:45:00Z",
+ "estado": "Aplicado",
  "encaje": "Alto",
  "prioridad": 1,
  "perfilSugerido": "IA aplicada",
@@ -22,8 +22,8 @@
  "anios": "No indica",
  "porQue": "Lleva el problema del usuario al despliegue: Greenhouses fue eso. TypeScript/React, SQL e integraciones. El aviso acepta ingenieros sin el título de FDE.",
  "brechas": "Modalidad no indicada: preguntar. Python 🟡. IA con evaluación rigurosa 🟡. Sin experiencia en manufactura. El aviso avisa de fines de semana ocasionales. No indica años ni nivel.",
- "proximoPaso": "Confirmar antes de aplicar si es remoto o híbrido en Toronto y cuánto se viaja a clientes.",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Axion (Axion Ray). Primer equipo de FDE.\n2026-12-22: CV adaptado (1 página). La versión Senior del mismo puesto, publicada en octubre, era en Nueva York o San Francisco con 25-50 % de viaje.",
+ "proximoPaso": "Aplicar en la web de la empresa (si no fue ahí donde se aplicó). Después: buscar en LinkedIn a un recruiter o al Head of Strategic Accounts de Axion, escribirle y preguntar la modalidad y los viajes. Revisar el correo a los 7 y 14 días (29 dic y 5 ene).",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Axion (Axion Ray). Primer equipo de FDE.\n2026-12-22: CV adaptado (1 página; ATS 23/23). La versión Senior del mismo puesto, publicada en octubre, era en Nueva York o San Francisco con 25-50 % de viaje. Materiales en job-tracker/aplicaciones/app-399_axion/.\n2026-12-22: aplicado con el CV adaptado. Falta que David confirme la plataforma.",
  "techReq": [
   "Python",
   "SQL",
@@ -161,7 +161,9 @@
     }
    ],
    "resumen": "Una página, orientado a FDE: del problema del cliente al despliegue, integraciones de datos, IA evaluada y operaciones.",
-   "subidoEl": "2026-12-22T14:43:00Z"
+   "subidoEl": "2026-12-22T14:55:00Z"
   }
- ]
+ ],
+ "fechaAplicacion": "2026-12-22",
+ "rolObjetivo": "IA aplicada"
 }
