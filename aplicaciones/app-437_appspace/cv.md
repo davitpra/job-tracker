@@ -25,7 +25,6 @@ Systems for small businesses, from requirements to support. I check AI agent out
 - Ran integration tests in CI, set up Sentry alerts and documented build decisions in **12 ADRs**.
 
 #### ClawPuzzle · AI personalization platform for Puzzle Salvaje, Ecuador | Aug 2026 – Oct 2026
-- Connected the personalization flow to the Shopify store through its GraphQL API.
 - Built an MCP server that lets AI agents work with Shopify, Meta Ads and Google Analytics 4.
 
 #### Meal Ordering System · Horizon Place care residence, London, ON | Mar 2024 – Aug 2024
@@ -42,7 +41,7 @@ Kruger Corp | Quito, Ecuador
 
 ### Software Developer | Jan 2020 – Oct 2021
 Idukay | Quito, Ecuador
-- Onboarded and supported business customers of a SaaS training platform, setting up their accounts and access and migrating their account data, with HubSpot as the CRM.
+- Onboarded and supported business customers of a SaaS training platform: set up accounts and access, and migrated account data.
 - Integrated e-invoicing with Ecuador's tax authority, handling status and errors for **60–70 invoices per month**.
 
 ## EDUCATION
