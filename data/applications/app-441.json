@@ -56,19 +56,21 @@
  "cvAdaptada": "Sí",
  "empresa": "Gorgias",
  "encaje": "Muy alto",
- "estado": "Evaluar",
+ "estado": "Aplicado",
+ "fechaAplicacion": "2026-12-23",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4496540814",
  "linkedinId": "4496540814",
  "modalidad": "Por confirmar (Toronto)",
  "n": 441,
- "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Salario visto fuera de LinkedIn: 139.000–154.000 al año; unos sitios dicen USD y otros CAD.\n2026-12-23: CV adaptado desde el CV maestro (1 página) y respaldado. Brechas: Gorgias u otro helpdesk y plataformas de voz.",
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Salario visto fuera de LinkedIn: 139.000–154.000 al año; unos sitios dicen USD y otros CAD.\n2026-12-23: CV adaptado desde el CV maestro (1 página) y respaldado. Brechas: Gorgias u otro helpdesk y plataformas de voz.\n2026-12-23: aplicado con el CV adaptado. Falta que David confirme la plataforma.",
  "perfilSugerido": "IA aplicada",
  "porQue": "Construye con Claude Code sobre Shopify, su terreno en Claw & Soul. Valoran lo construido por cuenta propia y no exigen título.",
  "prioridad": 1,
- "proximoPaso": "Confirmar la modalidad en la web de Gorgias o con un recruiter. Si es híbrido, aplicar con el CV maestro.",
+ "proximoPaso": "Aplicar en la web de la empresa (si se aplicó solo por LinkedIn; falta que David confirme dónde aplicó). Después: escribir a un recruiter o a alguien de Forward Deployed Engineering de Gorgias y preguntar la modalidad. Revisar el correo a los 7 y 14 días (30 dic y 6 ene).",
  "publicada": "2026-12-22",
  "puesto": "Forward Deployed Engineer",
+ "rolObjetivo": "IA aplicada",
  "salario": "",
  "solicitantes": "166",
  "techDes": [
@@ -80,5 +82,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, Ontario, Canada",
- "updatedAt": "2026-12-23T14:57:50Z"
+ "updatedAt": "2026-12-23T14:59:30Z"
 }
