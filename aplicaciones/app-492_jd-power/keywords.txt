@@ -1,0 +1,39 @@
+# required
+Customer Support
+Technical Support
+Troubleshooting
+CRM
+ticketing systems|ticketing
+Case management|cases
+Escalations
+APIs|API
+access
+data
+software
+Documentation|documented
+Knowledge articles
+SaaS
+Diploma
+# preferred
+REST APIs|REST
+SOAP
+JSON
+XML
+SQL
+web services
+Jira
+Authentication
+Authorization
+Incident management
+automotive
+vehicle data
+OEM|OEMs
+dealerships
+# gaps
+Salesforce Service Cloud
+ServiceNow
+ITIL
+SLA|SLAs
+VIN decoding
+incentives
+French

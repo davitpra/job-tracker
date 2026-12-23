@@ -1,0 +1,162 @@
+{
+ "anios": "1–3",
+ "brechas": "Sin Salesforce Service Cloud, ServiceNow, ITIL, SLA, VIN ni francés (todos deseables). No ofrece patrocinio.",
+ "clasif": {
+  "max": 12,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "soporte técnico",
+     "v": 1
+    },
+    {
+     "t": "salario ≈25 CAD/h",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 12,
+  "requisitos": [
+   {
+    "e": "Diploma de Fanshawe",
+    "n": 2,
+    "r": "Estudios postsecundarios en TI o equivalente"
+   },
+   {
+    "e": "Soporte en Idukay (~1 año) más desarrollo en empresa (~3,8 años)",
+    "n": 2,
+    "r": "1–3 años en soporte, preferible con software"
+   },
+   {
+    "e": "Caso del repartidor en Kruger",
+    "n": 2,
+    "r": "Análisis, troubleshooting y comunicación"
+   },
+   {
+    "e": "Proyectos independientes; equipos en Kruger y Delphi",
+    "n": 2,
+    "r": "Prioridades, autonomía y trabajo con otros equipos"
+   },
+   {
+    "e": "Datadog, Sentry; 12 ADRs",
+    "n": 2,
+    "r": "Investigar problemas de software o datos y documentarlos"
+   },
+   {
+    "e": "HubSpot y Jira",
+    "n": 2,
+    "r": "CRM y sistemas de tickets"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-23T18:44:00Z",
+ "cvAdaptada": "Sí",
+ "cvVersiones": [
+  {
+   "archivo": "Resume - David Prado - JD Power.pdf",
+   "assetId": "189585ba5a09a9bb970ce255a5d95274",
+   "base": "Support & QA (master-cv-support-qa.md)",
+   "cambios": [
+    {
+     "s": "Título",
+     "t": "h"
+    },
+    {
+     "s": "Technical Support & QA Specialist",
+     "t": "-"
+    },
+    {
+     "s": "Customer Support Specialist",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL SUMMARY",
+     "t": "h"
+    },
+    {
+     "s": "I know systems from the inside (APIs, databases, queues, webhooks), so I can trace an issue to its cause and explain it in plain words. I test with Jest and Cypress, track work in Jira tickets, and have given customer support in Spanish.",
+     "t": "-"
+    },
+    {
+     "s": "I’ve given high-volume customer support for a SaaS platform and worked on automotive software. I troubleshoot API and data issues, find the cause and explain it in plain words.",
+     "t": "+"
+    },
+    {
+     "s": "TECHNICAL SKILLS",
+     "t": "h"
+    },
+    {
+     "s": "Soporte, testing y QA, troubleshooting, web, plataformas",
+     "t": "-"
+    },
+    {
+     "s": "Customer & technical support, APIs & data (SOAP, XML), Access & monitoring, Documentation, Tools",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL EXPERIENCE",
+     "t": "h"
+    },
+    {
+     "s": "Greenhouses: supported ~30 pilot users in English, from installation to setup.",
+     "t": "+"
+    },
+    {
+     "s": "Delphi: Lighthouse de 45 a 90, SEO y accesibilidad",
+     "t": "-"
+    },
+    {
+     "s": "Delphi: REST APIs for an automotive parts catalog and store locator, vehicle data (make, model, year), OEMs and dealerships.",
+     "t": "+"
+    },
+    {
+     "s": "Kruger: production incidents; traced a client’s missing orders to a courier losing internet and built an offline mode with the team.",
+     "t": "+"
+    },
+    {
+     "s": "Idukay: about a year of high-volume support to business clients of a SaaS platform; SOAP/XML web services.",
+     "t": "+"
+    }
+   ],
+   "resumen": "1 página. Título Customer Support Specialist. Resumen y habilidades hacia soporte, APIs y datos, con lo automotriz de Delphi. ATS 100% (15/15). Sin Salesforce, ServiceNow, ITIL, SLA, VIN ni francés.",
+   "subidoEl": "2026-12-23T18:44:00Z"
+  }
+ ],
+ "empresa": "J.D. Power",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "London Tech Jobs",
+ "link": "https://jdpa.wd501.myworkdayjobs.com/en-US/JDPower/job/Remote-Canada/Customer-Support-Specialist_R-100626",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 492,
+ "notas": "2026-12-23: David trajo la oferta (R-100626). CV Support & QA adaptado (1 página; ATS 15/15 obligatorias, 14/14 deseables cubribles). Ya aplicó a Applied AI Engineer en J.D. Power el 2026-10-08. Materiales en job-tracker/aplicaciones/app-492_jd-power/.",
+ "perfilSugerido": "Soporte técnico",
+ "periodo": "hora",
+ "porQue": "Soporte a clientes de un SaaS en Idukay; Delphi es automotriz (catálogo de partes, datos de vehículos, OEM y concesionarios); APIs REST y SOAP, XML y SQL.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar en la web de J.D. Power (Workday); ya tiene perfil de candidato.",
+ "publicada": "2026-12-18",
+ "puesto": "Customer Support Specialist",
+ "salMax": 25,
+ "salMin": 24,
+ "salario": "CA$24–25/h",
+ "solicitantes": "",
+ "stack": "Soporte de aplicaciones, APIs y datos automotrices; CRM y tickets; REST/SOAP, JSON/XML, SQL; Salesforce Service Cloud, Jira, ServiceNow",
+ "techDes": [
+  "REST APIs",
+  "SQL",
+  "Jira",
+  "Salesforce",
+  "ServiceNow"
+ ],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto Canadá (London, ON según London Tech Jobs)",
+ "updatedAt": "2026-12-23T18:44:00Z"
+}
