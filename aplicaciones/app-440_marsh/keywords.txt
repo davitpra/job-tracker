@@ -1,0 +1,37 @@
+# required
+full-stack
+Agentic AI
+AI-native
+AI-assisted
+AI agents | agents
+MERN
+React
+Node.js
+Express
+MongoDB
+Kubernetes
+cloud
+deployment | deployed
+end to end | end-to-end
+discovery
+prototype | prototyping
+production
+requirements
+stakeholders
+solution design
+APIs
+third-party platforms
+vendor
+workflow | workflows
+data flows
+integration
+architecture
+guiding | guidance
+# preferred
+business-critical
+automation | Power Automate
+Azure
+AWS
+security | OAuth/OIDC
+# gaps
+global environments

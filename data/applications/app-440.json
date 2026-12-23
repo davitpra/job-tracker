@@ -1,77 +1,140 @@
 {
- "n": 440,
+ "anios": "No indica",
+ "brechas": "Sin experiencia confirmada en entornos globales de gran escala. De los motores de flujos solo ha usado Power Automate. El aviso no indica años ni salario: puede apuntar a un perfil senior. 107 solicitantes. 3 días por semana en Toronto desde London.",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 10,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 10,
+  "requisitos": [
+   {
+    "e": "Greenhouses, Claw & Soul, Kruger",
+    "n": 2,
+    "r": "Full-stack con aplicaciones reales entregadas"
+   },
+   {
+    "e": "Desplegaba sus servicios en Kubernetes en Kruger; AWS Lambda en Claw & Soul",
+    "n": 2,
+    "r": "Desplegar en la nube, de preferencia con Kubernetes"
+   },
+   {
+    "e": "Desarrollador único en Greenhouses",
+    "n": 2,
+    "r": "Entrega de punta a punta, del descubrimiento a producción"
+   },
+   {
+    "e": "fal.ai en producción; servidor MCP; Claude Code y Codex",
+    "n": 2,
+    "r": "Soluciones con IA y herramientas de desarrollo con IA"
+   },
+   {
+    "e": "React, Node.js/NestJS y PostgreSQL; plataforma MERN en Idukay",
+    "n": 2,
+    "r": "MERN o equivalente"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-23T12:40:00Z",
+ "cvAdaptada": "Sí",
+ "cvVersiones": [
+  {
+   "archivo": "Resume - David Prado - Marsh.pdf",
+   "assetId": "a2acc44b278d772545c18f2ee21c3238",
+   "base": "Resume - David Prado Master EN NUEVO (master-cv.md)",
+   "cambios": [
+    {
+     "s": "Título",
+     "t": "h"
+    },
+    {
+     "s": "Senior Full-Stack Developer",
+     "t": "-"
+    },
+    {
+     "s": "Full-Stack Engineer | Agentic AI",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL SUMMARY",
+     "t": "h"
+    },
+    {
+     "s": "I build AI-native applications and agents, and take them end to end from discovery and prototype to cloud deployment and support. I use Claude Code and Codex daily, with specs and tests keeping the output reviewable.",
+     "t": "+"
+    },
+    {
+     "s": "TECHNICAL SKILLS",
+     "t": "h"
+    },
+    {
+     "s": "10 líneas del maestro",
+     "t": "-"
+    },
+    {
+     "s": "6 líneas: Full-stack (MERN), Agentic AI, AI-assisted development, Cloud & DevOps, Integration & workflows (con Power Automate), Design & quality",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL EXPERIENCE",
+     "t": "h"
+    },
+    {
+     "s": "Independiente: servidor MCP que conecta agentes de IA con Shopify, Meta Ads y Google Analytics 4 (ClawPuzzle)",
+     "t": "+"
+    },
+    {
+     "s": "Claw & Soul: Deployed AWS Lambda functions for Shopify webhooks, image processing and AI calls",
+     "t": "+"
+    },
+    {
+     "s": "Kruger: Deployed my services to Kubernetes and supported them in production, checking logs, pods and restarts. Evaluated vendor products and mapped data flows and dependencies.",
+     "t": "+"
+    },
+    {
+     "s": "ClawPuzzle como proyecto aparte, Meal Ordering System, programa LeapIN y Platzi",
+     "t": "-"
+    }
+   ],
+   "resumen": "1 página. Título Full-Stack Engineer | Agentic AI. Resumen y habilidades hacia agentes, MCP, MERN, Kubernetes y nube. ATS 100% (28/28). Brecha: global environments.",
+   "subidoEl": "2026-12-23T14:01:00Z"
+  }
+ ],
  "empresa": "Marsh",
- "puesto": "Agentic AI Engineer",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4505433476",
  "linkedinId": "4505433476",
- "fuente": "LinkedIn (Apify)",
- "busqueda": "backend",
+ "modalidad": "Híbrido, 3 días en Toronto",
+ "n": 440,
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Varias vacantes en Toronto.\n2026-12-23: David confirmó que en Kruger desplegaba sus servicios en Kubernetes y miraba logs, pods y reinicios (nubes: AKS y EC2). CV adaptado y respaldado.",
+ "perfilSugerido": "IA aplicada",
+ "porQue": "Pide React, Node.js y llevar aplicaciones del prototipo a producción, que es lo que hizo solo en Greenhouses. IA en producción en Claw & Soul.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar en la web de Marsh (R_376936) con el CV maestro. Después, escribir a un recruiter de Marsh Technology.",
  "publicada": "2026-12-22",
- "solicitantes": "107",
- "ubicacion": "Toronto, Ontario, Canada",
- "tipo": "Permanente",
+ "puesto": "Agentic AI Engineer",
  "salario": "",
- "cvAdaptada": "No",
- "createdAt": "2026-12-23T12:40:00Z",
- "updatedAt": "2026-12-23T12:40:00Z",
+ "solicitantes": "107",
+ "techDes": [
+  "Kubernetes",
+  "Express",
+  "MongoDB"
+ ],
  "techReq": [
   "React",
   "Node.js",
   "IA / LLM",
   "REST APIs"
  ],
- "techDes": [
-  "Kubernetes",
-  "Express",
-  "MongoDB"
- ],
- "estado": "Por aplicar",
- "anios": "No indica",
- "encaje": "Muy alto",
- "prioridad": 1,
- "modalidad": "Híbrido, 3 días en Toronto",
- "perfilSugerido": "IA aplicada",
- "porQue": "Pide React, Node.js y llevar aplicaciones del prototipo a producción, que es lo que hizo solo en Greenhouses. IA en producción en Claw & Soul.",
- "brechas": "Kubernetes 🟡 (confirmar qué usó en Kruger). El aviso no indica años ni salario: puede apuntar a un perfil senior. 107 solicitantes. 3 días por semana en Toronto desde London.",
- "proximoPaso": "Aplicar en la web de Marsh (R_376936) con el CV maestro. Después, escribir a un recruiter de Marsh Technology.",
- "contacto": null,
- "clasif": {
-  "pts": 9,
-  "max": 10,
-  "pct": 90,
-  "requisitos": [
-   {
-    "r": "Full-stack con aplicaciones reales entregadas",
-    "n": 2,
-    "e": "Greenhouses, Claw & Soul, Kruger"
-   },
-   {
-    "r": "Desplegar en la nube, de preferencia con Kubernetes",
-    "n": 1,
-    "e": "AWS y VPS con Docker; Kubernetes por confirmar"
-   },
-   {
-    "r": "Entrega de punta a punta, del descubrimiento a producción",
-    "n": 2,
-    "e": "Desarrollador único en Greenhouses"
-   },
-   {
-    "r": "Soluciones con IA y herramientas de desarrollo con IA",
-    "n": 2,
-    "e": "fal.ai en producción; Claude Code y Codex"
-   },
-   {
-    "r": "MERN o equivalente",
-    "n": 2,
-    "e": "React, Node.js/NestJS y PostgreSQL"
-   }
-  ],
-  "prioridad": {
-   "base": 1,
-   "ajustes": [],
-   "final": 1
-  },
-  "rubrica": "2026-12-21"
- },
- "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Varias vacantes en Toronto."
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-23T14:01:00Z"
 }
