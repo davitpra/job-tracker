@@ -108,19 +108,21 @@
  ],
  "empresa": "Marsh",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Aplicado",
+ "fechaAplicacion": "2026-12-23",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4505433476",
  "linkedinId": "4505433476",
  "modalidad": "Híbrido, 3 días en Toronto",
  "n": 440,
- "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Varias vacantes en Toronto.\n2026-12-23: David confirmó que en Kruger desplegaba sus servicios en Kubernetes y miraba logs, pods y reinicios (nubes: AKS y EC2). CV adaptado y respaldado.",
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Varias vacantes en Toronto.\n2026-12-23: David confirmó que en Kruger desplegaba sus servicios en Kubernetes y miraba logs, pods y reinicios (nubes: AKS y EC2). CV adaptado y respaldado.\n2026-12-23: aplicado con el CV adaptado, sin cover letter. El formulario pedía expectativa salarial; se le sugirió CAD 110.000 (falta que David confirme la cifra que puso). Se asume que aplicó en la web de Marsh (R_376936); falta confirmar la plataforma.",
  "perfilSugerido": "IA aplicada",
  "porQue": "Pide React, Node.js y llevar aplicaciones del prototipo a producción, que es lo que hizo solo en Greenhouses. IA en producción en Claw & Soul.",
  "prioridad": 1,
- "proximoPaso": "Aplicar en la web de Marsh (R_376936) con el CV maestro. Después, escribir a un recruiter de Marsh Technology.",
+ "proximoPaso": "Escribir a un recruiter o al equipo de Marsh Technology en Toronto. Revisar el portal y el correo a los 7 y 14 días (30 dic y 6 ene).",
  "publicada": "2026-12-22",
  "puesto": "Agentic AI Engineer",
+ "rolObjetivo": "IA aplicada",
  "salario": "",
  "solicitantes": "107",
  "techDes": [
@@ -136,5 +138,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, Ontario, Canada",
- "updatedAt": "2026-12-23T14:01:00Z"
+ "updatedAt": "2026-12-23T14:53:00Z"
 }
