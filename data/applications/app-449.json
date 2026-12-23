@@ -1,0 +1,27 @@
+{
+ "n": 449,
+ "empresa": "Quadra Group",
+ "puesto": "Spécialiste du support E1",
+ "link": "https://www.linkedin.com/jobs/view/4505480603",
+ "linkedinId": "4505480603",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Vaudreuil-Dorion, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "Francés",
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Vaudreuil-Dorion QC, híbrido, en francés. Soporte de JD Edwards EnterpriseOne."
+}

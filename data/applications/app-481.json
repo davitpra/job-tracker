@@ -1,0 +1,38 @@
+{
+ "n": 481,
+ "empresa": "NORDIKeau inc.",
+ "puesto": "Développeur(se) Full stack - loT et télémétrie",
+ "link": "https://www.linkedin.com/jobs/view/4498789865",
+ "linkedinId": "4498789865",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "60",
+ "ubicacion": "Joliette, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "Python",
+  "React",
+  "Angular",
+  "Node.js",
+  "NestJS",
+  "REST APIs",
+  "MySQL",
+  "MongoDB",
+  "AWS",
+  "Kubernetes"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "Intermedio-senior",
+ "motivoDescarte": [
+  "Francés",
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Joliette QC, en francés, 1 día de oficina. El stack (TypeScript, NestJS) sí encajaba."
+}

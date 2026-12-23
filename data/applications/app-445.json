@@ -1,0 +1,30 @@
+{
+ "n": 445,
+ "empresa": "Procore Technologies",
+ "puesto": "Customer Success Engineer I, French Speaking (Remote)",
+ "link": "https://www.linkedin.com/jobs/view/4504605722",
+ "linkedinId": "4504605722",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "British Columbia, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$76.800–105.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "1+ en construcción",
+ "motivoDescarte": [
+  "Francés",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Remoto en Canadá, pero exige francés fluido y experiencia en construcción; 50 % de viaje. También publicado en Ontario (4504603726).",
+ "salMin": 76800,
+ "salMax": 105000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

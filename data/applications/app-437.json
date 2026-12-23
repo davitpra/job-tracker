@@ -1,0 +1,94 @@
+{
+ "n": 437,
+ "empresa": "Appspace",
+ "puesto": "Implementation Specialist",
+ "link": "https://www.linkedin.com/jobs/view/4502570118",
+ "linkedinId": "4502570118",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "126",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [],
+ "techDes": [
+  "Python",
+  "JavaScript",
+  "REST APIs",
+  "SQL",
+  "IA / LLM"
+ ],
+ "estado": "Por aplicar",
+ "anios": "Junior a intermedio",
+ "encaje": "Muy alto",
+ "prioridad": 1,
+ "modalidad": "Remoto (Toronto)",
+ "perfilSugerido": "Implementación",
+ "porQue": "El rol pide configurar, probar y documentar con scripts y agentes de IA: es su forma diaria de trabajar. Lee logs, APIs y SQL. Acepta proyectos propios como experiencia.",
+ "brechas": "Sin experiencia con Appspace ni intranets 🟡. No publica salario. 126 solicitantes. El remoto sale de Indeed y de la web de Appspace; el aviso de LinkedIn solo dice \"Remote work opportunities\".",
+ "proximoPaso": "Aplicar en la web de Appspace o en LinkedIn con el CV Support & QA. Después, buscar a alguien de Professional Services y escribirle.",
+ "contacto": null,
+ "clasif": {
+  "pts": 17,
+  "max": 18,
+  "pct": 94,
+  "requisitos": [
+   {
+    "r": "Experiencia práctica configurando o apoyando plataformas, scripting o implementación",
+    "n": 2,
+    "e": "Shopify, integraciones y despliegues propios; proyectos cuentan"
+   },
+   {
+    "r": "Fundamentos técnicos y uso de herramientas de IA con criterio",
+    "n": 2,
+    "e": "Claude Code y Codex a diario"
+   },
+   {
+    "r": "Leer y ejecutar scripts, datos estructurados",
+    "n": 2,
+    "e": "JavaScript/TypeScript, JSON y CSV"
+   },
+   {
+    "r": "Convertir requisitos de clientes en tareas",
+    "n": 2,
+    "e": "Requisitos con H&S y RR. HH. en Greenhouses"
+   },
+   {
+    "r": "Pruebas y diagnóstico metódicos",
+    "n": 2,
+    "e": "Jest, Cypress, Sentry, logs"
+   },
+   {
+    "r": "Comunicación escrita y verbal clara",
+    "n": 2,
+    "e": "12 ADRs; soporte a clientes en Idukay"
+   },
+   {
+    "r": "Organización y seguimiento de varias tareas",
+    "n": 2,
+    "e": "Proyectos independientes en paralelo"
+   },
+   {
+    "r": "Trabajo colaborativo con guía técnica",
+    "n": 2,
+    "e": "Kruger, Delphi (Agile)"
+   },
+   {
+    "r": "Configurar plataformas SaaS, permisos y flujos",
+    "n": 1,
+    "e": "Shopify; no una plataforma de intranet"
+   }
+  ],
+  "prioridad": {
+   "base": 1,
+   "ajustes": [],
+   "final": 1
+  },
+  "rubrica": "2026-12-21"
+ },
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Una versión anterior del puesto (mayo) estaba centrada en intranets; esta es otra descripción, con IA y scripts."
+}

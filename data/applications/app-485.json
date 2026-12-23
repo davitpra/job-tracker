@@ -1,0 +1,49 @@
+{
+ "n": 485,
+ "empresa": "Rakuten Kobo Inc.",
+ "puesto": "Software Engineer III",
+ "link": "https://www.linkedin.com/jobs/view/4496552362",
+ "linkedinId": "4496552362",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "188",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$107.957–157.957/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "JavaScript",
+  "C# / .NET",
+  "SQL",
+  "React",
+  "Next.js",
+  "HTML / CSS",
+  "REST APIs",
+  "Microservicios",
+  "Kafka / colas",
+  "CI/CD"
+ ],
+ "techDes": [
+  "Ruby / Rails",
+  "Tailwind",
+  "Azure",
+  "Docker",
+  "Kubernetes",
+  "Playwright",
+  "Selenium"
+ ],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Backend en .NET 8 como núcleo; Next.js y TypeScript en el front. Híbrido en Toronto, CA$108–158K, 188 solicitantes.",
+ "salMin": 107957,
+ "salMax": 157957,
+ "moneda": "CAD",
+ "periodo": "año"
+}

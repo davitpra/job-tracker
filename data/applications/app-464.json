@@ -1,0 +1,37 @@
+{
+ "n": 464,
+ "empresa": "Okta",
+ "puesto": "Senior Software Engineer in Test",
+ "link": "https://www.linkedin.com/jobs/view/4487162651",
+ "linkedinId": "4487162651",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-22",
+ "solicitantes": "147",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "Python",
+  "Java",
+  "REST APIs",
+  "Redis",
+  "DynamoDB",
+  "Kafka / colas",
+  "AWS",
+  "CI/CD",
+  "Playwright",
+  "Selenium"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "4+ de SDET",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Título Senior; Java o Python y pruebas de sistemas distribuidos con Kafka."
+}

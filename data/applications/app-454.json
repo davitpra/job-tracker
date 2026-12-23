@@ -1,0 +1,33 @@
+{
+ "n": 454,
+ "empresa": "Slalom",
+ "puesto": "Amazon Connect Senior Consultant",
+ "link": "https://www.linkedin.com/jobs/view/4494088443",
+ "linkedinId": "4494088443",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-23",
+ "solicitantes": "25",
+ "ubicacion": "Greater Toronto Area, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "JavaScript",
+  "Python",
+  "Java",
+  "DynamoDB",
+  "AWS",
+  "Salesforce"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "3+ de consultoría",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Título Senior Consultant; exige experiencia amplia con Amazon Connect. También publicado en Vancouver (4494077807)."
+}

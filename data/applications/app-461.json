@@ -1,0 +1,28 @@
+{
+ "n": 461,
+ "empresa": "Scout Global",
+ "puesto": "Deployment Strategist",
+ "link": "https://www.linkedin.com/jobs/view/4494562140",
+ "linkedinId": "4494562140",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "200",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "REST APIs",
+  "IA / LLM"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "200+ solicitantes"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Remoto en Canadá, vía Scout Global (George Suttie). 200+ solicitantes y encaje Medio (78 %): pide experiencia en solutions engineering o consultoría técnica. No pasa la excepción del filtro de competencia."
+}

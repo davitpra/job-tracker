@@ -1,0 +1,34 @@
+{
+ "n": 486,
+ "empresa": "ODAIA",
+ "puesto": "Senior Software Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4487958614",
+ "linkedinId": "4487958614",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "38",
+ "ubicacion": "Vancouver, British Columbia, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "Python",
+  "React",
+  "REST APIs",
+  "PostgreSQL",
+  "AWS",
+  "Kubernetes",
+  "IA / LLM"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "6+",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Título Senior; 6+ años."
+}

@@ -1,0 +1,28 @@
+{
+ "n": 456,
+ "empresa": "FactSet",
+ "puesto": "Principal Implementation Specialist",
+ "link": "https://www.linkedin.com/jobs/view/4454660279",
+ "linkedinId": "4454660279",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "104",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "REST APIs"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "7+",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Título Principal; 7+ años con las herramientas de analítica de FactSet."
+}

@@ -1,0 +1,39 @@
+{
+ "n": 482,
+ "empresa": "RBC",
+ "puesto": "Senior/Lead API Developer",
+ "link": "https://www.linkedin.com/jobs/view/4505478022",
+ "linkedinId": "4505478022",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "32",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "Python",
+  "Java",
+  "Go",
+  "C# / .NET",
+  "Node.js",
+  "Express",
+  "REST APIs",
+  "Microservicios"
+ ],
+ "techDes": [
+  "AWS",
+  "GCP",
+  "Azure",
+  "CI/CD"
+ ],
+ "estado": "Descartada",
+ "anios": "3–5",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Título Senior/Lead; pide liderar y mentorear equipos."
+}

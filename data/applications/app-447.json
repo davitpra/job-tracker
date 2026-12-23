@@ -1,0 +1,30 @@
+{
+ "n": 447,
+ "empresa": "Jobgether",
+ "puesto": "Technical Customer Support Specialist",
+ "link": "https://www.linkedin.com/jobs/view/4504637595",
+ "linkedinId": "4504637595",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-23",
+ "solicitantes": "25",
+ "ubicacion": "Canada",
+ "tipo": "Permanente",
+ "salario": "CA$19,5/h",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "6 meses",
+ "motivoDescarte": [
+  "Francés",
+  "Salario bajo"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Remoto, pero exige inglés y francés, y paga CA$19,50/h (bajo el mínimo de 22).",
+ "salMin": 19.5,
+ "salMax": 19.5,
+ "moneda": "CAD",
+ "periodo": "hora"
+}

@@ -1,0 +1,107 @@
+{
+ "n": 438,
+ "empresa": "StackAdapt",
+ "puesto": "Quality Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4480982690",
+ "linkedinId": "4480982690",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-22",
+ "solicitantes": "32",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$84.000–115.500/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "JavaScript",
+  "Python",
+  "Java",
+  "SQL",
+  "CI/CD",
+  "Jest",
+  "Cypress",
+  "Playwright",
+  "Selenium"
+ ],
+ "techDes": [],
+ "estado": "Por aplicar",
+ "anios": "2+",
+ "encaje": "Alto",
+ "prioridad": 1,
+ "modalidad": "Remoto",
+ "perfilSugerido": "QA",
+ "porQue": "Pide Cypress, Jest, TypeScript, CI/CD y SQL, todo en su CV. Entiende APIs y backend por dentro. Remoto en cualquier lugar de Canadá.",
+ "brechas": "Los 2 años de automatización 🟡: los hizo como desarrollador. TestRail y casos de prueba formales 🟡. Confirmar Playwright y Selenium con David antes del CV.",
+ "proximoPaso": "Aplicar en la web de StackAdapt (Greenhouse) con el CV Support & QA. Después, escribir a un QA lead o recruiter.",
+ "contacto": null,
+ "clasif": {
+  "pts": 13,
+  "max": 16,
+  "pct": 81,
+  "requisitos": [
+   {
+    "r": "2+ años de automatización de pruebas de API y UI (Playwright, Selenium, Cypress, Jest)",
+    "n": 1,
+    "e": "Jest y Cypress en Delphi, Kruger y proyectos; dentro de roles de desarrollo, no como QA dedicado"
+   },
+   {
+    "r": "Dominio de JavaScript, TypeScript, Python o Java",
+    "n": 2,
+    "e": "TypeScript y JavaScript"
+   },
+   {
+    "r": "CI/CD (Jenkins, GitHub Actions, CircleCI)",
+    "n": 2,
+    "e": "GitHub Actions"
+   },
+   {
+    "r": "Diseño de sistemas para APIs web y backend",
+    "n": 2,
+    "e": "NestJS, colas, webhooks"
+   },
+   {
+    "r": "Metodologías de QA con ciclos cortos",
+    "n": 1,
+    "e": "Agile/Scrum; sin rol formal de QA"
+   },
+   {
+    "r": "Casos de prueba de borde, negativos y concurrencia en TestRail",
+    "n": 1,
+    "e": "Escribe los tests; no consta TestRail"
+   },
+   {
+    "r": "Bases de datos relacionales",
+    "n": 2,
+    "e": "PostgreSQL"
+   },
+   {
+    "r": "SQL sobre conjuntos grandes",
+    "n": 2,
+    "e": "PostgreSQL"
+   }
+  ],
+  "prioridad": {
+   "base": 1,
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    },
+    {
+     "t": "reciente y <50 solicitantes",
+     "v": 1
+    }
+   ],
+   "final": 1
+  },
+  "rubrica": "2026-12-21"
+ },
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Primera oferta útil de la búsqueda de QA. La versión Senior (4+ años) quedó descartada.",
+ "salMin": 84000,
+ "salMax": 115500,
+ "moneda": "CAD",
+ "periodo": "año"
+}

@@ -1,0 +1,36 @@
+{
+ "n": 468,
+ "empresa": "Fortinet",
+ "puesto": "Software Release QA Specialist (FortiGuard)",
+ "link": "https://www.linkedin.com/jobs/view/4505698293",
+ "linkedinId": "4505698293",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-23",
+ "solicitantes": "25",
+ "ubicacion": "Burnaby, British Columbia, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$85.000–120.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "MySQL",
+  "Kubernetes",
+  "Linux"
+ ],
+ "techDes": [
+  "Python"
+ ],
+ "estado": "Descartada",
+ "anios": "3+",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Burnaby, sin opción remota indicada; redes, firewalls y Linux.",
+ "salMin": 85000,
+ "salMax": 120000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

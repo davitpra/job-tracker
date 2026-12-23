@@ -1,0 +1,32 @@
+{
+ "n": 473,
+ "empresa": "Solink",
+ "puesto": "Technical Support Representative",
+ "link": "https://www.linkedin.com/jobs/view/4505457932",
+ "linkedinId": "4505457932",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "64",
+ "ubicacion": "Ottawa, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$23,75/h",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [],
+ "techDes": [
+  "Jira",
+  "Zendesk"
+ ],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Ottawa, sin opción remota indicada; turnos entre 6:00 y medianoche. CA$23,75/h en la descripción (24 en la ficha).",
+ "salMin": 23.75,
+ "salMax": 23.75,
+ "moneda": "CAD",
+ "periodo": "hora"
+}

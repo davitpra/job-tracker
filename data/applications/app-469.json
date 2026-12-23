@@ -1,0 +1,37 @@
+{
+ "n": 469,
+ "empresa": "Quantum World Technologies Inc.",
+ "puesto": "QA Automation Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4505462968",
+ "linkedinId": "4505462968",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-22",
+ "solicitantes": "28",
+ "ubicacion": "Richmond, British Columbia, Canada",
+ "tipo": "Contrato",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "JavaScript",
+  "Python",
+  "Java",
+  "C# / .NET",
+  "REST APIs",
+  "Azure",
+  "CI/CD",
+  "IA / LLM",
+  "Playwright",
+  "Selenium"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "6–8",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Richmond BC, híbrido; 6–8 años. Contrato que ya salió por otras agencias (app-401, app-422, app-426)."
+}

@@ -1,0 +1,39 @@
+{
+ "n": 489,
+ "empresa": "Braze",
+ "puesto": "Senior Software Engineer II, BrazeAI Operator",
+ "link": "https://www.linkedin.com/jobs/view/4496510548",
+ "linkedinId": "4496510548",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "45",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "Python",
+  "Ruby / Rails",
+  "React",
+  "REST APIs",
+  "MongoDB",
+  "Redis",
+  "AWS",
+  "Kubernetes",
+  "IA / LLM",
+  "Jest",
+  "Cypress",
+  "Playwright"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Título Senior II. Híbrido 2 días en Toronto."
+}

@@ -1,0 +1,34 @@
+{
+ "n": 463,
+ "empresa": "BlackBerry",
+ "puesto": "BlackBerry Radar - Software Developer in Test II",
+ "link": "https://www.linkedin.com/jobs/view/4496395211",
+ "linkedinId": "4496395211",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-22",
+ "solicitantes": "114",
+ "ubicacion": "Ottawa, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$90.000–126.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "JavaScript"
+ ],
+ "techDes": [
+  "Selenium",
+  "React"
+ ],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Ottawa, sin opción remota indicada. Lo demás encajaba: JavaScript, automatización de UI, CA$90–126K. Si aparece en remoto, vale la pena.",
+ "salMin": 90000,
+ "salMax": 126000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

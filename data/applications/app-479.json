@@ -1,0 +1,33 @@
+{
+ "n": 479,
+ "empresa": "OpenAI",
+ "puesto": "AI Support Engineer - Toronto",
+ "link": "https://www.linkedin.com/jobs/view/4453794500",
+ "linkedinId": "4453794500",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "200",
+ "ubicacion": "Canada",
+ "tipo": "Permanente",
+ "salario": "CA$200.000–290.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "Python",
+  "REST APIs"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "5+",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "200+ solicitantes"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). 5+ años en soporte técnico; 200+ solicitantes. Remoto por ahora, pasará a oficina en Toronto.",
+ "salMin": 200000,
+ "salMax": 290000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

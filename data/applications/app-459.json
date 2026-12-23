@@ -1,0 +1,29 @@
+{
+ "n": 459,
+ "empresa": "Deloitte",
+ "puesto": "Dayforce HCM Consultant - Operate",
+ "link": "https://www.linkedin.com/jobs/view/4496765712",
+ "linkedinId": "4496765712",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Victoria, British Columbia, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$68.000–102.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Híbrido desde cualquier oficina (Toronto incluida), CA$68–102K. Pide conocimiento de HCM y proyectos de tecnología de RR. HH.; Dayforce es deseable. También publicado en Vancouver (4496773260).",
+ "salMin": 68000,
+ "salMax": 102000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

@@ -1,0 +1,31 @@
+{
+ "n": 452,
+ "empresa": "Virtusa",
+ "puesto": "Pega QA Smart Dispute",
+ "link": "https://www.linkedin.com/jobs/view/4503550486",
+ "linkedinId": "4503550486",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "SQL",
+  "REST APIs",
+  "Selenium",
+  "Jira"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "7–10",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). 7–10 años de QA con Pega Smart Dispute."
+}

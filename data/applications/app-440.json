@@ -1,0 +1,77 @@
+{
+ "n": 440,
+ "empresa": "Marsh",
+ "puesto": "Agentic AI Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4505433476",
+ "linkedinId": "4505433476",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "107",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "React",
+  "Node.js",
+  "IA / LLM",
+  "REST APIs"
+ ],
+ "techDes": [
+  "Kubernetes",
+  "Express",
+  "MongoDB"
+ ],
+ "estado": "Por aplicar",
+ "anios": "No indica",
+ "encaje": "Muy alto",
+ "prioridad": 1,
+ "modalidad": "Híbrido, 3 días en Toronto",
+ "perfilSugerido": "IA aplicada",
+ "porQue": "Pide React, Node.js y llevar aplicaciones del prototipo a producción, que es lo que hizo solo en Greenhouses. IA en producción en Claw & Soul.",
+ "brechas": "Kubernetes 🟡 (confirmar qué usó en Kruger). El aviso no indica años ni salario: puede apuntar a un perfil senior. 107 solicitantes. 3 días por semana en Toronto desde London.",
+ "proximoPaso": "Aplicar en la web de Marsh (R_376936) con el CV maestro. Después, escribir a un recruiter de Marsh Technology.",
+ "contacto": null,
+ "clasif": {
+  "pts": 9,
+  "max": 10,
+  "pct": 90,
+  "requisitos": [
+   {
+    "r": "Full-stack con aplicaciones reales entregadas",
+    "n": 2,
+    "e": "Greenhouses, Claw & Soul, Kruger"
+   },
+   {
+    "r": "Desplegar en la nube, de preferencia con Kubernetes",
+    "n": 1,
+    "e": "AWS y VPS con Docker; Kubernetes por confirmar"
+   },
+   {
+    "r": "Entrega de punta a punta, del descubrimiento a producción",
+    "n": 2,
+    "e": "Desarrollador único en Greenhouses"
+   },
+   {
+    "r": "Soluciones con IA y herramientas de desarrollo con IA",
+    "n": 2,
+    "e": "fal.ai en producción; Claude Code y Codex"
+   },
+   {
+    "r": "MERN o equivalente",
+    "n": 2,
+    "e": "React, Node.js/NestJS y PostgreSQL"
+   }
+  ],
+  "prioridad": {
+   "base": 1,
+   "ajustes": [],
+   "final": 1
+  },
+  "rubrica": "2026-12-21"
+ },
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Varias vacantes en Toronto."
+}

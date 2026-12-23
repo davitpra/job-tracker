@@ -1,0 +1,28 @@
+{
+ "n": 450,
+ "empresa": "Deloitte",
+ "puesto": "Conseiller ou conseillère en soutien Oracle Cloud - gestion du capital humain - Services d'exécution 1",
+ "link": "https://www.linkedin.com/jobs/view/4496632396",
+ "linkedinId": "4496632396",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Halifax, Nova Scotia, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "SQL"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "3+",
+ "motivoDescarte": [
+  "Francés",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Aviso en francés; exige bilingüe y 3+ años de Oracle HCM. También publicado en Edmonton (4496637274)."
+}

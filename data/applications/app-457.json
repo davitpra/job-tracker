@@ -1,0 +1,30 @@
+{
+ "n": 457,
+ "empresa": "Communications & Power Industries (CPI)",
+ "puesto": "Software Verification and Validation Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4505410979",
+ "linkedinId": "4505410979",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-22",
+ "solicitantes": "33",
+ "ubicacion": "Georgetown, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "Python",
+  "SQL",
+  "Azure"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Georgetown ON. Pruebas de banco de generadores de rayos X con osciloscopios y hardware embebido; automatización en Python."
+}

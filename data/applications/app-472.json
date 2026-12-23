@@ -1,0 +1,35 @@
+{
+ "n": 472,
+ "empresa": "Clio",
+ "puesto": "Customer Support Specialist",
+ "link": "https://www.linkedin.com/jobs/view/4504604544",
+ "linkedinId": "4504604544",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "36",
+ "ubicacion": "Calgary, Alberta, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$56.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [],
+ "techDes": [
+  "Python",
+  "Ruby / Rails",
+  "SQL",
+  "HTML / CSS",
+  "REST APIs"
+ ],
+ "estado": "Descartada",
+ "anios": "0–2",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Híbrido 2 días en Burnaby o Calgary; CA$56.000. También publicado en Vancouver (4504498844).",
+ "salMin": 56000,
+ "salMax": 56000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

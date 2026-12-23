@@ -1,0 +1,40 @@
+{
+ "n": 490,
+ "empresa": "Plusgrade",
+ "puesto": "Senior Software Developer",
+ "link": "https://www.linkedin.com/jobs/view/4499059522",
+ "linkedinId": "4499059522",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "97",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "Python",
+  "SQL",
+  "React",
+  "Vue",
+  "NestJS",
+  "REST APIs",
+  "PostgreSQL",
+  "MySQL",
+  "AWS",
+  "Kubernetes",
+  "IA / LLM"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "5+",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Francés",
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Montreal; título Senior, 5+ años y francés funcional."
+}

@@ -1,0 +1,31 @@
+{
+ "n": 478,
+ "empresa": "Brex",
+ "puesto": "Support Specialist",
+ "link": "https://www.linkedin.com/jobs/view/4496535723",
+ "linkedinId": "4496535723",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "138",
+ "ubicacion": "Vancouver, British Columbia, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$23–25/h",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "IA / LLM"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Remoto, pero exige vivir en el área de Vancouver. CA$23–25/h.",
+ "salMin": 23,
+ "salMax": 25,
+ "moneda": "CAD",
+ "periodo": "hora"
+}

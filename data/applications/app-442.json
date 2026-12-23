@@ -1,0 +1,79 @@
+{
+ "n": 442,
+ "empresa": "Appspace",
+ "puesto": "Solutions Consultant",
+ "link": "https://www.linkedin.com/jobs/view/4502570178",
+ "linkedinId": "4502570178",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "80",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [],
+ "techDes": [],
+ "estado": "Evaluar",
+ "anios": "2–4",
+ "encaje": "Medio",
+ "prioridad": 2,
+ "modalidad": "Por confirmar (Toronto)",
+ "perfilSugerido": "Implementación",
+ "porQue": "Levantó requisitos con usuarios en dos sedes y los llevó a producción. Entiende integraciones y configuración.",
+ "brechas": "Gestión del cambio ❌. Consultoría SaaS y SSO 🟡. Modalidad no indicada en el aviso. 80 solicitantes. Misma empresa que app-437, que encaja mucho mejor.",
+ "proximoPaso": "Aplicar primero a Appspace Implementation Specialist; esta solo si David quiere ir también por el rol de consultor.",
+ "contacto": null,
+ "clasif": {
+  "pts": 9,
+  "max": 14,
+  "pct": 64,
+  "requisitos": [
+   {
+    "r": "2–4 años en implementación SaaS o entrega técnica con clientes",
+    "n": 1,
+    "e": "Entrega a clientes propios; no consultoría SaaS"
+   },
+   {
+    "r": "Dirigir talleres de requisitos",
+    "n": 2,
+    "e": "Requisitos con H&S y RR. HH. en dos sedes"
+   },
+   {
+    "r": "Gestión del cambio y adopción",
+    "n": 0,
+    "e": "Sin experiencia formal"
+   },
+   {
+    "r": "Varios clientes y plazos a la vez",
+    "n": 1,
+    "e": "Proyectos independientes"
+   },
+   {
+    "r": "Configuración SaaS, permisos, SSO e integraciones",
+    "n": 1,
+    "e": "Integraciones sí; SSO no consta"
+   },
+   {
+    "r": "Comunicación con negocio y técnicos",
+    "n": 2,
+    "e": "Greenhouses, Idukay"
+   },
+   {
+    "r": "Verificar entregables contra criterios",
+    "n": 2,
+    "e": "Tests y ADRs"
+   }
+  ],
+  "prioridad": {
+   "base": 2,
+   "ajustes": [],
+   "final": 2
+  },
+  "rubrica": "2026-12-21",
+  "filtro": "Dudoso: Toronto sin modalidad"
+ },
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Es el rol que guía a los Implementation Specialists."
+}

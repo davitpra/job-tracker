@@ -1,0 +1,41 @@
+{
+ "n": 446,
+ "empresa": "Google",
+ "puesto": "Customer Solutions Developer, AI Infrastructure, Google Cloud",
+ "link": "https://www.linkedin.com/jobs/view/4504653708",
+ "linkedinId": "4504653708",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "soporte",
+ "publicada": "2026-12-23",
+ "solicitantes": "25",
+ "ubicacion": "Waterloo, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$114.000–116.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "JavaScript",
+  "Python",
+  "Java",
+  "Go",
+  "IA / LLM",
+  "Linux"
+ ],
+ "techDes": [
+  "GCP",
+  "Kubernetes",
+  "Machine learning"
+ ],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Waterloo, sin opción remota indicada; turnos 24x7. Pide administración de Linux y depurar hardware, redes y kernel. CA$114–116K.",
+ "salMin": 114000,
+ "salMax": 116000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

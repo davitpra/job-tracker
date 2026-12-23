@@ -1,0 +1,37 @@
+{
+ "n": 491,
+ "empresa": "Seequent",
+ "puesto": "Software Developer",
+ "link": "https://www.linkedin.com/jobs/view/4505919396",
+ "linkedinId": "4505919396",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-23",
+ "solicitantes": "25",
+ "ubicacion": "Calgary, Alberta, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "JavaScript",
+  "React",
+  "Vue",
+  "REST APIs",
+  "CI/CD",
+  "IA / LLM"
+ ],
+ "techDes": [
+  "Python",
+  "MongoDB"
+ ],
+ "estado": "Descartada",
+ "anios": "5+",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Calgary, híbrido 2 días; 5+ años."
+}

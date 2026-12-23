@@ -1,0 +1,29 @@
+{
+ "n": 476,
+ "empresa": "Ivey Business School at Western University",
+ "puesto": "Senior Business Analyst",
+ "link": "https://www.linkedin.com/jobs/view/4505465130",
+ "linkedinId": "4505465130",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "london-soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "London, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "SQL",
+  "Salesforce"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "5–7",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). London, presencial. Título Senior; 5+ años con Salesforce."
+}

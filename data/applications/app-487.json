@@ -1,0 +1,36 @@
+{
+ "n": 487,
+ "empresa": "Groupe Nordik",
+ "puesto": "Développeur de logiciels senior-FR",
+ "link": "https://www.linkedin.com/jobs/view/4505441655",
+ "linkedinId": "4505441655",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Gatineau, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "JavaScript",
+  "React",
+  "Node.js",
+  "PostgreSQL",
+  "AWS",
+  "CI/CD"
+ ],
+ "techDes": [
+  "C# / .NET"
+ ],
+ "estado": "Descartada",
+ "anios": "5+",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Francés",
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Gatineau, híbrido; título Senior y bilingüe obligatorio. Publicado también en inglés (4505437924)."
+}

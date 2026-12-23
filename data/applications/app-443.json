@@ -1,0 +1,164 @@
+{
+ "n": 443,
+ "empresa": "Deloitte",
+ "puesto": "Senior Consultant / Consultant, SAP AI & BTP Full-Stack Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4496755983",
+ "linkedinId": "4496755983",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Calgary, Alberta, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$58.000–102.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "JavaScript",
+  "Python",
+  "Java",
+  "Node.js",
+  "REST APIs",
+  "Microservicios",
+  "IA / LLM"
+ ],
+ "techDes": [
+  "AWS",
+  "GCP",
+  "Azure",
+  "React",
+  "Docker",
+  "Kubernetes",
+  "CI/CD"
+ ],
+ "estado": "Evaluar",
+ "anios": "No indica",
+ "encaje": "Alto",
+ "prioridad": 1,
+ "modalidad": "Híbrido (Toronto u otras oficinas)",
+ "perfilSugerido": "IA aplicada",
+ "porQue": "TypeScript/Node.js, APIs e IA integrada en flujos reales. SAP no es obligatorio: aceptan AWS. Solo 25 solicitantes.",
+ "brechas": "El título junta \"Senior Consultant / Consultant\": aplicar como Consultant. RAG ❌. OAuth, evaluación de IA y sistemas empresariales 🟡. SAP como día a día. Días de oficina no indicados.",
+ "proximoPaso": "Decidir si le interesa entrar al mundo SAP. Si sí, aplicar en la web de Deloitte (ref. 133503) eligiendo Toronto y nivel Consultant.",
+ "contacto": null,
+ "clasif": {
+  "pts": 30,
+  "max": 36,
+  "pct": 83,
+  "requisitos": [
+   {
+    "r": "Título o experiencia equivalente",
+    "n": 2,
+    "e": "Diploma más experiencia"
+   },
+   {
+    "r": "Desarrollo full-stack, backend o cloud-native",
+    "n": 2,
+    "e": "NestJS, Next.js"
+   },
+   {
+    "r": "Python, JavaScript, TypeScript, Node.js o Java",
+    "n": 2,
+    "e": "TypeScript y Node.js"
+   },
+   {
+    "r": "APIs REST, microservicios e integraciones",
+    "n": 2,
+    "e": "Shopify, SRI, webhooks"
+   },
+   {
+    "r": "Arquitectura, pruebas y seguridad",
+    "n": 2,
+    "e": "ADRs, Jest, auditoría de endpoints"
+   },
+   {
+    "r": "Git y desarrollo colaborativo",
+    "n": 2,
+    "e": "Kruger, Delphi"
+   },
+   {
+    "r": "Aplicaciones con LLM o APIs de IA",
+    "n": 2,
+    "e": "fal.ai en producción y servidor MCP"
+   },
+   {
+    "r": "Patrones de IA generativa (prompts, salidas estructuradas, tool calling)",
+    "n": 1,
+    "e": "Prompts y MCP"
+   },
+   {
+    "r": "RAG, embeddings y agentes",
+    "n": 0,
+    "e": "Sin proyecto"
+   },
+   {
+    "r": "Límites de la IA y evaluación",
+    "n": 1,
+    "e": "Controles automáticos; sin evals formales"
+   },
+   {
+    "r": "Integrar IA en flujos de negocio",
+    "n": 2,
+    "e": "Claw & Soul"
+   },
+   {
+    "r": "SAP BTP o nube comparable",
+    "n": 2,
+    "e": "AWS"
+   },
+   {
+    "r": "Cloud-native e integración por API",
+    "n": 2,
+    "e": "Lambda, colas"
+   },
+   {
+    "r": "OAuth y JWT",
+    "n": 1,
+    "e": "Autenticación propia"
+   },
+   {
+    "r": "Bases relacionales",
+    "n": 2,
+    "e": "PostgreSQL"
+   },
+   {
+    "r": "Sistemas empresariales",
+    "n": 1,
+    "e": "Logística en Kruger; no SAP"
+   },
+   {
+    "r": "Análisis y comunicación",
+    "n": 2,
+    "e": "Greenhouses"
+   },
+   {
+    "r": "Traducir requisitos a soluciones",
+    "n": 2,
+    "e": "Greenhouses"
+   }
+  ],
+  "prioridad": {
+   "base": 1,
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    },
+    {
+     "t": "reciente y <50 solicitantes",
+     "v": 1
+    }
+   ],
+   "final": 1
+  },
+  "rubrica": "2026-12-21",
+  "filtro": "Dudoso: el título incluye Senior Consultant"
+ },
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Publicado en Calgary y Regina (4496759966), pero la ubicación principal es Toronto.",
+ "salMin": 58000,
+ "salMax": 102000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

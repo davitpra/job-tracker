@@ -1,0 +1,31 @@
+{
+ "n": 471,
+ "empresa": "thePeopleStack",
+ "puesto": "Rippling Implementation Manager",
+ "link": "https://www.linkedin.com/jobs/view/4505483986",
+ "linkedinId": "4505483986",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-23",
+ "solicitantes": "25",
+ "ubicacion": "Canada",
+ "tipo": "Permanente",
+ "salario": "CA$80.000–95.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "IA / LLM"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "2+",
+ "motivoDescarte": [
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Remoto en Canadá, CA$80–95K, 25 solicitantes. Pide 2+ años dirigiendo implementaciones de software de RR. HH. o nómina y conocimiento de nómina de EE.UU.; David no tiene ninguno de los dos. Descarte de criterio: si le interesa, la solicitud pesa más que el CV (3 respuestas de 150+ palabras).",
+ "salMin": 80000,
+ "salMax": 95000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

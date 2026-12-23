@@ -1,0 +1,37 @@
+{
+ "n": 477,
+ "empresa": "EXFO",
+ "puesto": "Concepteur logiciel I - Tests / Software Designer I - Tests",
+ "link": "https://www.linkedin.com/jobs/view/4445606940",
+ "linkedinId": "4445606940",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-23",
+ "solicitantes": "200",
+ "ubicacion": "Québec, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "JavaScript",
+  "Python",
+  "CI/CD",
+  "Jest",
+  "Cypress",
+  "Playwright",
+  "Selenium",
+  "Linux"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "2+",
+ "motivoDescarte": [
+  "Francés",
+  "Híbrido o presencial",
+  "200+ solicitantes"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Quebec o Montreal, híbrido; francés obligatorio; 200+ solicitantes."
+}

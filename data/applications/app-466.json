@@ -1,0 +1,38 @@
+{
+ "n": 466,
+ "empresa": "StackAdapt",
+ "puesto": "Senior Quality Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4496381265",
+ "linkedinId": "4496381265",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-22",
+ "solicitantes": "38",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "TypeScript",
+  "JavaScript",
+  "Python",
+  "Java",
+  "SQL",
+  "React",
+  "REST APIs",
+  "CI/CD",
+  "Jest",
+  "Cypress",
+  "Playwright",
+  "Selenium"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "4+",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Título Senior y 4+ años de automatización. La versión no Senior del mismo equipo quedó en Por aplicar."
+}

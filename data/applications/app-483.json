@@ -1,0 +1,40 @@
+{
+ "n": 483,
+ "empresa": "Accenture",
+ "puesto": "CCaaS Engineer",
+ "link": "https://www.linkedin.com/jobs/view/4461930148",
+ "linkedinId": "4461930148",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-23",
+ "solicitantes": "52",
+ "ubicacion": "Calgary, Alberta, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "Python",
+  "Java",
+  "Node.js",
+  "REST APIs",
+  "Microservicios",
+  "DynamoDB",
+  "Kafka / colas",
+  "AWS",
+  "GCP",
+  "Terraform",
+  "CI/CD",
+  "IA / LLM",
+  "Salesforce"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "3+",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Calgary; 3+ años con Amazon Connect o Google CCAI."
+}

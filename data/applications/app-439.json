@@ -1,0 +1,101 @@
+{
+ "n": 439,
+ "empresa": "Veeva Systems",
+ "puesto": "Software Engineer in Test",
+ "link": "https://www.linkedin.com/jobs/view/4496602104",
+ "linkedinId": "4496602104",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-22",
+ "solicitantes": "200",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$75.000–150.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "JavaScript",
+  "Python",
+  "Java",
+  "IA / LLM"
+ ],
+ "techDes": [
+  "DynamoDB",
+  "AWS",
+  "Playwright",
+  "Jira"
+ ],
+ "estado": "Por aplicar",
+ "anios": "Varios niveles; no indica",
+ "encaje": "Alto",
+ "prioridad": 1,
+ "modalidad": "Remoto (o Toronto)",
+ "perfilSugerido": "QA",
+ "porQue": "Cuenta la experiencia de desarrollo, no solo la de QA. Pide JavaScript y uso de Claude o Copilot. Contratan en varios niveles.",
+ "brechas": "200+ solicitantes: pasa por la excepción (encaje Alto, menos de 5 días). Planes de prueba formales 🟡. Java suele ser el núcleo en otros puestos de Veeva. El proceso incluye test de personalidad.",
+ "proximoPaso": "Aplicar hoy en la web de Veeva y escribir el mismo día a alguien de QA & Release Engineering en Toronto.",
+ "contacto": null,
+ "clasif": {
+  "pts": 12,
+  "max": 14,
+  "pct": 86,
+  "requisitos": [
+   {
+    "r": "Título en computación o experiencia equivalente",
+    "n": 2,
+    "e": "Diploma en desarrollo web más experiencia"
+   },
+   {
+    "r": "JavaScript, Java, Python u otro lenguaje orientado a objetos",
+    "n": 2,
+    "e": "JavaScript y TypeScript"
+   },
+   {
+    "r": "Comunicación verbal y escrita",
+    "n": 2,
+    "e": "Inglés profesional"
+   },
+   {
+    "r": "Experiencia en desarrollo o automatización de pruebas",
+    "n": 2,
+    "e": "~3,8 años en empresa como desarrollador"
+   },
+   {
+    "r": "Metodologías de QA con ciclos cortos",
+    "n": 1,
+    "e": "Agile/Scrum; sin rol formal de QA"
+   },
+   {
+    "r": "Escribir y automatizar casos de prueba",
+    "n": 1,
+    "e": "Jest y Cypress; no planes formales"
+   },
+   {
+    "r": "IA para automatización y depuración",
+    "n": 2,
+    "e": "Claude Code y Codex a diario"
+   }
+  ],
+  "prioridad": {
+   "base": 1,
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    },
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "final": 1
+  },
+  "rubrica": "2026-12-21"
+ },
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). El aviso menciona oficinas de EE.UU., pero el salario está en CAD y la ubicación es Toronto.",
+ "salMin": 75000,
+ "salMax": 150000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

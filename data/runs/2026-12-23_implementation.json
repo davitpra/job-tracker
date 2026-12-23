@@ -1,0 +1,13 @@
+{
+ "fecha": "2026-12-23",
+ "busqueda": "implementation",
+ "run": "zyjG8rJQnRbbag3cs",
+ "dataset": "hjKScXDQxJUCyuKKU",
+ "limite": 16,
+ "total": 16,
+ "utiles": 2,
+ "utilesFuente": "tracker",
+ "costoUsd": 0.024,
+ "createdAt": "2026-12-23T12:40:00Z",
+ "nota": "Evaluar: Gorgias FDE (Muy alto, modalidad por confirmar) y Appspace Solutions Consultant (Medio). Ruido: Workday, UKG, Dayforce, SAP y Amazon Connect. thePeopleStack descartada por nómina de EE.UU. Repetidas (con el tracker o dentro del run): 4. Costo estimado."
+}

@@ -1,0 +1,33 @@
+{
+ "n": 474,
+ "empresa": "GoodLife Fitness",
+ "puesto": "Security Analyst - Remote in Canada",
+ "link": "https://www.linkedin.com/jobs/view/4503508923",
+ "linkedinId": "4503508923",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "london-soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "122",
+ "ubicacion": "London, Ontario, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$67.000–87.000/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "AWS",
+  "Azure"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "3–5 de IT",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Remoto en Canadá con sede en London, CA$67–87K. Es seguridad, no soporte: firewalls, VPN, PCI y 3–5 años de IT.",
+ "salMin": 67000,
+ "salMax": 87000,
+ "moneda": "CAD",
+ "periodo": "año"
+}

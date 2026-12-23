@@ -1,0 +1,32 @@
+{
+ "n": 470,
+ "empresa": "Fortinet",
+ "puesto": "Software Release QA Specialist",
+ "link": "https://www.linkedin.com/jobs/view/4505498506",
+ "linkedinId": "4505498506",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "qa",
+ "publicada": "2026-12-23",
+ "solicitantes": "25",
+ "ubicacion": "Burnaby, British Columbia, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "Python",
+  "REST APIs",
+  "AWS",
+  "Azure",
+  "Linux"
+ ],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "3–5",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Burnaby, sin opción remota indicada; VPN, firewalls y redes."
+}

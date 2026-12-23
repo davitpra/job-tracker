@@ -1,0 +1,29 @@
+{
+ "n": 480,
+ "empresa": "Sungrow",
+ "puesto": "Solar/BESS Electrician",
+ "link": "https://www.linkedin.com/jobs/view/4504648315",
+ "linkedinId": "4504648315",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "london-soporte",
+ "publicada": "2026-12-23",
+ "solicitantes": "25",
+ "ubicacion": "London, Ontario, Canada",
+ "tipo": "Contrato",
+ "salario": "$35–40/h",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "3+",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). London. Electricista de inversores solares, 80 % de viaje.",
+ "salMin": 35,
+ "salMax": 40,
+ "moneda": "",
+ "periodo": "hora"
+}

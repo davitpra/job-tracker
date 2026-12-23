@@ -1,0 +1,31 @@
+{
+ "n": 444,
+ "empresa": "Western University",
+ "puesto": "Systems Engineer, Western Autonomous and Intelligent Systems Hub",
+ "link": "https://www.linkedin.com/jobs/view/4503512322",
+ "linkedinId": "4503512322",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "london-soporte",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "London, Ontario, Canada",
+ "tipo": "Temporal",
+ "salario": "CA$76.490–109.190/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [],
+ "techDes": [],
+ "estado": "Descartada",
+ "anios": "5",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial",
+  "Rol distinto o por debajo del nivel"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). London, presencial, contrato hasta 2030, CA$76.490–109.190. Pide maestría en ingeniería, P.Eng. y 5 años con robótica y drones.",
+ "salMin": 76490,
+ "salMax": 109190,
+ "moneda": "CAD",
+ "periodo": "año"
+}

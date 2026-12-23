@@ -1,0 +1,36 @@
+{
+ "n": 488,
+ "empresa": "FerLab",
+ "puesto": "Développeur·euse full-stack senior",
+ "link": "https://www.linkedin.com/jobs/view/4505940086",
+ "linkedinId": "4505940086",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "backend",
+ "publicada": "2026-12-23",
+ "solicitantes": "25",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "REST APIs"
+ ],
+ "techDes": [
+  "TypeScript",
+  "React",
+  "Node.js",
+  "AWS",
+  "Kubernetes",
+  "IA / LLM"
+ ],
+ "estado": "Descartada",
+ "anios": "5+",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Francés",
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Montreal; título Senior, 5+ años y francés obligatorio."
+}

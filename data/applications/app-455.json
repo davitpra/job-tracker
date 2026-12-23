@@ -1,0 +1,33 @@
+{
+ "n": 455,
+ "empresa": "Manulife",
+ "puesto": "Onboarding Eligibility Implementation Specialist – Admin Advantage",
+ "link": "https://www.linkedin.com/jobs/view/4504615635",
+ "linkedinId": "4504615635",
+ "fuente": "LinkedIn (Apify)",
+ "busqueda": "implementation",
+ "publicada": "2026-12-22",
+ "solicitantes": "25",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "tipo": "Permanente",
+ "salario": "CA$52.650–87.750/año",
+ "cvAdaptada": "No",
+ "createdAt": "2026-12-23T12:40:00Z",
+ "updatedAt": "2026-12-23T12:40:00Z",
+ "techReq": [
+  "SQL"
+ ],
+ "techDes": [
+  "HTML / CSS"
+ ],
+ "estado": "Descartada",
+ "anios": "No indica",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Montreal, híbrido, CA$52.650–87.750. Datos de beneficios grupales con Excel, SQL y Power Apps.",
+ "salMin": 52650,
+ "salMax": 87750,
+ "moneda": "CAD",
+ "periodo": "año"
+}
