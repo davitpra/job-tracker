@@ -1,0 +1,41 @@
+# required
+Implementation Specialist
+SaaS
+configuration|configuring|configured
+permissions
+workflows
+customer requirements
+acceptance criteria
+AI agents|AI assistants
+AI tools|Claude Code
+automation
+scripts|scripting
+Python
+JavaScript
+PowerShell
+APIs
+HTTP
+JSON
+CSV
+logs
+SQL
+test cases
+QA checklists|QA
+runbooks
+handover notes|handover
+demos|demonstrations|demoed
+troubleshooting|tracing failures
+documented|documentation
+# preferred
+REST APIs
+authentication
+Postman
+CloudWatch|cloud logging
+MongoDB|document database
+version control
+onboarding|onboarded
+data migration
+professional services
+# gaps
+acceptance testing|UAT
+Appspace
