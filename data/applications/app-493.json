@@ -1,0 +1,167 @@
+{
+ "anios": "5+ en seguros P&C",
+ "brechas": "Sin experiencia en seguros P&C (piden 5+ años, obligatorio) ni en sistemas core como Guidewire o Duck Creek. Sin UAT formal, CBAP ni CIP. Falla el filtro de 5+ años; David decidió preparar el CV igual.",
+ "clasif": {
+  "filtro": "Falla 5+ años obligatorios en P&C; excepción decidida por David",
+  "max": 20,
+  "pct": 80,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "español",
+     "v": 1
+    },
+    {
+     "t": "London ON",
+     "v": 1
+    },
+    {
+     "t": "salario ≥50.000",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 16,
+  "requisitos": [
+   {
+    "e": "Español nativo, inglés profesional",
+    "n": 2,
+    "r": "Español e inglés fluidos"
+   },
+   {
+    "e": "Diploma de Fanshawe en desarrollo web",
+    "n": 2,
+    "r": "Título o diploma en área afín"
+   },
+   {
+    "e": "Ninguna experiencia en seguros",
+    "n": 0,
+    "r": "5+ años en seguros P&C"
+   },
+   {
+    "e": "No los ha usado",
+    "n": 0,
+    "r": "Sistemas core de P&C (Guidewire, Duck Creek)"
+   },
+   {
+    "e": "Compara modelos y revisa salidas contra criterios",
+    "n": 2,
+    "r": "Análisis y revisión crítica de resultados de IA"
+   },
+   {
+    "e": "Requisitos con H&S y RR. HH.; soporte en Idukay",
+    "n": 2,
+    "r": "Comunicación y colaboración"
+   },
+   {
+    "e": "Resumir sesiones, redactar requisitos, analizar datos",
+    "n": 2,
+    "r": "IA aplicada a análisis de negocio"
+   },
+   {
+    "e": "Varios proyectos y clientes a la vez",
+    "n": 2,
+    "r": "Manejo de varias prioridades"
+   },
+   {
+    "e": "Greenhouses; 12 ADRs; historias de usuario",
+    "n": 2,
+    "r": "Elicitación y documentación de requisitos"
+   },
+   {
+    "e": "Soporte B2B en Idukay, onboarding",
+    "n": 2,
+    "r": "Servicio al cliente proactivo"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-23T19:09:44Z",
+ "cvAdaptada": "Sí",
+ "cvVersiones": [
+  {
+   "archivo": "Resume - David Prado - Cognition.pdf",
+   "assetId": "24ec85698904eec6b4ce5968b8399fd7",
+   "base": "Support & QA (master-cv-support-qa.md)",
+   "cambios": [
+    {
+     "s": "Título",
+     "t": "h"
+    },
+    {
+     "s": "Technical Support & QA Specialist",
+     "t": "-"
+    },
+    {
+     "s": "Bilingual Business Analyst (English & Spanish) | Software Developer",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL SUMMARY",
+     "t": "h"
+    },
+    {
+     "s": "Requirements gathering, process flows, functional specifications, user stories, acceptance criteria; billing and e-invoicing; support in Spanish; AI tools with review of outputs.",
+     "t": "+"
+    },
+    {
+     "s": "TECHNICAL SKILLS",
+     "t": "h"
+    },
+    {
+     "s": "Business analysis, Implementation & client service, Data analysis, AI tools, Testing & QA, Systems & integrations, Development",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL EXPERIENCE",
+     "t": "h"
+    },
+    {
+     "s": "Greenhouses: elicitation, specifications, data flows and user setup.",
+     "t": "+"
+    },
+    {
+     "s": "Kruger: billing and collections, data model, client issue investigation, customer onboarding.",
+     "t": "+"
+    },
+    {
+     "s": "Idukay: high-volume support in Spanish, onboarding, data migration, HubSpot, SOAP/XML e-invoicing.",
+     "t": "+"
+    }
+   ],
+   "resumen": "2 páginas. Título Bilingual Business Analyst | Software Developer. Resumen y habilidades hacia análisis de negocio, implementación y datos. ATS 21/21 sin contar las brechas de seguros.",
+   "subidoEl": "2026-12-23T19:30:00Z"
+  }
+ ],
+ "empresa": "Cognition+",
+ "encaje": "Alto",
+ "estado": "Por aplicar",
+ "fuente": "London Tech Jobs",
+ "link": "https://londontechjobs.ca/job.aspx?jid=ecc2116c-06ab-4c39-8423-6c8c5802eea5",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 493,
+ "notas": "2026-12-23: David trajo la oferta y pidió el CV sabiendo que exige 5+ años en P&C. Confirmó: historias de usuario, procesos actuales y futuros, especificaciones funcionales, IA para requisitos, datos y pruebas, capacitación a usuarios. Contacto del aviso para adaptaciones: hr@gocognition.com.",
+ "perfilSugerido": "Implementación",
+ "periodo": "año",
+ "porQue": "Exige español e inglés. Levantamiento de requisitos y criterios de aceptación con clientes; facturación, cobros y facturación electrónica en Kruger e Idukay; IA aplicada a requisitos y datos. Oficina en London.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar con el CV adaptado. Buscar a alguien de implementación o RR. HH. de Cognition+ en LinkedIn y escribirle.",
+ "publicada": "2026-12-16",
+ "puesto": "Bilingual Business Analyst, P&C Insurance (English & Spanish)",
+ "salMax": 115000,
+ "salMin": 80000,
+ "salario": "CA$80,000–115,000 (base + bono)",
+ "solicitantes": "",
+ "stack": "Análisis de negocio e implementación de una plataforma de gestión de seguros P&C; requisitos, historias de usuario, UAT, análisis de datos, IA",
+ "techDes": [],
+ "techReq": [
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "London, ON (oficina) o remoto en Canadá",
+ "updatedAt": "2026-12-23T19:09:44Z"
+}

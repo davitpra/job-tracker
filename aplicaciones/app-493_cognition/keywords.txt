@@ -1,0 +1,34 @@
+# required
+Bilingual
+Spanish
+English
+Business Analyst|business analysis
+Elicitation
+Requirements gathering
+Documentation
+Process flows
+Functional specifications
+User stories
+Acceptance criteria
+Data analysis
+AI-assisted|AI tools
+AI-generated outputs
+Billing
+Implementation
+Onboarding|onboarded
+Training|trained
+Support
+Testing
+Diploma
+# preferred
+QA|quality assurance
+# gaps
+P&C|property & casualty
+Insurance
+Policy administration
+Claims
+Guidewire
+Duck Creek
+User acceptance testing|UAT
+CBAP
+CIP
