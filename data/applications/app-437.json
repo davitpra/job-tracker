@@ -1,20 +1,170 @@
 {
- "n": 437,
+ "anios": "Junior a intermedio",
+ "brechas": "Sin experiencia con Appspace ni intranets 🟡. Sin pruebas de aceptación con cliente (UAT). No publica salario. 126 solicitantes. El remoto sale de Indeed y de la web de Appspace; el aviso de LinkedIn solo dice \"Remote work opportunities\".",
+ "busqueda": "soporte",
+ "clasif": {
+  "max": 18,
+  "pct": 94,
+  "prioridad": {
+   "ajustes": [],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 17,
+  "requisitos": [
+   {
+    "e": "Shopify, integraciones y despliegues propios; proyectos cuentan",
+    "n": 2,
+    "r": "Experiencia práctica configurando o apoyando plataformas, scripting o implementación"
+   },
+   {
+    "e": "Claude Code y Codex a diario",
+    "n": 2,
+    "r": "Fundamentos técnicos y uso de herramientas de IA con criterio"
+   },
+   {
+    "e": "JavaScript/TypeScript, JSON y CSV",
+    "n": 2,
+    "r": "Leer y ejecutar scripts, datos estructurados"
+   },
+   {
+    "e": "Requisitos con H&S y RR. HH. en Greenhouses",
+    "n": 2,
+    "r": "Convertir requisitos de clientes en tareas"
+   },
+   {
+    "e": "Jest, Cypress, Sentry, logs",
+    "n": 2,
+    "r": "Pruebas y diagnóstico metódicos"
+   },
+   {
+    "e": "12 ADRs; soporte a clientes en Idukay",
+    "n": 2,
+    "r": "Comunicación escrita y verbal clara"
+   },
+   {
+    "e": "Proyectos independientes en paralelo",
+    "n": 2,
+    "r": "Organización y seguimiento de varias tareas"
+   },
+   {
+    "e": "Kruger, Delphi (Agile)",
+    "n": 2,
+    "r": "Trabajo colaborativo con guía técnica"
+   },
+   {
+    "e": "Shopify; no una plataforma de intranet",
+    "n": 1,
+    "r": "Configurar plataformas SaaS, permisos y flujos"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-23T12:40:00Z",
+ "cvAdaptada": "Sí",
+ "cvVersiones": [
+  {
+   "archivo": "Resume - David Prado - Appspace.pdf",
+   "assetId": "4f3c3b3dfe5ba757b374622ff5bc89d3",
+   "base": "Support & QA (master-cv-support-qa.md)",
+   "cambios": [
+    {
+     "s": "Título",
+     "t": "h"
+    },
+    {
+     "s": "Technical Support & QA Specialist",
+     "t": "-"
+    },
+    {
+     "s": "Implementation Specialist",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL SUMMARY",
+     "t": "h"
+    },
+    {
+     "s": "I know systems from the inside (APIs, databases, queues, webhooks), so I can trace an issue to its cause and explain it in plain words. I test with Jest and Cypress, track work in Jira tickets, and have given customer support in Spanish.",
+     "t": "-"
+    },
+    {
+     "s": "I turn customer requirements into tested configurations, and trace failed runs through scripts, logs and APIs. I use Claude Code and Codex daily, with specs and tests keeping the output reviewable.",
+     "t": "+"
+    },
+    {
+     "s": "TECHNICAL SKILLS",
+     "t": "h"
+    },
+    {
+     "s": "5 líneas: soporte y herramientas, testing y QA, troubleshooting, web, plataformas",
+     "t": "-"
+    },
+    {
+     "s": "6 líneas: Implementation, AI & automation, Scripting & data (con PowerShell), APIs & logs (con Postman), QA & practices, Platforms (Shopify, HubSpot, Jira, Microsoft 365)",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL EXPERIENCE",
+     "t": "h"
+    },
+    {
+     "s": "Greenhouses: Turned Health & Safety and HR requirements at two sites into specs, permissions and workflows. Guided ~30 pilot users through installing and configuring the app.",
+     "t": "+"
+    },
+    {
+     "s": "ClawPuzzle: Built an MCP server that lets AI agents work with Shopify, Meta Ads and Google Analytics 4.",
+     "t": "+"
+    },
+    {
+     "s": "Claw & Soul: pipeline de IA con colas y webhooks",
+     "t": "-"
+    },
+    {
+     "s": "Delphi: Lighthouse de 45 a 90, SEO y accesibilidad",
+     "t": "-"
+    },
+    {
+     "s": "Kruger: onboarded customers and set up their accounts and access; tracing failures through CloudWatch, Datadog and Kibana logs.",
+     "t": "+"
+    },
+    {
+     "s": "Idukay: Onboarded and supported business customers of a SaaS training platform: set up accounts and access, and migrated account data.",
+     "t": "+"
+    }
+   ],
+   "resumen": "1 página. Título Implementation Specialist. Resumen y habilidades hacia configuración de plataformas SaaS, agentes de IA, scripts, APIs y logs. ATS 100% (27/27). Sin UAT ni Appspace.",
+   "subidoEl": "2026-12-23T13:53:30Z"
+  },
+  {
+   "archivo": "Cover Letter - David Prado - Appspace.pdf",
+   "assetId": "0d21eeb35e2e58b220298f1b44d2c0a3",
+   "base": "Plantilla CoverLetter - David",
+   "cambios": [],
+   "resumen": "Cover letter, título David Prado – Implementation Specialist. Uso diario de agentes de IA y endpoint sin login de Claw & Soul, onboarding en Idukay, Greenhouses, caso del repartidor de Kruger; dice que no ha usado Appspace. li-human PASS 96.",
+   "subidoEl": "2026-12-23T13:53:30Z"
+  }
+ ],
  "empresa": "Appspace",
- "puesto": "Implementation Specialist",
+ "encaje": "Muy alto",
+ "estado": "Aplicado",
+ "fechaAplicacion": "2026-12-23",
+ "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4502570118",
  "linkedinId": "4502570118",
- "fuente": "LinkedIn (Apify)",
- "busqueda": "soporte",
+ "modalidad": "Remoto (Toronto)",
+ "n": 437,
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Una versión anterior del puesto (mayo) estaba centrada en intranets; esta es otra descripción, con IA y scripts.\n2026-12-23: CV Support & QA adaptado (1 página; ATS 27/27) y cover letter (li-human PASS 96). Materiales en job-tracker/aplicaciones/app-437_appspace/.\n2026-12-23: aplicado. Falta que David confirme la plataforma. Referencia de mercado en Toronto (no es dato de Appspace): estimado CA$60.000–75.000.",
+ "perfilSugerido": "Implementación",
+ "porQue": "El rol pide configurar, probar y documentar con scripts y agentes de IA: es su forma diaria de trabajar. Lee logs, APIs y SQL. Acepta proyectos propios como experiencia.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar en la web de la empresa (si se aplicó solo por LinkedIn; falta que David confirme dónde aplicó). Después: buscar en LinkedIn a alguien de Professional Services de Appspace y escribirle. Revisar el correo a los 7 y 14 días (30 dic y 6 ene).",
  "publicada": "2026-12-22",
- "solicitantes": "126",
- "ubicacion": "Toronto, Ontario, Canada",
- "tipo": "Permanente",
+ "puesto": "Implementation Specialist",
+ "rolObjetivo": "Implementación",
  "salario": "",
- "cvAdaptada": "No",
- "createdAt": "2026-12-23T12:40:00Z",
- "updatedAt": "2026-12-23T12:40:00Z",
- "techReq": [],
+ "solicitantes": "126",
  "techDes": [
   "Python",
   "JavaScript",
@@ -22,73 +172,8 @@
   "SQL",
   "IA / LLM"
  ],
- "estado": "Por aplicar",
- "anios": "Junior a intermedio",
- "encaje": "Muy alto",
- "prioridad": 1,
- "modalidad": "Remoto (Toronto)",
- "perfilSugerido": "Implementación",
- "porQue": "El rol pide configurar, probar y documentar con scripts y agentes de IA: es su forma diaria de trabajar. Lee logs, APIs y SQL. Acepta proyectos propios como experiencia.",
- "brechas": "Sin experiencia con Appspace ni intranets 🟡. No publica salario. 126 solicitantes. El remoto sale de Indeed y de la web de Appspace; el aviso de LinkedIn solo dice \"Remote work opportunities\".",
- "proximoPaso": "Aplicar en la web de Appspace o en LinkedIn con el CV Support & QA. Después, buscar a alguien de Professional Services y escribirle.",
- "contacto": null,
- "clasif": {
-  "pts": 17,
-  "max": 18,
-  "pct": 94,
-  "requisitos": [
-   {
-    "r": "Experiencia práctica configurando o apoyando plataformas, scripting o implementación",
-    "n": 2,
-    "e": "Shopify, integraciones y despliegues propios; proyectos cuentan"
-   },
-   {
-    "r": "Fundamentos técnicos y uso de herramientas de IA con criterio",
-    "n": 2,
-    "e": "Claude Code y Codex a diario"
-   },
-   {
-    "r": "Leer y ejecutar scripts, datos estructurados",
-    "n": 2,
-    "e": "JavaScript/TypeScript, JSON y CSV"
-   },
-   {
-    "r": "Convertir requisitos de clientes en tareas",
-    "n": 2,
-    "e": "Requisitos con H&S y RR. HH. en Greenhouses"
-   },
-   {
-    "r": "Pruebas y diagnóstico metódicos",
-    "n": 2,
-    "e": "Jest, Cypress, Sentry, logs"
-   },
-   {
-    "r": "Comunicación escrita y verbal clara",
-    "n": 2,
-    "e": "12 ADRs; soporte a clientes en Idukay"
-   },
-   {
-    "r": "Organización y seguimiento de varias tareas",
-    "n": 2,
-    "e": "Proyectos independientes en paralelo"
-   },
-   {
-    "r": "Trabajo colaborativo con guía técnica",
-    "n": 2,
-    "e": "Kruger, Delphi (Agile)"
-   },
-   {
-    "r": "Configurar plataformas SaaS, permisos y flujos",
-    "n": 1,
-    "e": "Shopify; no una plataforma de intranet"
-   }
-  ],
-  "prioridad": {
-   "base": 1,
-   "ajustes": [],
-   "final": 1
-  },
-  "rubrica": "2026-12-21"
- },
- "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Una versión anterior del puesto (mayo) estaba centrada en intranets; esta es otra descripción, con IA y scripts."
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-23T13:53:30Z"
 }
