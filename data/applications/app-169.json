@@ -1,0 +1,118 @@
+{
+ "anios": "No indica",
+ "brechas": "Animación avanzada (GSAP, Framer Motion, animaciones con scripts) ❌. Experiencia en agencia 🟡. Más diseño y motion que ingeniería. Empieza el 4 ene 2027.",
+ "busqueda": "contratos",
+ "clasif": {
+  "max": 20,
+  "pct": 75,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contrato",
+     "v": 1
+    },
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    }
+   ],
+   "base": 2,
+   "final": 1
+  },
+  "pts": 15,
+  "requisitos": [
+   {
+    "e": "Startups y proyectos para clientes; no agencia",
+    "n": 1,
+    "r": "Frontend en una agencia rápida"
+   },
+   {
+    "e": "Angular en Kruger; TS en todo el CV",
+    "n": 2,
+    "r": "HTML, CSS, Angular y TypeScript"
+   },
+   {
+    "e": "Material UI, Bootstrap, design systems",
+    "n": 2,
+    "r": "Componentes y sistemas reutilizables"
+   },
+   {
+    "e": "Figma a código",
+    "n": 2,
+    "r": "Diseños complejos a implementación pulida"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "Animación (GSAP, Framer Motion, CSS)"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "Animaciones con scripts e interacciones fluidas"
+   },
+   {
+    "e": "Delphi",
+    "n": 2,
+    "r": "Colaboración con diseño y UX"
+   },
+   {
+    "e": "WCAG, Lighthouse 45→90",
+    "n": 2,
+    "r": "Atención al detalle visual y de código"
+   },
+   {
+    "e": "ESLint, SonarQube, code reviews",
+    "n": 2,
+    "r": "Code review, linting y validaciones"
+   },
+   {
+    "e": "Jest, Cypress",
+    "n": 2,
+    "r": "Tests de componentes"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "Sí",
+ "empresa": "DEPT®",
+ "encaje": "Medio",
+ "estado": "Rechazado",
+ "fechaAplicacion": "2026-11-24",
+ "fechaRespuesta": "2026-12-23",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4486415556",
+ "linkedinId": "4486415556",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 169,
+ "notas": "2026-11-24: run diario. Global Studios de DEPT. El mismo aviso salió en Toronto (4486414582, 51 solicitantes).\n2026-11-24: aplicado con CV adaptado (1 página, título Frontend Developer, ATS 16/16 = 100%; brechas de motion no agregadas) y cover letter (li-human PASS 88) que admite no tener GSAP ni Three.js en producción. Salario $70–80K CAD; empieza el 4 ene 2027.\n2026-12-23: rechazo por correo de Holly Williams (Talent Acquisition Lead EMEA, holly.williams@deptagency.com), 29 días después de aplicar, sin entrevista. Motivo: cerraron la vacante por la cantidad de postulaciones. Ofrece seguir en contacto para otras oportunidades.",
+ "periodo": "año",
+ "porQue": "Contrato remoto de 6 meses con Angular y TypeScript (Angular en Kruger): componentes reutilizables desde Figma, accesibilidad y rendimiento (Lighthouse 45→90 en Delphi), code review y tests de frontend.",
+ "prioridad": 1,
+ "proximoPaso": "Ninguno: vacante cerrada. Opcional: responder a Holly Williams y quedar en contacto para otros contratos de frontend.",
+ "publicada": "2026-11-23",
+ "puesto": "Creative Developer (contrato 6 meses)",
+ "salMax": 80000,
+ "salMin": 70000,
+ "salario": "$70,000–80,000/año",
+ "solicitantes": "37",
+ "stack": "Angular, TypeScript, CSS avanzado; animación con GSAP y Framer Motion; componentes desde Figma; tests de frontend; agencia para una gran marca tecnológica",
+ "techDes": [
+  "Three.js",
+  "WebGL",
+  "JSON"
+ ],
+ "techReq": [
+  "HTML / CSS",
+  "Angular",
+  "TypeScript",
+  "GSAP",
+  "Framer Motion",
+  "Figma"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Ontario / Toronto (remoto)",
+ "updatedAt": "2026-12-23T21:37:00Z"
+}
