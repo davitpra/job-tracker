@@ -54,6 +54,73 @@
  "contacto": null,
  "createdAt": "2026-12-23T12:40:00Z",
  "cvAdaptada": "Sí",
+ "cvVersiones": [
+  {
+   "archivo": "Resume - David Prado - Gorgias.pdf",
+   "assetId": "76211d2d2e79c4f81d04a725d5a6ae39",
+   "base": "Resume - David Prado Master EN NUEVO (master-cv.md)",
+   "cambios": [
+    {
+     "s": "Título",
+     "t": "h"
+    },
+    {
+     "s": "Senior Full-Stack Developer",
+     "t": "-"
+    },
+    {
+     "s": "Full-Stack Engineer | Shopify Integrations & AI Agents",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL SUMMARY",
+     "t": "h"
+    },
+    {
+     "s": "I run technical discovery with customers, then build and launch integrations that fail safely: limited retries, no duplicates, and refunds or cancellations that hand off to a human. I use Claude Code and Codex daily, with specs and tests keeping the output reviewable.",
+     "t": "+"
+    },
+    {
+     "s": "TECHNICAL SKILLS",
+     "t": "h"
+    },
+    {
+     "s": "10 líneas del maestro",
+     "t": "-"
+    },
+    {
+     "s": "5 líneas: E-commerce, Integrations, AI, Stack, Customer work",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL EXPERIENCE",
+     "t": "h"
+    },
+    {
+     "s": "ClawPuzzle: Built an MCP server that gives an AI agent tools for Shopify, Meta Ads and Google Analytics 4.",
+     "t": "+"
+    },
+    {
+     "s": "Claw & Soul: middleware on AWS Lambda for webhooks, and the Gelato and Pictorem integrations for print and fulfillment.",
+     "t": "+"
+    },
+    {
+     "s": "Claw & Soul: Audit AI-written code: found and fixed an endpoint that lacked authentication, then checked the rest.",
+     "t": "+"
+    },
+    {
+     "s": "Kruger: Traced orders missing from tracking to couriers losing signal, then built offline capture with the team to fix it.",
+     "t": "+"
+    },
+    {
+     "s": "Meal Ordering System, programa LeapIN y Platzi",
+     "t": "-"
+    }
+   ],
+   "resumen": "1 página. Título Full-Stack Engineer | Shopify Integrations & AI Agents. Resumen y habilidades hacia integraciones que fallan de forma segura, Shopify y agentes de IA. ATS 100% (22/22). Brechas: helpdesk y plataformas de voz.",
+   "subidoEl": "2026-12-23T15:01:00Z"
+  }
+ ],
  "empresa": "Gorgias",
  "encaje": "Muy alto",
  "estado": "Aplicado",
@@ -82,5 +149,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, Ontario, Canada",
- "updatedAt": "2026-12-23T14:59:30Z"
+ "updatedAt": "2026-12-23T15:01:00Z"
 }
