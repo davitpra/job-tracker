@@ -145,9 +145,10 @@
  "modalidad": "Remoto",
  "moneda": "CAD",
  "n": 493,
- "notas": "2026-12-23: David trajo la oferta y pidió el CV sabiendo que exige 5+ años en P&C. Confirmó: historias de usuario, procesos actuales y futuros, especificaciones funcionales, IA para requisitos, datos y pruebas, capacitación a usuarios. Contacto del aviso para adaptaciones: hr@gocognition.com.\n2026-12-23: aplicado, sin cover letter hecha en este chat. El formulario pedía Desired Pay; Claude sugirió CA$85,000 al año; no confirmó qué puso. Falta confirmar dónde aplicó (plataforma).",
+ "notas": "2026-12-23: David trajo la oferta y pidió el CV sabiendo que exige 5+ años en P&C. Confirmó: historias de usuario, procesos actuales y futuros, especificaciones funcionales, IA para requisitos, datos y pruebas, capacitación a usuarios. Contacto del aviso para adaptaciones: hr@gocognition.com.\n2026-12-23: aplicado en la web de Cognition+, sin cover letter hecha en este chat. En Desired Pay puso CA$80,000–90,000.",
  "perfilSugerido": "Implementación",
  "periodo": "año",
+ "plataforma": "Web de Cognition+",
  "porQue": "Exige español e inglés. Levantamiento de requisitos y criterios de aceptación con clientes; facturación, cobros y facturación electrónica en Kruger e Idukay; IA aplicada a requisitos y datos. Oficina en London.",
  "prioridad": 1,
  "proximoPaso": "Buscar en LinkedIn a alguien de implementación o RR. HH. de Cognition+ y escribirle. Revisar respuesta a los 7 y 14 días (30 dic y 6 ene).",
@@ -165,5 +166,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "London, ON (oficina) o remoto en Canadá",
- "updatedAt": "2026-12-23T19:12:00Z"
+ "updatedAt": "2026-12-23T19:13:00Z"
 }
