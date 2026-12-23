@@ -1,84 +1,84 @@
 {
- "n": 441,
+ "anios": "3+",
+ "brechas": "Modalidad por confirmar: Wellfound lo muestra \"in office\" en Toronto; si es presencial, se descarta. Ritmo intenso: hasta 8 clientes a la vez. 166 solicitantes.",
+ "busqueda": "implementation",
+ "clasif": {
+  "filtro": "Dudoso: Toronto, híbrido o presencial",
+  "max": 14,
+  "pct": 93,
+  "prioridad": {
+   "ajustes": [],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 13,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa más proyectos; aceptan trabajo propio",
+    "n": 2,
+    "r": "3+ años creando integraciones, apps o servicios en uso"
+   },
+   {
+    "e": "Webhooks de Shopify, colas BullMQ, AWS Lambda",
+    "n": 2,
+    "r": "Diseñar entre sistemas: APIs, auth, webhooks, fallos"
+   },
+   {
+    "e": "Claude Code a diario, con specs y tests",
+    "n": 2,
+    "r": "Uso intensivo de IA con revisión de todo lo que produce"
+   },
+   {
+    "e": "Greenhouses: solo, de cero a piloto",
+    "n": 2,
+    "r": "Entregar versiones funcionando en días"
+   },
+   {
+    "e": "SRI, Shopify, fal.ai",
+    "n": 2,
+    "r": "Aprender APIs nuevas sin ayuda"
+   },
+   {
+    "e": "Con H&S y RR. HH.; menos con marcas grandes",
+    "n": 1,
+    "r": "Descubrimiento con clientes en llamadas y en sitio"
+   },
+   {
+    "e": "Soporte en producción propio",
+    "n": 2,
+    "r": "Responsable hasta producción"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-23T12:40:00Z",
+ "cvAdaptada": "Sí",
  "empresa": "Gorgias",
- "puesto": "Forward Deployed Engineer",
+ "encaje": "Muy alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4496540814",
  "linkedinId": "4496540814",
- "fuente": "LinkedIn (Apify)",
- "busqueda": "implementation",
+ "modalidad": "Por confirmar (Toronto)",
+ "n": 441,
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Salario visto fuera de LinkedIn: 139.000–154.000 al año; unos sitios dicen USD y otros CAD.\n2026-12-23: CV adaptado desde el CV maestro (1 página) y respaldado. Brechas: Gorgias u otro helpdesk y plataformas de voz.",
+ "perfilSugerido": "IA aplicada",
+ "porQue": "Construye con Claude Code sobre Shopify, su terreno en Claw & Soul. Valoran lo construido por cuenta propia y no exigen título.",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar la modalidad en la web de Gorgias o con un recruiter. Si es híbrido, aplicar con el CV maestro.",
  "publicada": "2026-12-22",
- "solicitantes": "166",
- "ubicacion": "Toronto, Ontario, Canada",
- "tipo": "Permanente",
+ "puesto": "Forward Deployed Engineer",
  "salario": "",
- "cvAdaptada": "No",
- "createdAt": "2026-12-23T12:40:00Z",
- "updatedAt": "2026-12-23T12:40:00Z",
+ "solicitantes": "166",
+ "techDes": [
+  "Shopify"
+ ],
  "techReq": [
   "REST APIs",
   "IA / LLM"
  ],
- "techDes": [
-  "Shopify"
- ],
- "estado": "Evaluar",
- "anios": "3+",
- "encaje": "Muy alto",
- "prioridad": 1,
- "modalidad": "Por confirmar (Toronto)",
- "perfilSugerido": "IA aplicada",
- "porQue": "Construye con Claude Code sobre Shopify, su terreno en Claw & Soul. Valoran lo construido por cuenta propia y no exigen título.",
- "brechas": "Modalidad por confirmar: Wellfound lo muestra \"in office\" en Toronto; si es presencial, se descarta. Ritmo intenso: hasta 8 clientes a la vez. 166 solicitantes.",
- "proximoPaso": "Confirmar la modalidad en la web de Gorgias o con un recruiter. Si es híbrido, aplicar con el CV maestro.",
- "contacto": null,
- "clasif": {
-  "pts": 13,
-  "max": 14,
-  "pct": 93,
-  "requisitos": [
-   {
-    "r": "3+ años creando integraciones, apps o servicios en uso",
-    "n": 2,
-    "e": "~3,8 en empresa más proyectos; aceptan trabajo propio"
-   },
-   {
-    "r": "Diseñar entre sistemas: APIs, auth, webhooks, fallos",
-    "n": 2,
-    "e": "Webhooks de Shopify, colas BullMQ, AWS Lambda"
-   },
-   {
-    "r": "Uso intensivo de IA con revisión de todo lo que produce",
-    "n": 2,
-    "e": "Claude Code a diario, con specs y tests"
-   },
-   {
-    "r": "Entregar versiones funcionando en días",
-    "n": 2,
-    "e": "Greenhouses: solo, de cero a piloto"
-   },
-   {
-    "r": "Aprender APIs nuevas sin ayuda",
-    "n": 2,
-    "e": "SRI, Shopify, fal.ai"
-   },
-   {
-    "r": "Descubrimiento con clientes en llamadas y en sitio",
-    "n": 1,
-    "e": "Con H&S y RR. HH.; menos con marcas grandes"
-   },
-   {
-    "r": "Responsable hasta producción",
-    "n": 2,
-    "e": "Soporte en producción propio"
-   }
-  ],
-  "prioridad": {
-   "base": 1,
-   "ajustes": [],
-   "final": 1
-  },
-  "rubrica": "2026-12-21",
-  "filtro": "Dudoso: Toronto, híbrido o presencial"
- },
- "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Salario visto fuera de LinkedIn: 139.000–154.000 al año; unos sitios dicen USD y otros CAD."
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-23T14:57:50Z"
 }

@@ -1,0 +1,33 @@
+# required
+Claude Code
+AI agent | AI agents
+integrations
+APIs
+auth | OAuth | authentication
+webhooks
+middleware
+Shopify
+technical discovery
+onsite
+production
+customer | customers
+logs
+refund | refunds
+human
+templates
+skills
+handover
+launch | launched
+subscription | subscription apps
+returns | Loop Returns
+3PL | 3PLs
+# preferred
+ERP | ERPs
+presales
+Forward Deployed | Forward-deployed
+e-commerce | ecommerce
+startup | Co-Founder
+# gaps
+Gorgias
+support software | helpdesk
+voice platforms
