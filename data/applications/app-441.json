@@ -1,153 +1,153 @@
 {
- "anios": "3+",
- "brechas": "Modalidad por confirmar: Wellfound lo muestra \"in office\" en Toronto; si es presencial, se descarta. Ritmo intenso: hasta 8 clientes a la vez. 166 solicitantes.",
- "busqueda": "implementation",
- "clasif": {
-  "filtro": "Dudoso: Toronto, híbrido o presencial",
-  "max": 14,
-  "pct": 93,
-  "prioridad": {
-   "ajustes": [],
-   "base": 1,
-   "final": 1
+  "anios": "3+",
+  "brechas": "Modalidad por confirmar: Wellfound lo muestra \"in office\" en Toronto; si es presencial, se descarta. Ritmo intenso: hasta 8 clientes a la vez. 166 solicitantes.",
+  "busqueda": "implementation",
+  "clasif": {
+    "filtro": "Dudoso: Toronto, híbrido o presencial",
+    "max": 14,
+    "pct": 93,
+    "prioridad": {
+      "ajustes": [],
+      "base": 1,
+      "final": 1
+    },
+    "pts": 13,
+    "requisitos": [
+      {
+        "e": "~3,8 en empresa más proyectos; aceptan trabajo propio",
+        "n": 2,
+        "r": "3+ años creando integraciones, apps o servicios en uso"
+      },
+      {
+        "e": "Webhooks de Shopify, colas BullMQ, AWS Lambda",
+        "n": 2,
+        "r": "Diseñar entre sistemas: APIs, auth, webhooks, fallos"
+      },
+      {
+        "e": "Claude Code a diario, con specs y tests",
+        "n": 2,
+        "r": "Uso intensivo de IA con revisión de todo lo que produce"
+      },
+      {
+        "e": "Greenhouses: solo, de cero a piloto",
+        "n": 2,
+        "r": "Entregar versiones funcionando en días"
+      },
+      {
+        "e": "SRI, Shopify, fal.ai",
+        "n": 2,
+        "r": "Aprender APIs nuevas sin ayuda"
+      },
+      {
+        "e": "Con H&S y RR. HH.; menos con marcas grandes",
+        "n": 1,
+        "r": "Descubrimiento con clientes en llamadas y en sitio"
+      },
+      {
+        "e": "Soporte en producción propio",
+        "n": 2,
+        "r": "Responsable hasta producción"
+      }
+    ],
+    "rubrica": "2026-12-21"
   },
-  "pts": 13,
-  "requisitos": [
-   {
-    "e": "~3,8 en empresa más proyectos; aceptan trabajo propio",
-    "n": 2,
-    "r": "3+ años creando integraciones, apps o servicios en uso"
-   },
-   {
-    "e": "Webhooks de Shopify, colas BullMQ, AWS Lambda",
-    "n": 2,
-    "r": "Diseñar entre sistemas: APIs, auth, webhooks, fallos"
-   },
-   {
-    "e": "Claude Code a diario, con specs y tests",
-    "n": 2,
-    "r": "Uso intensivo de IA con revisión de todo lo que produce"
-   },
-   {
-    "e": "Greenhouses: solo, de cero a piloto",
-    "n": 2,
-    "r": "Entregar versiones funcionando en días"
-   },
-   {
-    "e": "SRI, Shopify, fal.ai",
-    "n": 2,
-    "r": "Aprender APIs nuevas sin ayuda"
-   },
-   {
-    "e": "Con H&S y RR. HH.; menos con marcas grandes",
-    "n": 1,
-    "r": "Descubrimiento con clientes en llamadas y en sitio"
-   },
-   {
-    "e": "Soporte en producción propio",
-    "n": 2,
-    "r": "Responsable hasta producción"
-   }
-  ],
-  "rubrica": "2026-12-21"
- },
- "contacto": null,
- "createdAt": "2026-12-23T12:40:00Z",
- "cvAdaptada": "Sí",
- "cvVersiones": [
-  {
-   "archivo": "Resume - David Prado - Gorgias.pdf",
-   "assetId": "76211d2d2e79c4f81d04a725d5a6ae39",
-   "base": "Resume - David Prado Master EN NUEVO (master-cv.md)",
-   "cambios": [
+  "contacto": null,
+  "createdAt": "2026-12-23T12:40:00Z",
+  "cvAdaptada": "Sí",
+  "cvVersiones": [
     {
-     "s": "Título",
-     "t": "h"
-    },
-    {
-     "s": "Senior Full-Stack Developer",
-     "t": "-"
-    },
-    {
-     "s": "Full-Stack Engineer | Shopify Integrations & AI Agents",
-     "t": "+"
-    },
-    {
-     "s": "PROFESSIONAL SUMMARY",
-     "t": "h"
-    },
-    {
-     "s": "I run technical discovery with customers, then build and launch integrations that fail safely: limited retries, no duplicates, and refunds or cancellations that hand off to a human. I use Claude Code and Codex daily, with specs and tests keeping the output reviewable.",
-     "t": "+"
-    },
-    {
-     "s": "TECHNICAL SKILLS",
-     "t": "h"
-    },
-    {
-     "s": "10 líneas del maestro",
-     "t": "-"
-    },
-    {
-     "s": "5 líneas: E-commerce, Integrations, AI, Stack, Customer work",
-     "t": "+"
-    },
-    {
-     "s": "PROFESSIONAL EXPERIENCE",
-     "t": "h"
-    },
-    {
-     "s": "ClawPuzzle: Built an MCP server that gives an AI agent tools for Shopify, Meta Ads and Google Analytics 4.",
-     "t": "+"
-    },
-    {
-     "s": "Claw & Soul: middleware on AWS Lambda for webhooks, and the Gelato and Pictorem integrations for print and fulfillment.",
-     "t": "+"
-    },
-    {
-     "s": "Claw & Soul: Audit AI-written code: found and fixed an endpoint that lacked authentication, then checked the rest.",
-     "t": "+"
-    },
-    {
-     "s": "Kruger: Traced orders missing from tracking to couriers losing signal, then built offline capture with the team to fix it.",
-     "t": "+"
-    },
-    {
-     "s": "Meal Ordering System, programa LeapIN y Platzi",
-     "t": "-"
+      "archivo": "Resume - David Prado - Gorgias.pdf",
+      "assetId": "76211d2d2e79c4f81d04a725d5a6ae39",
+      "base": "Resume - David Prado Master EN NUEVO (master-cv.md)",
+      "cambios": [
+        {
+          "s": "Título",
+          "t": "h"
+        },
+        {
+          "s": "Senior Full-Stack Developer",
+          "t": "-"
+        },
+        {
+          "s": "Full-Stack Engineer | Shopify Integrations & AI Agents",
+          "t": "+"
+        },
+        {
+          "s": "PROFESSIONAL SUMMARY",
+          "t": "h"
+        },
+        {
+          "s": "I run technical discovery with customers, then build and launch integrations that fail safely: limited retries, no duplicates, and refunds or cancellations that hand off to a human. I use Claude Code and Codex daily, with specs and tests keeping the output reviewable.",
+          "t": "+"
+        },
+        {
+          "s": "TECHNICAL SKILLS",
+          "t": "h"
+        },
+        {
+          "s": "10 líneas del maestro",
+          "t": "-"
+        },
+        {
+          "s": "5 líneas: E-commerce, Integrations, AI, Stack, Customer work",
+          "t": "+"
+        },
+        {
+          "s": "PROFESSIONAL EXPERIENCE",
+          "t": "h"
+        },
+        {
+          "s": "ClawPuzzle: Built an MCP server that gives an AI agent tools for Shopify, Meta Ads and Google Analytics 4.",
+          "t": "+"
+        },
+        {
+          "s": "Claw & Soul: middleware on AWS Lambda for webhooks, and the Gelato and Pictorem integrations for print and fulfillment.",
+          "t": "+"
+        },
+        {
+          "s": "Claw & Soul: Audit AI-written code: found and fixed an endpoint that lacked authentication, then checked the rest.",
+          "t": "+"
+        },
+        {
+          "s": "Kruger: Traced orders missing from tracking to couriers losing signal, then built offline capture with the team to fix it.",
+          "t": "+"
+        },
+        {
+          "s": "Meal Ordering System, programa LeapIN y Platzi",
+          "t": "-"
+        }
+      ],
+      "resumen": "1 página. Título Full-Stack Engineer | Shopify Integrations & AI Agents. Resumen y habilidades hacia integraciones que fallan de forma segura, Shopify y agentes de IA. ATS 100% (22/22). Brechas: helpdesk y plataformas de voz.",
+      "subidoEl": "2026-12-23T15:01:00Z"
     }
-   ],
-   "resumen": "1 página. Título Full-Stack Engineer | Shopify Integrations & AI Agents. Resumen y habilidades hacia integraciones que fallan de forma segura, Shopify y agentes de IA. ATS 100% (22/22). Brechas: helpdesk y plataformas de voz.",
-   "subidoEl": "2026-12-23T15:01:00Z"
-  }
- ],
- "empresa": "Gorgias",
- "encaje": "Muy alto",
- "estado": "Aplicado",
- "fechaAplicacion": "2026-12-23",
- "fuente": "LinkedIn (Apify)",
- "link": "https://www.linkedin.com/jobs/view/4496540814",
- "linkedinId": "4496540814",
- "modalidad": "Por confirmar (Toronto)",
- "n": 441,
- "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Salario visto fuera de LinkedIn: 139.000–154.000 al año; unos sitios dicen USD y otros CAD.\n2026-12-23: CV adaptado desde el CV maestro (1 página) y respaldado. Brechas: Gorgias u otro helpdesk y plataformas de voz.\n2026-12-23: aplicado con el CV adaptado. Falta que David confirme la plataforma.",
- "perfilSugerido": "IA aplicada",
- "porQue": "Construye con Claude Code sobre Shopify, su terreno en Claw & Soul. Valoran lo construido por cuenta propia y no exigen título.",
- "prioridad": 1,
- "proximoPaso": "Aplicar en la web de la empresa (si se aplicó solo por LinkedIn; falta que David confirme dónde aplicó). Después: escribir a un recruiter o a alguien de Forward Deployed Engineering de Gorgias y preguntar la modalidad. Revisar el correo a los 7 y 14 días (30 dic y 6 ene).",
- "publicada": "2026-12-22",
- "puesto": "Forward Deployed Engineer",
- "rolObjetivo": "IA aplicada",
- "salario": "",
- "solicitantes": "166",
- "techDes": [
-  "Shopify"
- ],
- "techReq": [
-  "REST APIs",
-  "IA / LLM"
- ],
- "tipo": "Permanente",
- "ubicacion": "Toronto, Ontario, Canada",
- "updatedAt": "2026-12-23T15:01:00Z"
+  ],
+  "empresa": "Gorgias",
+  "encaje": "Muy alto",
+  "estado": "Aplicado",
+  "fechaAplicacion": "2026-12-23",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4496540814",
+  "linkedinId": "4496540814",
+  "modalidad": "Por confirmar (Toronto)",
+  "n": 441,
+  "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Salario visto fuera de LinkedIn: 139.000–154.000 al año; unos sitios dicen USD y otros CAD.\n2026-12-23: CV adaptado desde el CV maestro (1 página) y respaldado. Brechas: Gorgias u otro helpdesk y plataformas de voz.\n2026-12-23: aplicado con el CV adaptado. Falta que David confirme la plataforma.\n2026-12-29: David confirmó que aplicó en la web de la empresa (fecha exacta no indicada).",
+  "perfilSugerido": "IA aplicada",
+  "porQue": "Construye con Claude Code sobre Shopify, su terreno en Claw & Soul. Valoran lo construido por cuenta propia y no exigen título.",
+  "prioridad": 1,
+  "proximoPaso": "Escribir a un recruiter o a alguien de Forward Deployed Engineering de Gorgias y preguntar la modalidad. Revisar el correo a los 7 y 14 días (30 dic y 6 ene).",
+  "publicada": "2026-12-22",
+  "puesto": "Forward Deployed Engineer",
+  "rolObjetivo": "IA aplicada",
+  "salario": "",
+  "solicitantes": "166",
+  "techDes": [
+    "Shopify"
+  ],
+  "techReq": [
+    "REST APIs",
+    "IA / LLM"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T18:04:00Z"
 }
