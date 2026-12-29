@@ -1,0 +1,33 @@
+{
+  "busqueda": "implementation",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Coveo",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4496490164",
+  "linkedinId": "4496490164",
+  "motivoDescarte": [
+    "Senior o 5+ años"
+  ],
+  "n": 510,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Senior.",
+  "publicada": "2026-12-29",
+  "puesto": "Senior Solution Consultant - Implementation",
+  "salario": "",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "Java",
+    "React",
+    "Angular",
+    "Vue",
+    "IA / LLM"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Alberta Beach, Alberta, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

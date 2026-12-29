@@ -1,0 +1,91 @@
+{
+  "anios": "No indica",
+  "brechas": "Windows Server, Microsoft 365, Active Directory/Entra e Intune 🟡 (confirmar si los usó). Pide diploma en tecnología informática o ciberseguridad 🟡. Contrato de 12 meses.",
+  "clasif": {
+    "max": 12,
+    "pct": 75,
+    "prioridad": {
+      "ajustes": [
+        {
+          "t": "London",
+          "v": 1
+        },
+        {
+          "t": "contrato",
+          "v": 1
+        },
+        {
+          "t": "IT Support",
+          "v": -1
+        }
+      ],
+      "base": 2,
+      "final": 1
+    },
+    "pts": 9,
+    "requisitos": [
+      {
+        "e": "Diploma web",
+        "n": 1,
+        "r": "Diploma en informática o ciberseguridad"
+      },
+      {
+        "e": "Sin confirmar",
+        "n": 1,
+        "r": "Server, Microsoft 365, Active Directory"
+      },
+      {
+        "e": "Linux VPS, no Windows Server",
+        "n": 1,
+        "r": "Configuración de servidores"
+      },
+      {
+        "e": "Sí",
+        "n": 2,
+        "r": "Tecnologías actuales"
+      },
+      {
+        "e": "Trabajo independiente",
+        "n": 2,
+        "r": "Planificación y prioridades"
+      },
+      {
+        "e": "Soporte en Idukay",
+        "n": 2,
+        "r": "Comunicación y servicio al cliente"
+      }
+    ],
+    "rubrica": "2026-12-21"
+  },
+  "contacto": null,
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "ZTR Control Systems",
+  "encaje": "Medio",
+  "estado": "Por aplicar",
+  "fuente": "London Tech Jobs",
+  "link": "https://londontechjobs.ca/job.aspx?jid=f75cc36e-84d1-4833-aac8-69172487eb4e",
+  "modalidad": "Presencial (London)",
+  "moneda": "CAD",
+  "n": 548,
+  "notas": "2026-12-29: London Tech Jobs.",
+  "perfilSugerido": "IT Support",
+  "periodo": "hora",
+  "porQue": "En London, acepta recién graduados; atención al usuario, planificación y comunicación.",
+  "prioridad": 1,
+  "proximoPaso": "Confirmar experiencia con Active Directory y Microsoft 365; aplicar: https://ztr.bamboohr.com/careers/311",
+  "publicada": "2026-12-26",
+  "puesto": "IT Help Desk Support",
+  "salMax": 24,
+  "salMin": 22,
+  "salario": "CA$22 - CA$24 por hora",
+  "solicitantes": "",
+  "stack": "Azure",
+  "techDes": [],
+  "techReq": [
+    "Azure"
+  ],
+  "tipo": "Contrato",
+  "ubicacion": "London, Ontario",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

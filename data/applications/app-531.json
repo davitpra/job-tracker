@@ -1,0 +1,84 @@
+{
+  "anios": "No indica",
+  "brechas": "Hardware y redes 🟡; altas de usuarios y contraseñas 🟡 (confirmar si usó Active Directory / Microsoft 365). Modalidad no indicada: si es presencial en Mississauga, se descarta. 101 solicitantes. Publicada por agencia.",
+  "busqueda": "soporte",
+  "clasif": {
+    "filtro": "Dudoso: modalidad no indicada",
+    "max": 12,
+    "pct": 83,
+    "prioridad": {
+      "ajustes": [
+        {
+          "t": "IT Support",
+          "v": -1
+        },
+        {
+          "t": "contacto",
+          "v": 1
+        }
+      ],
+      "base": 1,
+      "final": 1
+    },
+    "pts": 10,
+    "requisitos": [
+      {
+        "e": "Soporte en Idukay",
+        "n": 2,
+        "r": "Punto de contacto para usuarios"
+      },
+      {
+        "e": "Software sí; hardware y redes sin confirmar",
+        "n": 1,
+        "r": "Diagnóstico de hardware, software y redes"
+      },
+      {
+        "e": "Jira",
+        "n": 2,
+        "r": "Registro y seguimiento de incidentes"
+      },
+      {
+        "e": "Sin confirmar",
+        "n": 1,
+        "r": "Altas, contraseñas, instalaciones"
+      },
+      {
+        "e": "ADRs",
+        "n": 2,
+        "r": "Documentación"
+      },
+      {
+        "e": "Usuarios no técnicos",
+        "n": 2,
+        "r": "Comunicación"
+      }
+    ],
+    "rubrica": "2026-12-21"
+  },
+  "contacto": "Vikrant Kumar Srivastava (publicó la oferta) · https://in.linkedin.com/in/vikrant-kumar-srivastava-6b975486",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "SISL Global",
+  "encaje": "Alto",
+  "estado": "Evaluar",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4507049308",
+  "linkedinId": "4507049308",
+  "modalidad": "No indicada (Mississauga)",
+  "n": 531,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0).",
+  "perfilSugerido": "IT Support",
+  "porQue": "Primer contacto con usuarios, registro de incidentes, documentación y atención al cliente.",
+  "prioridad": 1,
+  "proximoPaso": "Preguntar a la reclutadora si es híbrido o presencial.",
+  "publicada": "2026-12-29",
+  "puesto": "Desktop Support Specialist",
+  "salario": "",
+  "solicitantes": "101",
+  "stack": "",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Mississauga, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

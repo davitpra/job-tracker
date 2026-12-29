@@ -1,0 +1,29 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "EverCommerce",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505126315",
+  "linkedinId": "4505126315",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "200+ solicitantes",
+    "Rol distinto o por debajo del nivel"
+  ],
+  "n": 526,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Customer success comercial, híbrido Toronto 3 días.",
+  "periodo": "año",
+  "publicada": "2026-12-28",
+  "puesto": "EverPro - Customer Success Manager (Hybrid, Toronto)",
+  "salMax": 120000,
+  "salMin": 100000,
+  "salario": "CA$100,000 - CA$120,000 OTE",
+  "solicitantes": "200",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

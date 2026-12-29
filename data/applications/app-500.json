@@ -1,0 +1,29 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Saltworks Technologies: Industrial Water + Lithium",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505019846",
+  "linkedinId": "4505019846",
+  "motivoDescarte": [
+    "Híbrido o presencial"
+  ],
+  "n": 500,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Presencial en Richmond, BC.",
+  "publicada": "2026-12-28",
+  "puesto": "Systems Analyst",
+  "salario": "",
+  "solicitantes": "54",
+  "techDes": [],
+  "techReq": [
+    "Python",
+    "C# / .NET",
+    "SQL",
+    "REST APIs"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Richmond, British Columbia, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

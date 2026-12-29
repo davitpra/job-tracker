@@ -1,0 +1,24 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "RemotelyX",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4507060253",
+  "linkedinId": "4507060253",
+  "motivoDescarte": [
+    "Rol distinto o por debajo del nivel"
+  ],
+  "n": 523,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Customer success con ventas high-ticket y GoHighLevel obligatorio.",
+  "publicada": "2026-12-29",
+  "puesto": "Customer Success Manager",
+  "salario": "",
+  "solicitantes": "37",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

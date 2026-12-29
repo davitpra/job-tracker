@@ -1,0 +1,35 @@
+{
+  "busqueda": "qa",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Hinge Health",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4445534662",
+  "linkedinId": "4445534662",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Senior o 5+ años",
+    "200+ solicitantes"
+  ],
+  "n": 535,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Senior, Montreal.",
+  "periodo": "año",
+  "publicada": "2026-12-29",
+  "puesto": "Senior Quality Engineer",
+  "salMax": 135600,
+  "salMin": 90400,
+  "salario": "CA$90,400.00/yr - CA$135,600.00/yr",
+  "solicitantes": "200",
+  "techDes": [
+    "TypeScript",
+    "JavaScript",
+    "Python"
+  ],
+  "techReq": [
+    "React"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Montreal, Quebec, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

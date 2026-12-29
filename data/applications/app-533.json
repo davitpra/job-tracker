@@ -1,0 +1,29 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Flex",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4488024888",
+  "linkedinId": "4488024888",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "200+ solicitantes",
+    "Otra brecha técnica"
+  ],
+  "n": 533,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Pide 2+ años en soporte fintech y noches o fines de semana.",
+  "periodo": "año",
+  "publicada": "2026-12-29",
+  "puesto": "Customer Experience Specialist",
+  "salMax": 100000,
+  "salMin": 60000,
+  "salario": "CA$60,000.00/yr - CA$100,000.00/yr",
+  "solicitantes": "200",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

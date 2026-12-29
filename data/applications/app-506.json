@@ -1,0 +1,24 @@
+{
+  "busqueda": "qa",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "LTM",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505810741",
+  "linkedinId": "4505810741",
+  "motivoDescarte": [
+    "Senior o 5+ años"
+  ],
+  "n": 506,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). 5–7 años.",
+  "publicada": "2026-12-28",
+  "puesto": "User Acceptance Testing Analyst",
+  "salario": "",
+  "solicitantes": "96",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Mississauga, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

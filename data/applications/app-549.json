@@ -1,0 +1,89 @@
+{
+  "anios": "2–3",
+  "brechas": "Es soporte al consumidor, no soporte técnico. Atención por teléfono, chat y redes a volumen 🟡. Salesforce como plus.",
+  "clasif": {
+    "max": 12,
+    "pct": 75,
+    "prioridad": {
+      "ajustes": [
+        {
+          "t": "London",
+          "v": 1
+        },
+        {
+          "t": "salario 50K+",
+          "v": 1
+        },
+        {
+          "t": "soporte",
+          "v": 1
+        }
+      ],
+      "base": 2,
+      "final": 1
+    },
+    "pts": 9,
+    "requisitos": [
+      {
+        "e": "Soporte como parte del rol en Idukay",
+        "n": 1,
+        "r": "2–3 años de cara al cliente"
+      },
+      {
+        "e": "Usuarios no técnicos",
+        "n": 2,
+        "r": "Comunicación multicanal"
+      },
+      {
+        "e": "Poca evidencia",
+        "n": 1,
+        "r": "Resolver y calmar situaciones"
+      },
+      {
+        "e": "Jira, ADRs",
+        "n": 2,
+        "r": "Documentar casos"
+      },
+      {
+        "e": "En el CV",
+        "n": 2,
+        "r": "Word, Excel, Outlook"
+      },
+      {
+        "e": "Sin métricas de soporte",
+        "n": 1,
+        "r": "Multitarea con métricas"
+      }
+    ],
+    "rubrica": "2026-12-21"
+  },
+  "contacto": null,
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "CARFAX",
+  "encaje": "Medio",
+  "estado": "Por aplicar",
+  "fuente": "London Tech Jobs",
+  "link": "https://londontechjobs.ca/job.aspx?jid=db4136c5-b24d-4b62-9df9-f9bf5b35bf20",
+  "modalidad": "Híbrido (London)",
+  "moneda": "CAD",
+  "n": 549,
+  "notas": "2026-12-29: London Tech Jobs.",
+  "perfilSugerido": "Soporte técnico",
+  "periodo": "año",
+  "porQue": "Soporte a clientes en London sobre un producto de datos; documentar casos y explicar lo complejo en simple.",
+  "prioridad": 1,
+  "proximoPaso": "Aplicar: https://jobs.jobvite.com/carfax/job/ovP6AfwK",
+  "publicada": "2026-12-26",
+  "puesto": "Consumer Affairs Specialist",
+  "salMax": 60000,
+  "salMin": 50000,
+  "salario": "CA$50,000 - CA$60,000",
+  "solicitantes": "",
+  "stack": "",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "London, Ontario",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

@@ -1,0 +1,26 @@
+{
+  "busqueda": "implementation",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Parrot",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505032467",
+  "linkedinId": "4505032467",
+  "motivoDescarte": [
+    "Otra brecha técnica"
+  ],
+  "n": 512,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Drones (UAS) y viajes frecuentes.",
+  "publicada": "2026-12-28",
+  "puesto": "Field Executive - Canada (M/F)",
+  "salario": "",
+  "solicitantes": "25",
+  "techDes": [
+    "REST APIs"
+  ],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

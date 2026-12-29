@@ -1,0 +1,30 @@
+{
+  "busqueda": "qa",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "CAA Club Group",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4496469841",
+  "linkedinId": "4496469841",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Senior o 5+ años"
+  ],
+  "n": 498,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Senior, 7+ años en Guidewire.",
+  "periodo": "año",
+  "publicada": "2026-12-29",
+  "puesto": "Senior Quality Assurance Analyst",
+  "salMax": 91500,
+  "salMin": 59500,
+  "salario": "CA$59,500.00/yr - CA$91,500.00/yr",
+  "solicitantes": "122",
+  "techDes": [],
+  "techReq": [
+    "REST APIs"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Mississauga, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

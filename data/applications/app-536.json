@@ -1,0 +1,31 @@
+{
+  "busqueda": "implementation",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "EliseAI",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4500069222",
+  "linkedinId": "4500069222",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Híbrido o presencial",
+    "200+ solicitantes"
+  ],
+  "n": 536,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Toronto, 5 días en oficina.",
+  "periodo": "año",
+  "publicada": "2026-12-29",
+  "puesto": "Implementation Specialist | Housing",
+  "salMax": 95000,
+  "salMin": 75000,
+  "salario": "CA$75,000 - CA$95,000",
+  "solicitantes": "200",
+  "techDes": [],
+  "techReq": [
+    "IA / LLM"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

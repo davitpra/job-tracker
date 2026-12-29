@@ -1,0 +1,31 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "MDA Space",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4490103477",
+  "linkedinId": "4490103477",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Híbrido o presencial",
+    "Otra brecha técnica"
+  ],
+  "n": 527,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Presencial en sitio con 50 % de viajes; Linux, redes y Python/Bash.",
+  "periodo": "año",
+  "publicada": "2026-12-29",
+  "puesto": "I.T. / Field Integration & Support Engineer - Contract role (12-16 months)",
+  "salMax": 102300,
+  "salMin": 74400,
+  "salario": "CA$74,400 - CA$102,300",
+  "solicitantes": "110",
+  "techDes": [],
+  "techReq": [
+    "Python"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Ottawa, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

@@ -1,0 +1,29 @@
+{
+  "busqueda": "qa",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Tekgence Inc",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505810301",
+  "linkedinId": "4505810301",
+  "motivoDescarte": [
+    "Senior o 5+ años"
+  ],
+  "n": 528,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). 8+ años.",
+  "publicada": "2026-12-28",
+  "puesto": "QA Accessibility Tester",
+  "salario": "",
+  "solicitantes": "27",
+  "techDes": [],
+  "techReq": [
+    "Azure",
+    "CI/CD",
+    "Cypress",
+    "Playwright"
+  ],
+  "tipo": "Contrato",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

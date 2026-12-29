@@ -1,0 +1,28 @@
+{
+  "busqueda": "qa",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "LTM",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4506832501",
+  "linkedinId": "4506832501",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Senior o 5+ años"
+  ],
+  "n": 501,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). 5–7 años en UAT.",
+  "periodo": "año",
+  "publicada": "2026-12-28",
+  "puesto": "Specialist - Quality Engineering",
+  "salMax": 110000,
+  "salMin": 85000,
+  "salario": "$85,000.00/yr - $110,000.00/yr",
+  "solicitantes": "46",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

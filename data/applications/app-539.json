@@ -1,0 +1,120 @@
+{
+  "anios": "No indica",
+  "brechas": "Reclutadora, sin empresa final, sin modalidad ni salario; aviso genérico. 200+ solicitantes (excepción por publicada hace 1 día).",
+  "busqueda": "backend",
+  "clasif": {
+    "filtro": "Dudoso: reclutadora sin modalidad",
+    "max": 18,
+    "pct": 94,
+    "prioridad": {
+      "ajustes": [
+        {
+          "t": "200+ solicitantes",
+          "v": -1
+        },
+        {
+          "t": "contacto",
+          "v": 1
+        }
+      ],
+      "base": 1,
+      "final": 1
+    },
+    "pts": 17,
+    "requisitos": [
+      {
+        "e": "Core",
+        "n": 2,
+        "r": "HTML, CSS, JavaScript"
+      },
+      {
+        "e": "React, Next.js",
+        "n": 2,
+        "r": "Framework frontend"
+      },
+      {
+        "e": "Node, NestJS",
+        "n": 2,
+        "r": "Backend"
+      },
+      {
+        "e": "Kruger",
+        "n": 2,
+        "r": "APIs REST"
+      },
+      {
+        "e": "PostgreSQL, MongoDB",
+        "n": 2,
+        "r": "Bases de datos y SQL"
+      },
+      {
+        "e": "Sin detalle en el CV",
+        "n": 1,
+        "r": "Autenticación JWT/OAuth"
+      },
+      {
+        "e": "Sí",
+        "n": 2,
+        "r": "Git"
+      },
+      {
+        "e": "Jest",
+        "n": 2,
+        "r": "Pruebas"
+      },
+      {
+        "e": "AWS, Docker",
+        "n": 2,
+        "r": "Nube, Docker, CI/CD"
+      }
+    ],
+    "rubrica": "2026-12-21"
+  },
+  "contacto": "M.M Subin Kumar (publicó la oferta) · https://in.linkedin.com/in/m-m-subin-kumar",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Hi5 Recruitment",
+  "encaje": "Muy alto",
+  "estado": "Evaluar",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4506845034",
+  "linkedinId": "4506845034",
+  "modalidad": "No indicada (Canadá)",
+  "n": 539,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0).",
+  "perfilSugerido": "Full-stack",
+  "porQue": "HTML/CSS/JS, React, Node, REST, PostgreSQL, Jest, Docker y CI/CD: todo está en su CV.",
+  "prioridad": 1,
+  "proximoPaso": "Preguntar modalidad, cliente y salario.",
+  "publicada": "2026-12-28",
+  "puesto": "Full Stack Developer",
+  "salario": "",
+  "solicitantes": "200",
+  "stack": "JavaScript, Python, Java, C# / .NET, SQL, React, Angular, Vue, HTML / CSS, Node.js, REST APIs, PostgreSQL, MySQL, MongoDB, AWS, GCP, Azure, Docker, CI/CD, Jest",
+  "techDes": [],
+  "techReq": [
+    "JavaScript",
+    "Python",
+    "Java",
+    "C# / .NET",
+    "SQL",
+    "React",
+    "Angular",
+    "Vue",
+    "HTML / CSS",
+    "Node.js",
+    "REST APIs",
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Docker",
+    "CI/CD",
+    "Jest"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

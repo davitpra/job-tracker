@@ -1,0 +1,28 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "CanDeal",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4506212612",
+  "linkedinId": "4506212612",
+  "motivoDescarte": [
+    "Senior o 5+ años",
+    "Otra brecha técnica"
+  ],
+  "n": 511,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). 5 años en renta fija.",
+  "publicada": "2026-12-29",
+  "puesto": "Product Support Specialist",
+  "salario": "",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [
+    "Python",
+    "SQL"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

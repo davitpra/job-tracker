@@ -1,0 +1,36 @@
+{
+  "busqueda": "backend",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Tubi",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4430154364",
+  "linkedinId": "4430154364",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Senior o 5+ años",
+    "Híbrido o presencial"
+  ],
+  "n": 546,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Senior, 5+ años, híbrido Toronto.",
+  "periodo": "año",
+  "publicada": "2026-12-29",
+  "puesto": "Senior Software Engineer, Growth",
+  "salMax": 196000,
+  "salMin": 137200,
+  "salario": "CA$137,200 - CA$196,000",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "HTML / CSS",
+    "Node.js",
+    "REST APIs"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

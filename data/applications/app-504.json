@@ -1,0 +1,103 @@
+{
+  "anios": "3–5",
+  "brechas": "3–5 años de QA de APIs/backend 🟡. Postman, AWS y JMeter 🟡. Sede en Montreal: confirmar que el remoto vale desde Ontario.",
+  "busqueda": "qa",
+  "clasif": {
+    "filtro": "Dudoso: remoto con sede en Montreal",
+    "max": 16,
+    "pct": 88,
+    "prioridad": {
+      "ajustes": [
+        {
+          "t": "residencia",
+          "v": 1
+        },
+        {
+          "t": "reciente y <50 solicitantes",
+          "v": 1
+        }
+      ],
+      "base": 1,
+      "final": 1
+    },
+    "pts": 14,
+    "requisitos": [
+      {
+        "e": "Diploma Fanshawe + experiencia",
+        "n": 2,
+        "r": "Título o experiencia equivalente"
+      },
+      {
+        "e": "Pruebas como desarrollador, no en un rol de QA",
+        "n": 1,
+        "r": "3–5 años de QA de backend, API o integración"
+      },
+      {
+        "e": "TypeScript, Jest, Cypress",
+        "n": 2,
+        "r": "Código para automatizar (JS/TS)"
+      },
+      {
+        "e": "Claude Code y Codex a diario",
+        "n": 2,
+        "r": "IA en QA"
+      },
+      {
+        "e": "SQL y AWS; sin JMeter confirmado",
+        "n": 1,
+        "r": "Postman, SQL, AWS, pruebas de carga"
+      },
+      {
+        "e": "Delphi y Kruger",
+        "n": 2,
+        "r": "Agile y Jira"
+      },
+      {
+        "e": "Inglés profesional",
+        "n": 2,
+        "r": "Inglés fluido"
+      },
+      {
+        "e": "Cumple",
+        "n": 2,
+        "r": "Residencia o permiso en Canadá"
+      }
+    ],
+    "rubrica": "2026-12-21"
+  },
+  "contacto": null,
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Tecsys Inc.",
+  "encaje": "Alto",
+  "estado": "Evaluar",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4490244095",
+  "linkedinId": "4490244095",
+  "modalidad": "Remoto (sede en Montreal; confirmar)",
+  "n": 504,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0).",
+  "perfilSugerido": "QA",
+  "porQue": "Automatización de pruebas en JS/TypeScript, IA en el flujo diario, Jira e inglés. Pide ciudadanía, residencia o permiso de trabajo en Canadá.",
+  "prioridad": 1,
+  "proximoPaso": "Confirmar que el remoto vale desde Ontario y aplicar.",
+  "publicada": "2026-12-29",
+  "puesto": "QA Analyst",
+  "salario": "",
+  "solicitantes": "25",
+  "stack": "TypeScript, JavaScript, Python, Java, SQL, REST APIs, AWS, CI/CD",
+  "techDes": [],
+  "techReq": [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "Java",
+    "SQL",
+    "REST APIs",
+    "AWS",
+    "CI/CD"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Montreal, Quebec, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

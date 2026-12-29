@@ -1,0 +1,33 @@
+{
+  "busqueda": "qa",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "S M Software Solutions Inc",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4507060126",
+  "linkedinId": "4507060126",
+  "motivoDescarte": [
+    "Senior o 5+ años"
+  ],
+  "n": 495,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). 5+ años/Senior.",
+  "publicada": "2026-12-29",
+  "puesto": "RQ11926 – Systems Testing/QA Specialist – Senior",
+  "salario": "",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [
+    "JavaScript",
+    "Python",
+    "Java",
+    "SQL",
+    "REST APIs",
+    "Azure",
+    "CI/CD",
+    "Cypress"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

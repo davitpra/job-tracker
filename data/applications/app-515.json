@@ -1,0 +1,24 @@
+{
+  "busqueda": "london-soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "MPI Solutions Inc",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505207236",
+  "linkedinId": "4505207236",
+  "motivoDescarte": [
+    "Senior o 5+ años"
+  ],
+  "n": 515,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). 5+ años obligatorios en automatización industrial.",
+  "publicada": "2026-12-29",
+  "puesto": "Intermediate Automation / Controls Specialist",
+  "salario": "",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "London, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

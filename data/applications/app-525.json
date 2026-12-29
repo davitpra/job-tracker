@@ -1,0 +1,93 @@
+{
+  "anios": "3+",
+  "brechas": "RAG, agentes y bases vectoriales 🟡. Infraestructura de IA (hosting, costos, gobierno) 🟡. UiPath y entornos de manufactura (SAP, MES) como contexto nuevo. 107 solicitantes. Confirmar días de oficina.",
+  "busqueda": "implementation",
+  "clasif": {
+    "filtro": "Dudoso: días de oficina no indicados",
+    "max": 14,
+    "pct": 86,
+    "prioridad": {
+      "ajustes": [
+        {
+          "t": "empresa suma al CV",
+          "v": 1
+        }
+      ],
+      "base": 1,
+      "final": 1
+    },
+    "pts": 12,
+    "requisitos": [
+      {
+        "e": "~3,8 años en software + soporte en Idukay",
+        "n": 2,
+        "r": "3+ años en rol técnico de cara al cliente"
+      },
+      {
+        "e": "TypeScript, Python básico",
+        "n": 2,
+        "r": "Programación"
+      },
+      {
+        "e": "Visión y prompting en Claw & Soul; sin RAG",
+        "n": 1,
+        "r": "Experiencia práctica con IA (LLM, RAG, agentes)"
+      },
+      {
+        "e": "Uso en producción; sin model hosting",
+        "n": 1,
+        "r": "Infraestructura de IA"
+      },
+      {
+        "e": "Greenhouses, Horizon Place",
+        "n": 2,
+        "r": "Trato con clientes"
+      },
+      {
+        "e": "Diagnóstico en producción",
+        "n": 2,
+        "r": "Análisis y resolución"
+      },
+      {
+        "e": "Inglés profesional",
+        "n": 2,
+        "r": "Comunicación en inglés"
+      }
+    ],
+    "rubrica": "2026-12-21"
+  },
+  "contacto": null,
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "UiPath",
+  "encaje": "Alto",
+  "estado": "Evaluar",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4496833038",
+  "linkedinId": "4496833038",
+  "modalidad": "Híbrido u oficina según equipo (Toronto)",
+  "n": 525,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0).",
+  "perfilSugerido": "Implementación",
+  "porQue": "Rol técnico de cara al cliente con integraciones y agentes de IA: APIs, pipelines con fal.ai, Claude Code y soporte a clientes.",
+  "prioridad": 1,
+  "proximoPaso": "Confirmar días de oficina en el aviso de UiPath y aplicar.",
+  "publicada": "2026-12-29",
+  "puesto": "Technical Account Manager",
+  "salario": "",
+  "solicitantes": "107",
+  "stack": "Python, Java, C# / .NET, AWS, GCP, Azure, IA / LLM",
+  "techDes": [],
+  "techReq": [
+    "Python",
+    "Java",
+    "C# / .NET",
+    "AWS",
+    "GCP",
+    "Azure",
+    "IA / LLM"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

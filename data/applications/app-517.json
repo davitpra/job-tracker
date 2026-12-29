@@ -1,0 +1,25 @@
+{
+  "busqueda": "implementation",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Check Point Software",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4499434650",
+  "linkedinId": "4499434650",
+  "motivoDescarte": [
+    "Francés",
+    "Híbrido o presencial"
+  ],
+  "n": 517,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Francés, Montreal.",
+  "publicada": "2026-12-29",
+  "puesto": "Associate Professional Services Consultant (French-speaking)",
+  "salario": "",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Montreal, Quebec, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

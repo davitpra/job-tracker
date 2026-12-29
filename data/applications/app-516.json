@@ -1,0 +1,25 @@
+{
+  "busqueda": "london-soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Aquatell Inc.",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505800601",
+  "linkedinId": "4505800601",
+  "motivoDescarte": [
+    "Senior o 5+ años",
+    "Rol distinto o por debajo del nivel"
+  ],
+  "n": 516,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Senior, ventas técnicas.",
+  "publicada": "2026-12-28",
+  "puesto": "Senior Technical Sales and Support Specialist",
+  "salario": "",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "London, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

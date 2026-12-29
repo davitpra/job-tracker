@@ -1,0 +1,26 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Tenstorrent",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4498655611",
+  "linkedinId": "4498655611",
+  "motivoDescarte": [
+    "Senior o 5+ años"
+  ],
+  "n": 529,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Sr. Staff.",
+  "publicada": "2026-12-29",
+  "puesto": "Sr. Staff Field Application Engineer",
+  "salario": "",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [
+    "IA / LLM"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Greater Toronto Area, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

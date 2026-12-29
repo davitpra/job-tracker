@@ -1,0 +1,30 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Softchoice",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4497576873",
+  "linkedinId": "4497576873",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Rol distinto o por debajo del nivel"
+  ],
+  "n": 530,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Licenciamiento Microsoft con venta adicional.",
+  "periodo": "año",
+  "publicada": "2026-12-28",
+  "puesto": "Microsoft Technology Associate, SLED (Canada)",
+  "salMax": 70000,
+  "salMin": 56000,
+  "salario": "CA$56,000 - CA$70,000",
+  "solicitantes": "51",
+  "techDes": [],
+  "techReq": [
+    "Azure"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Greater Toronto Area, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

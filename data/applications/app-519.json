@@ -1,0 +1,34 @@
+{
+  "busqueda": "implementation",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Slide",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4506873096",
+  "linkedinId": "4506873096",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Francés",
+    "Rol distinto o por debajo del nivel"
+  ],
+  "n": 519,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Preventa en francés.",
+  "periodo": "año",
+  "publicada": "2026-12-28",
+  "puesto": "Spécialiste en prévente technique",
+  "salMax": 145000,
+  "salMin": 115000,
+  "salario": "CA$115,000.00/yr - CA$145,000.00/yr",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [
+    "Vue",
+    "AWS",
+    "GCP",
+    "Azure"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

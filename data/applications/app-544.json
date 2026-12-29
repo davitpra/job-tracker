@@ -1,0 +1,29 @@
+{
+  "busqueda": "qa",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "CGI",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4499286388",
+  "linkedinId": "4499286388",
+  "motivoDescarte": [
+    "Senior o 5+ años",
+    "Francés"
+  ],
+  "n": 544,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Senior, Montreal.",
+  "publicada": "2026-12-29",
+  "puesto": "Développeur Senior de tests automatisés (SDET)",
+  "salario": "",
+  "solicitantes": "40",
+  "techDes": [],
+  "techReq": [
+    "REST APIs",
+    "Cypress",
+    "Playwright"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Montreal, Quebec, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

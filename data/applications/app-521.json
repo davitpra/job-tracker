@@ -1,0 +1,29 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Levitate",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4496823699",
+  "linkedinId": "4496823699",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "200+ solicitantes",
+    "Rol distinto o por debajo del nivel"
+  ],
+  "n": 521,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Customer success comercial con metas de retención; modalidad no indicada.",
+  "periodo": "año",
+  "publicada": "2026-12-29",
+  "puesto": "Customer Success Specialist",
+  "salMax": 55000,
+  "salMin": 10000,
+  "salario": "CA$55,000 + CA$10,000 bonus",
+  "solicitantes": "200",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

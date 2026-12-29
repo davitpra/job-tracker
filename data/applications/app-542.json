@@ -1,0 +1,39 @@
+{
+  "busqueda": "backend",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Foresters Financial",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4473159870",
+  "linkedinId": "4473159870",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Java/Kotlin, .NET o C#",
+    "200+ solicitantes"
+  ],
+  "n": 542,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Núcleo Microsoft: .NET, C# y Azure.",
+  "periodo": "año",
+  "publicada": "2026-12-29",
+  "puesto": "Software Developer",
+  "salMax": 84700,
+  "salMin": 59000,
+  "salario": "CA$59,000 - CA$84,700",
+  "solicitantes": "200",
+  "techDes": [],
+  "techReq": [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "C# / .NET",
+    "SQL",
+    "REST APIs",
+    "Azure",
+    "CI/CD",
+    "IA / LLM"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

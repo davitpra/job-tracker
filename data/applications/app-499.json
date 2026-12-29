@@ -1,0 +1,33 @@
+{
+  "busqueda": "qa",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Aspen Technology",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4496482773",
+  "linkedinId": "4496482773",
+  "motivoDescarte": [
+    "Senior o 5+ años",
+    "Híbrido o presencial"
+  ],
+  "n": 499,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Senior, Montreal.",
+  "publicada": "2026-12-29",
+  "puesto": "Senior Quality Engineer",
+  "salario": "",
+  "solicitantes": "63",
+  "techDes": [],
+  "techReq": [
+    "JavaScript",
+    "Python",
+    "Java",
+    "C# / .NET",
+    "REST APIs",
+    "CI/CD",
+    "IA / LLM"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Greater Montreal Metropolitan Area",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

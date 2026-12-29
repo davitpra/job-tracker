@@ -1,0 +1,25 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Check Point Software",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4506821672",
+  "linkedinId": "4506821672",
+  "motivoDescarte": [
+    "Senior o 5+ años",
+    "Otra brecha técnica"
+  ],
+  "n": 520,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). 8+ años y experiencia en Check Point.",
+  "publicada": "2026-12-28",
+  "puesto": "Advanced Technical Account Manager",
+  "salario": "",
+  "solicitantes": "28",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Toronto, Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

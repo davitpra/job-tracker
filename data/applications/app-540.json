@@ -1,0 +1,37 @@
+{
+  "busqueda": "backend",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Remitly",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4499444893",
+  "linkedinId": "4499444893",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Híbrido o presencial",
+    "200+ solicitantes"
+  ],
+  "n": 540,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Burnaby, híbrido 3 días.",
+  "periodo": "año",
+  "publicada": "2026-12-29",
+  "puesto": "Software Development Engineer II",
+  "salMax": 145000,
+  "salMin": 124000,
+  "salario": "CA$124,000 - CA$145,000",
+  "solicitantes": "200",
+  "techDes": [],
+  "techReq": [
+    "TypeScript",
+    "JavaScript",
+    "Java",
+    "Go",
+    "React",
+    "REST APIs",
+    "CI/CD"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Burnaby, British Columbia, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

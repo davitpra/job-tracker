@@ -1,0 +1,25 @@
+{
+  "busqueda": "implementation",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Chrome Technologies",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4506231177",
+  "linkedinId": "4506231177",
+  "motivoDescarte": [
+    "Francés",
+    "Otra brecha técnica"
+  ],
+  "n": 545,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Oracle Fusion en francés, Montreal.",
+  "publicada": "2026-12-29",
+  "puesto": "Spécialistes Oracle Fusion",
+  "salario": "",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Montreal, Quebec, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

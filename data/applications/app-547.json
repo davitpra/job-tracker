@@ -1,0 +1,100 @@
+{
+  "anios": "3+",
+  "brechas": "Microservicios 🟡. Pide liderar y mentorear ingenieros: usar Kruger como líder técnico.",
+  "clasif": {
+    "max": 14,
+    "pct": 93,
+    "prioridad": {
+      "ajustes": [
+        {
+          "t": "London",
+          "v": 1
+        },
+        {
+          "t": "salario 50K+",
+          "v": 1
+        }
+      ],
+      "base": 1,
+      "final": 1
+    },
+    "pts": 13,
+    "requisitos": [
+      {
+        "e": "~3,8 en empresa",
+        "n": 2,
+        "r": "3+ años diseñando sistemas"
+      },
+      {
+        "e": "React, Next.js, NestJS",
+        "n": 2,
+        "r": "Full-stack con framework JS moderno"
+      },
+      {
+        "e": "APIs sí; microservicios poco",
+        "n": 1,
+        "r": "APIs REST/GraphQL y microservicios"
+      },
+      {
+        "e": "Kruger, Claw & Soul",
+        "n": 2,
+        "r": "AWS, CI/CD, contenedores, BD"
+      },
+      {
+        "e": "Datadog, Sentry",
+        "n": 2,
+        "r": "Monitoreo y alertas"
+      },
+      {
+        "e": "Greenhouses",
+        "n": 2,
+        "r": "Ciclo completo de desarrollo"
+      },
+      {
+        "e": "Líder técnico en Urbano",
+        "n": 2,
+        "r": "Liderar y mentorear"
+      }
+    ],
+    "rubrica": "2026-12-21"
+  },
+  "contacto": null,
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "CARFAX",
+  "encaje": "Muy alto",
+  "estado": "Por aplicar",
+  "fuente": "London Tech Jobs",
+  "link": "https://londontechjobs.ca/job.aspx?jid=87e01c50-de6f-47bd-9276-dc41ba9e6572",
+  "modalidad": "Híbrido (2 días en London)",
+  "moneda": "CAD",
+  "n": 547,
+  "notas": "2026-12-29: London Tech Jobs.",
+  "perfilSugerido": "Full-stack",
+  "periodo": "año",
+  "porQue": "TypeScript full-stack en London; APIs, AWS, contenedores, CI/CD y monitoreo. 3+ años: cumple con ~3,8.",
+  "prioridad": 1,
+  "proximoPaso": "Aplicar en la web de Carfax: https://jobs.jobvite.com/carfax/job/omfWAfwR",
+  "publicada": "2026-12-26",
+  "puesto": "Software Engineer",
+  "salMax": 122000,
+  "salMin": 82000,
+  "salario": "CA$82,000 - CA$122,000",
+  "solicitantes": "",
+  "stack": "TypeScript, REST APIs, GraphQL, Microservicios, AWS, CI/CD, Docker",
+  "techDes": [
+    "IA / LLM"
+  ],
+  "techReq": [
+    "TypeScript",
+    "REST APIs",
+    "GraphQL",
+    "Microservicios",
+    "AWS",
+    "CI/CD",
+    "Docker"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "London, Ontario",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

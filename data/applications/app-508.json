@@ -1,0 +1,24 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Sutherland",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4507044762",
+  "linkedinId": "4507044762",
+  "motivoDescarte": [
+    "Francés"
+  ],
+  "n": 508,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Francés obligatorio.",
+  "publicada": "2026-12-29",
+  "puesto": "Bilingual French Support Representative - Streaming Services",
+  "salario": "",
+  "solicitantes": "25",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Moncton, New Brunswick, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

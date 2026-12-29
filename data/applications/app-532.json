@@ -1,0 +1,29 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "SII Canada",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4491502961",
+  "linkedinId": "4491502961",
+  "motivoDescarte": [
+    "Francés",
+    "Híbrido o presencial"
+  ],
+  "n": 532,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Francés, Montreal.",
+  "publicada": "2026-12-29",
+  "puesto": "Analyste Support Application (Intermédiaire)",
+  "salario": "",
+  "solicitantes": "45",
+  "techDes": [],
+  "techReq": [
+    "Python",
+    "SQL",
+    "REST APIs"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Montreal, Quebec, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

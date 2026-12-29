@@ -1,0 +1,24 @@
+{
+  "busqueda": "soporte",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "iManage",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505596821",
+  "linkedinId": "4505596821",
+  "motivoDescarte": [
+    "Rol distinto o por debajo del nivel"
+  ],
+  "n": 524,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Customer success de adopción y expansión; se prefiere JD o paralegal.",
+  "publicada": "2026-12-28",
+  "puesto": "Customer Success Manager, Closing Folders",
+  "salario": "",
+  "solicitantes": "69",
+  "techDes": [],
+  "techReq": [],
+  "tipo": "Permanente",
+  "ubicacion": "Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

@@ -1,0 +1,83 @@
+{
+  "anios": "No indica",
+  "brechas": "Modalidad no indicada. Planes de prueba formales 🟡. Aviso genérico y empresa difícil de identificar (\"Technology Solution\"): verificarla antes de enviar datos.",
+  "busqueda": "qa",
+  "clasif": {
+    "filtro": "Dudoso: modalidad no indicada",
+    "max": 14,
+    "pct": 86,
+    "prioridad": {
+      "ajustes": [],
+      "base": 1,
+      "final": 1
+    },
+    "pts": 12,
+    "requisitos": [
+      {
+        "e": "Diploma Fanshawe",
+        "n": 2,
+        "r": "Título o diploma en informática"
+      },
+      {
+        "e": "Pruebas como desarrollador",
+        "n": 1,
+        "r": "Experiencia en pruebas de software"
+      },
+      {
+        "e": "Kruger, Delphi",
+        "n": 2,
+        "r": "SDLC y metodologías de prueba"
+      },
+      {
+        "e": "Sin planes formales confirmados",
+        "n": 1,
+        "r": "Planes y casos de prueba"
+      },
+      {
+        "e": "Jest, Cypress",
+        "n": 2,
+        "r": "Pruebas manuales y automatizadas"
+      },
+      {
+        "e": "Sentry, Datadog, logs",
+        "n": 2,
+        "r": "Diagnóstico de problemas"
+      },
+      {
+        "e": "ADRs, trato con usuarios",
+        "n": 2,
+        "r": "Comunicación escrita y oral"
+      }
+    ],
+    "rubrica": "2026-12-21"
+  },
+  "contacto": null,
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Technology Solution",
+  "encaje": "Alto",
+  "estado": "Evaluar",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505814850",
+  "linkedinId": "4505814850",
+  "modalidad": "No indicada (Ontario)",
+  "n": 518,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0).",
+  "perfilSugerido": "QA",
+  "porQue": "Pruebas funcionales, de integración y regresión; SQL y APIs; diagnóstico de fallos.",
+  "prioridad": 1,
+  "proximoPaso": "Verificar la empresa y la modalidad antes de aplicar.",
+  "publicada": "2026-12-28",
+  "puesto": "Quality Assurance Analyst",
+  "salario": "",
+  "solicitantes": "76",
+  "stack": "SQL, REST APIs",
+  "techDes": [],
+  "techReq": [
+    "SQL",
+    "REST APIs"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Ontario, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

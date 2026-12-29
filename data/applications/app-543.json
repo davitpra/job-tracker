@@ -1,0 +1,75 @@
+{
+  "anios": "No indica",
+  "brechas": "Riesgo de aviso falso o de recolección de datos: muy genérico, salario en USD, \"Easy Apply y revisa tu correo\". No confirma que acepte Canadá. Otros avisos de Crewlia ya se descartaron.",
+  "busqueda": "backend",
+  "clasif": {
+    "filtro": "Dudoso: países admitidos y empresa sin datos",
+    "max": 10,
+    "pct": 100,
+    "prioridad": {
+      "ajustes": [],
+      "base": 1,
+      "final": 1
+    },
+    "pts": 10,
+    "requisitos": [
+      {
+        "e": "Kruger, Greenhouses",
+        "n": 2,
+        "r": "Experiencia en sistemas full-stack en producción"
+      },
+      {
+        "e": "Core",
+        "n": 2,
+        "r": "TypeScript"
+      },
+      {
+        "e": "Core",
+        "n": 2,
+        "r": "Node, React, BD relacionales, REST"
+      },
+      {
+        "e": "AWS, colas",
+        "n": 2,
+        "r": "Nube y arquitectura"
+      },
+      {
+        "e": "Desarrollador único",
+        "n": 2,
+        "r": "Resolución y autonomía"
+      }
+    ],
+    "rubrica": "2026-12-21"
+  },
+  "contacto": null,
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Crewlia",
+  "encaje": "Muy alto",
+  "estado": "Evaluar",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4507039467",
+  "linkedinId": "4507039467",
+  "modalidad": "Remoto (\"países admitidos\")",
+  "n": 543,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0).",
+  "perfilSugerido": "Full-stack",
+  "porQue": "TypeScript, Node, React, bases relacionales, REST y nube.",
+  "prioridad": 1,
+  "proximoPaso": "Verificar que Crewlia sea real antes de aplicar.",
+  "publicada": "2026-12-29",
+  "puesto": "Software Engineer, Internal Platforms (Remote)",
+  "salario": "",
+  "solicitantes": "37",
+  "stack": "TypeScript, React, Node.js, REST APIs",
+  "techDes": [],
+  "techReq": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "REST APIs"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

@@ -1,0 +1,36 @@
+{
+  "busqueda": "qa",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Workday",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4505060131",
+  "linkedinId": "4505060131",
+  "moneda": "CAD",
+  "motivoDescarte": [
+    "Híbrido o presencial"
+  ],
+  "n": 502,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). Vancouver, híbrido (Flex Work). Pide Playwright, Python y React, 3+ años.",
+  "periodo": "año",
+  "publicada": "2026-12-29",
+  "puesto": "Software Development Engineer in Test, Evisort AI",
+  "salMax": 125000,
+  "salMin": 83400,
+  "salario": "CA$83,400 - CA$125,000",
+  "solicitantes": "29",
+  "techDes": [],
+  "techReq": [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "React",
+    "CI/CD",
+    "Cypress",
+    "Playwright"
+  ],
+  "tipo": "Permanente",
+  "ubicacion": "Vancouver, British Columbia, Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}

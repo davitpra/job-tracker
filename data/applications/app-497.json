@@ -1,0 +1,26 @@
+{
+  "busqueda": "qa",
+  "createdAt": "2026-12-29T16:50:00Z",
+  "cvAdaptada": "No",
+  "empresa": "Brunel",
+  "estado": "Descartada",
+  "fuente": "LinkedIn (Apify)",
+  "link": "https://www.linkedin.com/jobs/view/4496625406",
+  "linkedinId": "4496625406",
+  "motivoDescarte": [
+    "Senior o 5+ años"
+  ],
+  "n": 497,
+  "notas": "2026-12-29: run diario (Apify 2OUeEiUrRKxBfMzD0). 5–8 años; habilitación PSPC.",
+  "publicada": "2026-12-29",
+  "puesto": "Dayforce QA Consultant",
+  "salario": "",
+  "solicitantes": "137",
+  "techDes": [
+    "Azure"
+  ],
+  "techReq": [],
+  "tipo": "Contrato",
+  "ubicacion": "Canada",
+  "updatedAt": "2026-12-29T16:50:00Z"
+}
