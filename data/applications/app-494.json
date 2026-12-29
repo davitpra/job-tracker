@@ -1,0 +1,154 @@
+{
+ "anios": "5+",
+ "brechas": "Título Senior y 5+ años (en empresa 3,8): falla el filtro de nivel; David decidió seguir. Faltan tarifa, duración y horario. Falta el nombre del motor de workflows y de la norma de privacidad en salud. Sector salud.",
+ "clasif": {
+  "filtro": "Falla Senior y 5+ años; excepción por decisión de David",
+  "max": 12,
+  "pct": 83,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contrato",
+     "v": 1
+    },
+    {
+     "t": "contacto",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 10,
+  "requisitos": [
+   {
+    "e": "En empresa ~3,8 años",
+    "n": 0,
+    "r": "5+ años de desarrollo full stack"
+   },
+   {
+    "e": "Kruger y proyectos independientes",
+    "n": 2,
+    "r": "Node.js, TypeScript, NestJS y React"
+   },
+   {
+    "e": "Kruger, Greenhouses, Claw & Soul",
+    "n": 2,
+    "r": "PostgreSQL y APIs REST"
+   },
+   {
+    "e": "Urbano (Kruger) e Idukay",
+    "n": 2,
+    "r": "Aplicaciones SaaS en producción"
+   },
+   {
+    "e": "AWS en Kruger y Claw & Soul; monorepo en ClawPuzzle",
+    "n": 2,
+    "r": "AWS, monorepos, Scrum y Jira"
+   },
+   {
+    "e": "Único desarrollador en Greenhouses; líder técnico en Kruger",
+    "n": 2,
+    "r": "Comunicación, resolución de problemas y autonomía"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": "Luisa Londoño (publicó la oferta) · luisa.londono@10pearls.com",
+ "createdAt": "2026-12-29T13:38:00Z",
+ "cvAdaptada": "Sí",
+ "cvVersiones": [
+  {
+   "archivo": "Resume - David Prado - 10Pearls.pdf",
+   "assetId": "c5be8e70d7f6a48687c262b20ef284af",
+   "base": "CV maestro (master-cv.md)",
+   "cambios": [
+    {
+     "s": "Título",
+     "t": "h"
+    },
+    {
+     "s": "Senior Full-Stack Developer",
+     "t": "-"
+    },
+    {
+     "s": "Senior Full Stack Engineer | Node.js + React",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL SUMMARY",
+     "t": "h"
+    },
+    {
+     "s": "SaaS multi-tenant, REST APIs, relational data models; resident diet and allergy data; government tax web services; Cursor; available as a contractor.",
+     "t": "+"
+    },
+    {
+     "s": "TECHNICAL SKILLS",
+     "t": "h"
+    },
+    {
+     "s": "SaaS & architecture (multi-tenant, RBAC, workflow engines), Healthcare & compliance, AWS, Monitoring & observability, Cursor.",
+     "t": "+"
+    },
+    {
+     "s": "PROFESSIONAL EXPERIENCE",
+     "t": "h"
+    },
+    {
+     "s": "Greenhouses: workflow from finding to closure, Sentry and alerts, Cursor.",
+     "t": "+"
+    },
+    {
+     "s": "Claw & Soul: AWS Lambda and API Gateway.",
+     "t": "+"
+    },
+    {
+     "s": "Horizon Place: meal-management app for care homes, schools and medical centers.",
+     "t": "+"
+    },
+    {
+     "s": "Kruger: multi-tenant platform, AWS, Kubernetes, Datadog, Sentry, code reviews.",
+     "t": "+"
+    },
+    {
+     "s": "Idukay: multi-tenant SaaS, government tax authority integration.",
+     "t": "+"
+    }
+   ],
+   "resumen": "2 páginas. Título Senior Full Stack Engineer | Node.js + React. Resumen y habilidades hacia SaaS multi-tenant, salud, AWS y monitoreo. ATS 17/17 obligatorias y 9/9 deseables.",
+   "subidoEl": "2026-12-29T13:38:00Z"
+  }
+ ],
+ "empresa": "10Pearls",
+ "encaje": "Alto",
+ "estado": "Por aplicar",
+ "fuente": "Post de LinkedIn",
+ "link": "https://lnkd.in/p/g_8wRmPn",
+ "modalidad": "Remoto",
+ "n": 494,
+ "notas": "2026-12-29: David trajo la publicación (capturas). Confirmó que es contractor y que pueden contratar a alguien en Canadá. La modalidad remota no está escrita en el post. En octubre confirmó datos para un CV de 10Pearls; no hay registro de si aplicó.",
+ "perfilSugerido": "Full-stack",
+ "porQue": "El stack es el suyo: Node.js, NestJS, TypeScript, React y PostgreSQL. Multi-tenant en Kruger, Idukay y proyectos propios. AWS, Cursor, monorepos y RLS. Datos de alergias y dietas en Horizon Place e integración con el SRI (gobierno).",
+ "prioridad": 1,
+ "proximoPaso": "Mandar el CV a Luisa Londoño (luisa.londono@10pearls.com) y preguntar tarifa, duración y horario.",
+ "publicada": "",
+ "puesto": "Senior Full Stack Engineer (Node.js + React)",
+ "salario": "",
+ "solicitantes": "",
+ "stack": "Node.js, NestJS, TypeScript, React, PostgreSQL, AWS, monorepo, Cursor, Jira",
+ "techDes": [],
+ "techReq": [
+  "Node.js",
+  "NestJS",
+  "TypeScript",
+  "React",
+  "PostgreSQL",
+  "REST APIs",
+  "AWS",
+  "Jira"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "10Pearls LATAM; aceptan a alguien en Canadá (según David)",
+ "updatedAt": "2026-12-29T13:38:00Z"
+}

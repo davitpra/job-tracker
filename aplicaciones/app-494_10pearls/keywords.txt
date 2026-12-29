@@ -1,0 +1,28 @@
+# required
+Senior Full Stack Engineer
+Node.js
+NestJS
+TypeScript
+React
+PostgreSQL
+REST APIs
+SaaS
+relational data model | relational data models | relational data modeling
+AWS
+monorepo | monorepos
+Cursor
+code reviews
+automated testing
+production support | production
+Scrum
+Jira
+# preferred
+healthcare
+government
+multi-tenant SaaS architecture | multi-tenant
+security and compliance
+workflow engines
+role-based access control
+monitoring
+observability
+production support
