@@ -1,79 +1,82 @@
 {
- "n": 442,
- "empresa": "Appspace",
- "puesto": "Solutions Consultant",
- "link": "https://www.linkedin.com/jobs/view/4502570178",
- "linkedinId": "4502570178",
- "fuente": "LinkedIn (Apify)",
- "busqueda": "implementation",
- "publicada": "2026-12-22",
- "solicitantes": "80",
- "ubicacion": "Toronto, Ontario, Canada",
- "tipo": "Permanente",
- "salario": "",
- "cvAdaptada": "No",
- "createdAt": "2026-12-23T12:40:00Z",
- "updatedAt": "2026-12-23T12:40:00Z",
- "techReq": [],
- "techDes": [],
- "estado": "Evaluar",
  "anios": "2–4",
- "encaje": "Medio",
- "prioridad": 2,
- "modalidad": "Por confirmar (Toronto)",
- "perfilSugerido": "Implementación",
- "porQue": "Levantó requisitos con usuarios en dos sedes y los llevó a producción. Entiende integraciones y configuración.",
  "brechas": "Gestión del cambio ❌. Consultoría SaaS y SSO 🟡. Modalidad no indicada en el aviso. 80 solicitantes. Misma empresa que app-437, que encaja mucho mejor.",
- "proximoPaso": "Aplicar primero a Appspace Implementation Specialist; esta solo si David quiere ir también por el rol de consultor.",
- "contacto": null,
+ "busqueda": "implementation",
  "clasif": {
-  "pts": 9,
+  "filtro": "Dudoso: Toronto sin modalidad",
   "max": 14,
   "pct": 64,
-  "requisitos": [
-   {
-    "r": "2–4 años en implementación SaaS o entrega técnica con clientes",
-    "n": 1,
-    "e": "Entrega a clientes propios; no consultoría SaaS"
-   },
-   {
-    "r": "Dirigir talleres de requisitos",
-    "n": 2,
-    "e": "Requisitos con H&S y RR. HH. en dos sedes"
-   },
-   {
-    "r": "Gestión del cambio y adopción",
-    "n": 0,
-    "e": "Sin experiencia formal"
-   },
-   {
-    "r": "Varios clientes y plazos a la vez",
-    "n": 1,
-    "e": "Proyectos independientes"
-   },
-   {
-    "r": "Configuración SaaS, permisos, SSO e integraciones",
-    "n": 1,
-    "e": "Integraciones sí; SSO no consta"
-   },
-   {
-    "r": "Comunicación con negocio y técnicos",
-    "n": 2,
-    "e": "Greenhouses, Idukay"
-   },
-   {
-    "r": "Verificar entregables contra criterios",
-    "n": 2,
-    "e": "Tests y ADRs"
-   }
-  ],
   "prioridad": {
-   "base": 2,
    "ajustes": [],
+   "base": 2,
    "final": 2
   },
-  "rubrica": "2026-12-21",
-  "filtro": "Dudoso: Toronto sin modalidad"
+  "pts": 9,
+  "requisitos": [
+   {
+    "e": "Entrega a clientes propios; no consultoría SaaS",
+    "n": 1,
+    "r": "2–4 años en implementación SaaS o entrega técnica con clientes"
+   },
+   {
+    "e": "Requisitos con H&S y RR. HH. en dos sedes",
+    "n": 2,
+    "r": "Dirigir talleres de requisitos"
+   },
+   {
+    "e": "Sin experiencia formal",
+    "n": 0,
+    "r": "Gestión del cambio y adopción"
+   },
+   {
+    "e": "Proyectos independientes",
+    "n": 1,
+    "r": "Varios clientes y plazos a la vez"
+   },
+   {
+    "e": "Integraciones sí; SSO no consta",
+    "n": 1,
+    "r": "Configuración SaaS, permisos, SSO e integraciones"
+   },
+   {
+    "e": "Greenhouses, Idukay",
+    "n": 2,
+    "r": "Comunicación con negocio y técnicos"
+   },
+   {
+    "e": "Tests y ADRs",
+    "n": 2,
+    "r": "Verificar entregables contra criterios"
+   }
+  ],
+  "rubrica": "2026-12-21"
  },
- "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Es el rol que guía a los Implementation Specialists."
+ "contacto": null,
+ "createdAt": "2026-12-23T12:40:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Appspace",
+ "encaje": "Medio",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4502570178",
+ "linkedinId": "4502570178",
+ "modalidad": "Por confirmar (Toronto)",
+ "motivoDescarte": [
+  "Otro"
+ ],
+ "n": 442,
+ "notas": "2026-12-23: run diario (Apify zyjG8rJQnRbbag3cs). Es el rol que guía a los Implementation Specialists.",
+ "perfilSugerido": "Implementación",
+ "porQue": "Levantó requisitos con usuarios en dos sedes y los llevó a producción. Entiende integraciones y configuración.",
+ "prioridad": 2,
+ "proximoPaso": "",
+ "publicada": "2026-12-22",
+ "puesto": "Solutions Consultant",
+ "salario": "",
+ "solicitantes": "80",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-29T17:54:00Z"
 }
