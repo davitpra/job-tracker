@@ -1,0 +1,23 @@
+# required
+quality assurance|QA
+software testing|test software
+SDLC|software development life cycle
+test plans
+test cases
+defect reports
+documentation
+manual testing
+automation|automated testing
+functional
+integration testing
+regression testing|regression
+performance
+user acceptance testing|UAT
+test scenarios
+testing reports
+troubleshooting
+requirements
+# preferred
+database testing
+SQL
+API testing

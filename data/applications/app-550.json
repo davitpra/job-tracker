@@ -1,0 +1,90 @@
+{
+  "anios": "No indica",
+  "brechas": "No ha tenido el título de QA (experiencia de pruebas dentro de roles de desarrollo) 🟡. No indica modalidad ni ciudad. Aviso muy genérico y con nombre de empresa genérico: verificar que sea real.",
+  "clasif": {
+    "filtro": "Dudoso: modalidad y ciudad no indicadas",
+    "max": 16,
+    "pct": 94,
+    "prioridad": {
+      "ajustes": [],
+      "base": 1,
+      "final": 1
+    },
+    "pts": 15,
+    "requisitos": [
+      {
+        "e": "Diploma en desarrollo web",
+        "n": 2,
+        "r": "Diploma en informática o afín"
+      },
+      {
+        "e": "Pruebas dentro de roles de desarrollo",
+        "n": 1,
+        "r": "Experiencia en QA o pruebas de software"
+      },
+      {
+        "e": "Ciclo completo en Greenhouses; Agile/Scrum",
+        "n": 2,
+        "r": "SDLC y metodologías de prueba"
+      },
+      {
+        "e": "Confirmado por David",
+        "n": 2,
+        "r": "Planes, casos, defectos y documentación"
+      },
+      {
+        "e": "Cypress, Jest, Playwright",
+        "n": 2,
+        "r": "Pruebas manuales y automatizadas"
+      },
+      {
+        "e": "Kruger, Claw & Soul",
+        "n": 2,
+        "r": "Análisis y resolución de problemas"
+      },
+      {
+        "e": "Usuarios no técnicos; ADRs",
+        "n": 2,
+        "r": "Comunicación"
+      },
+      {
+        "e": "Equipos en Delphi y Kruger",
+        "n": 2,
+        "r": "Detalle y trabajo en equipo"
+      }
+    ],
+    "rubrica": "2026-12-21"
+  },
+  "contacto": null,
+  "createdAt": "2026-12-29T18:00:00Z",
+  "cvAdaptada": "Sí",
+  "empresa": "Technology Solution",
+  "encaje": "Muy alto",
+  "estado": "Evaluar",
+  "fuente": "Pegada en el chat",
+  "link": "",
+  "modalidad": "No indicada (Ontario)",
+  "moneda": "",
+  "n": 550,
+  "notas": "2026-12-29: oferta pegada en el chat. CV de 1 página preparado. David confirmó planes y reportes de prueba, pruebas de API, base de datos, rendimiento, regresión y UAT (UAT reemplaza lo anotado el 2026-12-23).",
+  "perfilSugerido": "QA",
+  "periodo": "",
+  "porQue": "Planes y casos de prueba, reportes de defectos, pruebas funcionales, de integración, regresión, rendimiento y UAT; Cypress, Playwright y Jest; SQL y API testing.",
+  "prioridad": 1,
+  "proximoPaso": "Confirmar empresa y modalidad antes de aplicar.",
+  "publicada": "",
+  "puesto": "Quality Assurance Analyst",
+  "salMax": null,
+  "salMin": null,
+  "salario": "",
+  "solicitantes": "",
+  "stack": "SQL, REST APIs",
+  "techDes": [
+    "SQL",
+    "REST APIs"
+  ],
+  "techReq": [],
+  "tipo": "",
+  "ubicacion": "Ontario, Canada",
+  "updatedAt": "2026-12-29T18:00:00Z"
+}
