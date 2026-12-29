@@ -1,0 +1,53 @@
+# required
+full stack|full-stack
+TypeScript
+JavaScript
+Node.js
+HTML5
+CSS3
+Python
+React
+Angular
+REST
+GraphQL
+microservices
+MySQL
+MongoDB
+DynamoDB
+AWS
+CI/CD
+Docker
+Kubernetes
+CloudWatch
+OpenTelemetry|OTEL
+alerting
+deployment
+support
+mentored|mentor
+led|leadership
+# preferred
+OAuth
+OIDC
+SEO
+site speed
+A/B testing
+internationalization
+Claude Code
+Copilot
+AI-DLC|AIDLC
+test-driven development|TDD
+Agile
+Scrum
+architecture
+# gaps
+Java
+Kotlin
+C#
+Go
+Big Data
+GitLab
+New Relic
+Prometheus
+PagerDuty
+ITIL
+Elasticsearch
