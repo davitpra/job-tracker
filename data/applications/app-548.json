@@ -1,9 +1,9 @@
 {
   "anios": "No indica",
-  "brechas": "Windows Server, Microsoft 365, Active Directory/Entra e Intune 🟡 (confirmar si los usó). Pide diploma en tecnología informática o ciberseguridad 🟡. Contrato de 12 meses.",
+  "brechas": "Pide diploma en tecnología informática o ciberseguridad 🟡 (el suyo es de desarrollo web). Presencial, contrato de 12 meses desde dic/ene.",
   "clasif": {
     "max": 12,
-    "pct": 75,
+    "pct": 92,
     "prioridad": {
       "ajustes": [
         {
@@ -19,10 +19,10 @@
           "v": -1
         }
       ],
-      "base": 2,
+      "base": 1,
       "final": 1
     },
-    "pts": 9,
+    "pts": 11,
     "requisitos": [
       {
         "e": "Diploma web",
@@ -30,13 +30,13 @@
         "r": "Diploma en informática o ciberseguridad"
       },
       {
-        "e": "Sin confirmar",
-        "n": 1,
+        "e": "Confirmado por David el 2026-12-29",
+        "n": 2,
         "r": "Server, Microsoft 365, Active Directory"
       },
       {
-        "e": "Linux VPS, no Windows Server",
-        "n": 1,
+        "e": "Windows Server y Kruger (confirmado)",
+        "n": 2,
         "r": "Configuración de servidores"
       },
       {
@@ -59,21 +59,21 @@
   },
   "contacto": null,
   "createdAt": "2026-12-29T16:50:00Z",
-  "cvAdaptada": "No",
+  "cvAdaptada": "Sí",
   "empresa": "ZTR Control Systems",
-  "encaje": "Medio",
+  "encaje": "Muy alto",
   "estado": "Por aplicar",
   "fuente": "London Tech Jobs",
   "link": "https://londontechjobs.ca/job.aspx?jid=f75cc36e-84d1-4833-aac8-69172487eb4e",
   "modalidad": "Presencial (London)",
   "moneda": "CAD",
   "n": 548,
-  "notas": "2026-12-29: London Tech Jobs.",
+  "notas": "2026-12-29: London Tech Jobs.\n2026-12-29: David confirmó Exchange/Teams, SharePoint/OneDrive, Intune, Defender/antivirus, Active Directory, Entra ID, Windows Server, máquinas virtuales, parches, vulnerabilidades, backups y soporte de PCs/laptops/impresoras (en Kruger, Idukay, proyectos propios y cursos/uso personal; sin detalle por tarea). CV Support & QA de 1 página preparado.",
   "perfilSugerido": "IT Support",
   "periodo": "hora",
-  "porQue": "En London, acepta recién graduados; atención al usuario, planificación y comunicación.",
+  "porQue": "En London, acepta recién graduados; Microsoft 365, Active Directory/Entra, Windows Server y soporte confirmados; atención al usuario en inglés y español.",
   "prioridad": 1,
-  "proximoPaso": "Confirmar experiencia con Active Directory y Microsoft 365; aplicar: https://ztr.bamboohr.com/careers/311",
+  "proximoPaso": "Aplicar: https://ztr.bamboohr.com/careers/311",
   "publicada": "2026-12-26",
   "puesto": "IT Help Desk Support",
   "salMax": 24,
@@ -87,5 +87,5 @@
   ],
   "tipo": "Contrato",
   "ubicacion": "London, Ontario",
-  "updatedAt": "2026-12-29T16:50:00Z"
+  "updatedAt": "2026-12-29T17:50:00Z"
 }

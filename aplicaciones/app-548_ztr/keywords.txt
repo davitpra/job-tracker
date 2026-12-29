@@ -1,0 +1,34 @@
+# required
+help desk | helpdesk
+hardware and software
+Microsoft 365
+Exchange
+OneDrive
+SharePoint
+Intune
+Defender
+Teams
+Active Directory
+Entra
+server
+virtual
+anti-virus
+malware
+vulnerability
+software updates
+performance
+maintenance
+backups
+security accounts
+devices
+user support | customer support
+customer service
+projects
+server configuration
+Windows Server
+# preferred
+Azure
+PowerShell
+# gaps
+Computer Science Technologies
+Cyber Security
