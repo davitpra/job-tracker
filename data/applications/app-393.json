@@ -13,8 +13,8 @@
  "salario": "CA$65.000–70.000/año",
  "cvAdaptada": "Sí",
  "createdAt": "2026-12-22T12:47:24Z",
- "updatedAt": "2026-12-22T13:58:00Z",
- "estado": "Aplicado",
+ "updatedAt": "2026-12-29T13:55:00Z",
+ "estado": "Rechazado",
  "encaje": "Muy alto",
  "prioridad": 1,
  "perfilSugerido": "Soporte técnico",
@@ -22,8 +22,8 @@
  "anios": "No indica",
  "porQue": "Diagnostica fallas de punta a punta (APIs, base de datos, colas). Atención a clientes en Idukay. Escribe documentación y reportes de bugs claros para desarrollo.",
  "brechas": "Sin Intercom ni industria de paisajismo o arbolado (los dos deseables). Riesgo de sobrecalificación: viene de desarrollo.",
- "proximoPaso": "Buscar en LinkedIn a alguien del equipo de soporte de Granum (gerente de soporte o recruiter) y escribirle. Revisar el correo a los 7 y 14 días (29 dic y 5 ene).",
- "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El empleador casi seguro es Granum (LMN, SingleOps, Greenius): mismo puesto, salario e industria. Granum tiene un aviso permanente para armar una lista de candidatos, así que quizá no haya una vacante inmediata.\n2026-12-22: David pasó el texto del aviso de Granum. CV Support & QA adaptado (título Customer Support Specialist | Software Developer, 1 página; ATS 16/16). Con cover letter (li-human PASS 77). Materiales en job-tracker/aplicaciones/app-393_granum/.\n2026-12-22: aplicado con el CV adaptado, la cover letter y una respuesta del formulario (problema técnico para un cliente B2B: el repartidor sin internet, Kruger). Aplicado también en la web de la empresa el 2026-12-22.",
+ "proximoPaso": "Ninguno: rechazada.",
+ "notas": "2026-12-22: run diario (Apify utDHGeLCKFh1N0dFi). Aviso de la agencia Haystack. El empleador casi seguro es Granum (LMN, SingleOps, Greenius): mismo puesto, salario e industria. Granum tiene un aviso permanente para armar una lista de candidatos, así que quizá no haya una vacante inmediata.\n2026-12-22: David pasó el texto del aviso de Granum. CV Support & QA adaptado (título Customer Support Specialist | Software Developer, 1 página; ATS 16/16). Con cover letter (li-human PASS 77). Materiales en job-tracker/aplicaciones/app-393_granum/.\n2026-12-22: aplicado con el CV adaptado, la cover letter y una respuesta del formulario (problema técnico para un cliente B2B: el repartidor sin internet, Kruger). Aplicado también en la web de la empresa el 2026-12-22.\n2026-12-29: rechazo por correo de Granum Talent Team, 7 días después de aplicar, sin entrevista. Motivo genérico: muchas postulaciones y otros candidatos más afines. Invitan a postular a futuras vacantes.",
  "techReq": [],
  "techDes": [
   "Zendesk"
@@ -185,5 +185,6 @@
  ],
  "fechaAplicacion": "2026-12-22",
  "plataforma": "Greenhouse",
- "rolObjetivo": "Soporte técnico"
+ "rolObjetivo": "Soporte técnico",
+ "fechaRespuesta": "2026-12-29"
 }
