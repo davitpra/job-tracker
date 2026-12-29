@@ -30,8 +30,8 @@ Full stack apps for small businesses: design, testing, deployment and support.
 
 ### Frontend Software Engineer (Contract) | Nov 2024 – Feb 2025
 Delphi (via Randstad) | Phoenix, AZ, USA · Remote from London, ON
-- Migrated pages from WordPress to Next.js with SSR and SSG, raising Lighthouse Performance from **45 to 90**, with technical SEO and accessibility improvements.
-- Integrated REST APIs and wrote Jest and Cypress tests in a distributed Agile/Scrum team.
+- Migrated pages from WordPress to Next.js with SSR and SSG in a migration that raised Lighthouse Performance from **45 to 90**.
+- Added technical SEO and accessibility fixes, integrated REST APIs and wrote Jest and Cypress tests in a distributed Agile/Scrum team.
 
 ### Senior Software Developer | Jan 2022 – Aug 2023
 Kruger Corp | Quito, Ecuador
