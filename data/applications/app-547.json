@@ -63,18 +63,21 @@
   "cvAdaptada": "No",
   "empresa": "CARFAX",
   "encaje": "Muy alto",
-  "estado": "Por aplicar",
+  "estado": "Descartada",
   "fuente": "London Tech Jobs",
   "link": "https://londontechjobs.ca/job.aspx?jid=87e01c50-de6f-47bd-9276-dc41ba9e6572",
   "modalidad": "Híbrido (2 días en London)",
   "moneda": "CAD",
+  "motivoDescarte": [
+    "Duplicada o ya aplicaste en la empresa"
+  ],
   "n": 547,
-  "notas": "2026-12-29: London Tech Jobs.",
+  "notas": "2026-12-29: London Tech Jobs.\n2026-12-29: Jobvite no deja volver a aplicar; David ya había aplicado a este puesto (2026-10-11). Se había preparado CV y carta, no se enviaron.",
   "perfilSugerido": "Full-stack",
   "periodo": "año",
   "porQue": "TypeScript full-stack en London; APIs, AWS, contenedores, CI/CD y monitoreo. 3+ años: cumple con ~3,8.",
   "prioridad": 1,
-  "proximoPaso": "Aplicar en la web de Carfax: https://jobs.jobvite.com/carfax/job/omfWAfwR",
+  "proximoPaso": "",
   "publicada": "2026-12-26",
   "puesto": "Software Engineer",
   "salMax": 122000,
@@ -96,5 +99,5 @@
   ],
   "tipo": "Permanente",
   "ubicacion": "London, Ontario",
-  "updatedAt": "2026-12-29T16:50:00Z"
+  "updatedAt": "2026-12-29T17:37:00Z"
 }
