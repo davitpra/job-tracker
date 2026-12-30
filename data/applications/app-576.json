@@ -55,17 +55,20 @@
  "cvAdaptada": "No",
  "empresa": "Centrilogic",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4505323091",
  "linkedinId": "4505323091",
  "modalidad": "Remoto (Canadá)",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 576,
- "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). El aviso no dice la modalidad; la copia de Jobgether (4506514424) sí: \"fully remote\" en Canadá.",
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). El aviso no dice la modalidad; la copia de Jobgether (4506514424) sí: \"fully remote\" en Canadá.\n2026-12-30: descartada por decisión de David: más de 100 solicitantes (163). Estaba en Por aplicar.",
  "perfilSugerido": "QA",
  "porQue": "Automatización con Cypress y Playwright en TypeScript, regresión y UAT, Jira e IA en el flujo diario de pruebas. Remoto en Canadá.",
  "prioridad": 1,
- "proximoPaso": "Aplicar directo con Centrilogic (no por Jobgether) y escribir a Zeina I. el mismo día.",
+ "proximoPaso": "",
  "publicada": "2026-12-29",
  "puesto": "QA Practitioner",
  "salario": "",
@@ -84,5 +87,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Canada",
- "updatedAt": "2026-12-30T16:37:00Z"
+ "updatedAt": "2026-12-30T16:43:00Z"
 }

@@ -60,19 +60,22 @@
  "cvAdaptada": "No",
  "empresa": "Manulife",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4506248039",
  "linkedinId": "4506248039",
  "modalidad": "Híbrido (Toronto, días no indicados)",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "200+ solicitantes"
+ ],
  "n": 601,
- "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv).",
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv).\n2026-12-30: descartada por decisión de David: más de 100 solicitantes (200+). Estaba en Por aplicar.",
  "perfilSugerido": "Full-stack",
  "periodo": "año",
  "porQue": "React, TypeScript, Node.js, nube, pruebas y CI/CD son su stack principal; no pide años ni título Senior. IA en el desarrollo y Kubernetes como plus.",
  "prioridad": 1,
- "proximoPaso": "Aplicar hoy y escribir a alguien del equipo de Manulife el mismo día (200+ solicitantes).",
+ "proximoPaso": "",
  "publicada": "2026-12-29",
  "puesto": "Full-Stack Software Engineer",
  "salMax": 136100,
@@ -99,5 +102,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, Ontario, Canada",
- "updatedAt": "2026-12-30T16:37:00Z"
+ "updatedAt": "2026-12-30T16:43:00Z"
 }

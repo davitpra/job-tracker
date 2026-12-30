@@ -46,19 +46,22 @@
  "cvAdaptada": "No",
  "empresa": "McAfee",
  "encaje": "Alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4491426658",
  "linkedinId": "4491426658",
  "modalidad": "Híbrido (Toronto o Waterloo, según necesidad)",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 568,
- "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv).",
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv).\n2026-12-30: descartada por decisión de David: más de 100 solicitantes (158). Estaba en Evaluar.",
  "perfilSugerido": "QA",
  "periodo": "año",
  "porQue": "Acepta 2+ años de desarrollo aunque no sean de QA; CI con Jenkins y pruebas asistidas por IA.",
  "prioridad": 1,
- "proximoPaso": "Decidir si London cuenta como distancia de traslado (la oficina es según necesidad) y aplicar.",
+ "proximoPaso": "",
  "publicada": "2026-12-30",
  "puesto": "Software Developer in Test - Core Protections",
  "salMax": 115780,
@@ -76,5 +79,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Ontario, Canada",
- "updatedAt": "2026-12-30T16:37:00Z"
+ "updatedAt": "2026-12-30T16:43:00Z"
 }
