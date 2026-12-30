@@ -1,0 +1,27 @@
+{
+ "anios": "Acepta recién graduados",
+ "busqueda": "london-soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "ZTR",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4503201610",
+ "linkedinId": "4503201610",
+ "modalidad": "Presencial (London)",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel",
+  "Otra brecha técnica"
+ ],
+ "n": 567,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Controles eléctricos y PLC de locomotoras, con viajes y guardias. David ya aplicó en ZTR a IT Help Desk (app-548).",
+ "publicada": "2026-12-30",
+ "puesto": "Technical Services Controls Specialist - Locomotive Systems",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "London, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

@@ -1,0 +1,28 @@
+{
+ "anios": "2–5",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "TELUS Digital",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4416626954",
+ "linkedinId": "4416626954",
+ "modalidad": "Presencial (Montreal)",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Rol distinto o por debajo del nivel",
+  "200+ solicitantes"
+ ],
+ "n": 551,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Presencial en Montreal; atención al cliente de e-commerce por turnos.",
+ "publicada": "2026-12-30",
+ "puesto": "E-Commerce Customer Service Representative",
+ "salario": "",
+ "solicitantes": "200",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

@@ -1,0 +1,34 @@
+{
+ "anios": "2+",
+ "busqueda": "qa",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Tantalus Systems",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497900657",
+ "linkedinId": "4497900657",
+ "modalidad": "Híbrido (Burnaby)",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "n": 579,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Híbrido en Burnaby; pruebas de firmware.",
+ "publicada": "2026-12-30",
+ "puesto": "QA Developer (Firmware)",
+ "salario": "",
+ "solicitantes": "80",
+ "techDes": [
+  "C++"
+ ],
+ "techReq": [
+  "CI/CD",
+  "Python",
+  "IA / LLM",
+  "SQL"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Burnaby, British Columbia, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

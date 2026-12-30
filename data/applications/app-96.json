@@ -45,14 +45,17 @@
  "cvAdaptada": "No",
  "empresa": "Okta (Auth0)",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4491954495",
  "linkedinId": "4491954495",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 96,
- "notas": "2026-11-21: run diario. El 19 nov se descartó otro puesto de Okta (app-66, Java/Go).",
+ "notas": "2026-11-21: run diario. El 19 nov se descartó otro puesto de Okta (app-66, Java/Go).\n2026-11-24: descartada a pedido de David (publicada el 20–22 nov).",
  "periodo": "año",
  "porQue": "Full stack en JavaScript con Node.js y React; experiencia de desarrollador y rendimiento (Lighthouse 45→90 en Delphi); seguimiento de conversiones y afiliados en Claw & Soul.",
  "prioridad": 2,
@@ -72,5 +75,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (modalidad no indicada)",
- "updatedAt": "2026-11-21T14:50:00Z"
+ "updatedAt": "2026-11-24T14:40:00Z"
 }

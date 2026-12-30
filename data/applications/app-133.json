@@ -75,14 +75,18 @@
  "cvAdaptada": "No",
  "empresa": "Autodesk (MaintainX)",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4493588789",
  "linkedinId": "4493588789",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Modalidad no indicada"
+ ],
  "n": 133,
- "notas": "2026-11-23: run diario. Salió 3 veces: Toronto (4493588789 y 4493592628) y Montreal (4493705141). Mismo equipo de MaintainX que app-98.",
+ "notas": "2026-11-23: run diario. Salió 3 veces: Toronto (4493588789 y 4493592628) y Montreal (4493705141). Mismo equipo de MaintainX que app-98. 2026-11-24: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar.",
  "periodo": "año",
  "porQue": "TypeScript con React y Node.js; APIs REST y GraphQL; permisos por rol y Row-Level Security en Greenhouse, OAuth/OIDC; Datadog y Docker (deseables). El aviso en francés dice que el puesto es para nivel intermedio y senior.",
  "prioridad": 2,
@@ -114,5 +118,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (modalidad no indicada; también Montreal)",
- "updatedAt": "2026-11-23T17:30:00Z"
+ "updatedAt": "2026-11-24T15:05:00Z"
 }

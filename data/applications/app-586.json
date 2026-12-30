@@ -1,0 +1,32 @@
+{
+ "busqueda": "implementation",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "UST",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4481807745",
+ "linkedinId": "4481807745",
+ "modalidad": "Remoto (Canadá)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 586,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Consultor Senior certificado en Workday.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Workday Senior Certified Recruiting Consultant",
+ "salMax": 266693.5,
+ "salMin": 210547.5,
+ "salario": "CA$210,547.50 - CA$266,693.50",
+ "solicitantes": "39",
+ "techDes": [],
+ "techReq": [
+  "Workday"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

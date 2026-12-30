@@ -1,0 +1,32 @@
+{
+ "anios": "10+",
+ "busqueda": "london-soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Canada Life",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4506249960",
+ "linkedinId": "4506249960",
+ "modalidad": "Híbrido (London, 3 días)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 565,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). London, pero pide 10 años de infraestructura y 5 administrando Microsoft 365.",
+ "periodo": "año",
+ "publicada": "2026-12-29",
+ "puesto": "Senior Devops Engineering Specialist",
+ "salMax": 137500,
+ "salMin": 87500,
+ "salario": "CA$87,500 - CA$137,500",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "Microsoft 365"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "London, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

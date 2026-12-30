@@ -104,14 +104,17 @@
  "cvAdaptada": "No",
  "empresa": "Wawanesa Insurance",
  "encaje": "Medio",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4493681347",
  "linkedinId": "4493681347",
  "modalidad": "Híbrido",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Duplicada o ya aplicaste en la empresa"
+ ],
  "n": 135,
- "notas": "2026-11-23: run diario. Iniciativa nueva Direct to Member (D2M).",
+ "notas": "2026-11-23: run diario. Iniciativa nueva Direct to Member (D2M). 2026-11-24: duplicada de app-159 (aplicado el 2026-11-23); descartada al limpiar la cola.",
  "periodo": "año",
  "porQue": "Híbrido 2 días en North York o Kitchener. Front-end con React y TypeScript; desarrollo AI-first con Claude Code y revisión del código generado; rendimiento (Lighthouse 45→90 en Delphi), WCAG, tests y SonarQube.",
  "prioridad": 2,
@@ -141,5 +144,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Híbrido 2 días/semana en una oficina de Wawanesa (en Ontario: North York o Kitchener)",
- "updatedAt": "2026-11-23T17:30:00Z"
+ "updatedAt": "2026-11-24T15:08:00Z"
 }

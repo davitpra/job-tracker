@@ -1,0 +1,30 @@
+{
+ "anios": "3+",
+ "busqueda": "nucleo",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Joblet-AI",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4494376358",
+ "linkedinId": "4494376358",
+ "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel"
+ ],
+ "n": 193,
+ "notas": "2026-11-24: run diario. Gig de entrenamiento de IA, como app-74. También Fullstack Software Engineer (4494375299, 4494379197) y Electron Software Engineer (4494367644).",
+ "publicada": "2026-11-24",
+ "puesto": "Frontend Engineer (Remote)",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "Escritura técnica sobre React/TypeScript para entrenar IA",
+ "techDes": [
+  "React",
+  "TypeScript"
+ ],
+ "techReq": [],
+ "tipo": "Contrato",
+ "ubicacion": "Remoto",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

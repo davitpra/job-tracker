@@ -1,0 +1,30 @@
+{
+ "anios": "1–2",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "OpenText",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4497456418",
+ "linkedinId": "4497456418",
+ "modalidad": "No indicada (Waterloo; en agosto era en oficina)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "n": 561,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Soporte técnico con buen encaje, pero en Waterloo. El aviso no dice la modalidad; el mismo puesto publicado en agosto de 2026 decía \"Full time in Waterloo office\". El área pasa a Securonix en 2027.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Associate Product Support Specialist",
+ "salMax": 60000,
+ "salMin": 40000,
+ "salario": "CA$40,000 - CA$60,000",
+ "solicitantes": "136",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Waterloo, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

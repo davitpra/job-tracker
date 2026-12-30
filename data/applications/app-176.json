@@ -1,0 +1,36 @@
+{
+ "anios": "10+",
+ "busqueda": "contratos",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Computer Consultants International (Gobierno de Ontario)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493675989",
+ "linkedinId": "4493675989",
+ "modalidad": "Presencial",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Senior o 5+ años",
+  "Duplicada o ya aplicaste en la empresa"
+ ],
+ "n": 176,
+ "notas": "2026-11-24: run diario. Mismo puesto del Ministerio que app-140 (I8IS). También lo publicó S M Software Solutions (4493964612, 4493955981, 4493975253), más un RQ11675 de CRM (4493967424).",
+ "publicada": "2026-11-23",
+ "puesto": "Senior Software Developer - NextJS, TypeScript, React (RQ11846)",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "Next.js, TypeScript, React, RxJS; MS Dynamics CRM vía MuleSoft; portal de registros y permisos",
+ "techDes": [],
+ "techReq": [
+  "Next.js",
+  "TypeScript",
+  "React",
+  "RxJS",
+  "REST APIs",
+  "Microservicios"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON (5 días en oficina)",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

@@ -1,0 +1,30 @@
+{
+ "busqueda": "implementation",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Graymont",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4496848417",
+ "linkedinId": "4496848417",
+ "modalidad": "Híbrido (Richmond BC)",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "n": 589,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Híbrido en Richmond BC; implementación de Dayforce HCM.",
+ "publicada": "2026-12-29",
+ "puesto": "Business Systems Analyst - HCM",
+ "salario": "",
+ "solicitantes": "90",
+ "techDes": [],
+ "techReq": [
+  "Dayforce",
+  "Workday",
+  "Oracle Cloud"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Richmond, British Columbia, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

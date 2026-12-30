@@ -1,0 +1,35 @@
+{
+ "anios": "10+",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "QualityAI",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4501807126",
+ "linkedinId": "4501807126",
+ "modalidad": "Remoto (Canadá)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 563,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). 10+ años de TI; Informatica y gestión de datos de prueba.",
+ "periodo": "año",
+ "publicada": "2026-12-29",
+ "puesto": "Test Data Management Support Engineer",
+ "salMax": 130000,
+ "salMin": 120000,
+ "salario": "CA$120,000 - CA$130,000",
+ "solicitantes": "76",
+ "techDes": [],
+ "techReq": [
+  "Azure",
+  "CI/CD",
+  "SQL"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

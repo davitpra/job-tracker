@@ -1,0 +1,40 @@
+{
+ "anios": "7+",
+ "busqueda": "qa",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "McKesson",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4500261747",
+ "linkedinId": "4500261747",
+ "modalidad": "Híbrido (Montreal, 2 días)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial"
+ ],
+ "n": 571,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). 7+ años; híbrido 2 días en Montreal.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Analyste principal(e) en assurance qualité logicielle/Sr. Software QA Analyst",
+ "salMax": 157300,
+ "salMin": 94400,
+ "salario": "CA$94,400 - CA$157,300",
+ "solicitantes": "75",
+ "techDes": [],
+ "techReq": [
+  "CI/CD",
+  "SQL",
+  "Azure",
+  "Playwright",
+  "Selenium",
+  "JavaScript",
+  "Python",
+  "Java"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

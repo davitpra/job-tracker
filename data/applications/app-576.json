@@ -1,0 +1,88 @@
+{
+ "anios": "3+",
+ "brechas": "No tuvo cargo de QA 🟡. Los proyectos son sobre Azure y .NET (deseable). Sin ISTQB (deseable). 163 solicitantes. Salario no publicado.",
+ "busqueda": "qa",
+ "clasif": {
+  "max": 12,
+  "pct": 92,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contacto",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "Pruebas dentro de roles de desarrollo, no con cargo de QA",
+    "n": 1,
+    "r": "3+ años de pruebas de software en aplicaciones empresariales"
+   },
+   {
+    "e": "Confirmado por David el 2026-12-29",
+    "n": 2,
+    "r": "Diseño de pruebas funcionales y de regresión; apoyo en UAT"
+   },
+   {
+    "e": "Cypress y Jest en Delphi; Playwright confirmado",
+    "n": 2,
+    "r": "Automatización con Playwright, Selenium o Cypress en JS/TS"
+   },
+   {
+    "e": "Jira; bugs documentados",
+    "n": 2,
+    "r": "Casos de prueba y defectos en Jira o Azure DevOps"
+   },
+   {
+    "e": "Claude Code y Codex a diario; la usó para preparar pruebas",
+    "n": 2,
+    "r": "IA generativa en pruebas, revisando su salida"
+   },
+   {
+    "e": "ADRs, reportes de prueba",
+    "n": 2,
+    "r": "Comunicación escrita: defectos y estado"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": "Zeina I. (publicó la oferta) · https://ca.linkedin.com/in/zeina-i-781397148",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Centrilogic",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4505323091",
+ "linkedinId": "4505323091",
+ "modalidad": "Remoto (Canadá)",
+ "n": 576,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). El aviso no dice la modalidad; la copia de Jobgether (4506514424) sí: \"fully remote\" en Canadá.",
+ "perfilSugerido": "QA",
+ "porQue": "Automatización con Cypress y Playwright en TypeScript, regresión y UAT, Jira e IA en el flujo diario de pruebas. Remoto en Canadá.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar directo con Centrilogic (no por Jobgether) y escribir a Zeina I. el mismo día.",
+ "publicada": "2026-12-29",
+ "puesto": "QA Practitioner",
+ "salario": "",
+ "solicitantes": "163",
+ "stack": "REST APIs, CI/CD, Playwright, Cypress, IA / LLM",
+ "techDes": [
+  "C# / .NET",
+  "Azure"
+ ],
+ "techReq": [
+  "REST APIs",
+  "CI/CD",
+  "Playwright",
+  "Cypress",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

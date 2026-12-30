@@ -1,0 +1,27 @@
+{
+ "anios": "2–5",
+ "busqueda": "qa",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Bentley Systems",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499615329",
+ "linkedinId": "4499615329",
+ "modalidad": "Híbrido (Quebec, 3 días)",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "n": 580,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Híbrido 3 días en Quebec; pruebas de software de diseño vial.",
+ "publicada": "2026-12-30",
+ "puesto": "Software Quality Assurance II",
+ "salario": "",
+ "solicitantes": "55",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Québec, Quebec, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

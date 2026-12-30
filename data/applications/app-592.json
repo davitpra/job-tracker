@@ -1,0 +1,31 @@
+{
+ "anios": "Máximo 2",
+ "busqueda": "implementation",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "LGS, an IBM Company",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4490129429",
+ "linkedinId": "4490129429",
+ "motivoDescarte": [
+  "Francés",
+  "Otra brecha técnica"
+ ],
+ "n": 592,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Programa de recién graduados en Oracle Cloud; bilingüe francés e inglés.",
+ "publicada": "2026-12-30",
+ "puesto": "Consultant Oracle Cloud- Associé",
+ "salario": "",
+ "solicitantes": "38",
+ "techDes": [],
+ "techReq": [
+  "Oracle Cloud",
+  "SQL",
+  "REST APIs",
+  "Dayforce"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

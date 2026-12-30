@@ -1,0 +1,52 @@
+{
+ "anios": "5+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Hinge Health",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4481811428",
+ "linkedinId": "4481811428",
+ "modalidad": "Híbrido (Montreal, 3 días)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial",
+  "200+ solicitantes"
+ ],
+ "n": 594,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Senior; híbrido 3 días en Montreal.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Senior Software Engineer - AI Platform",
+ "salMax": 151800,
+ "salMin": 110000,
+ "salario": "CA$110,000 - CA$151,800",
+ "solicitantes": "200",
+ "techDes": [
+  "IA / LLM",
+  "Terraform"
+ ],
+ "techReq": [
+  "TypeScript",
+  "Python",
+  "React",
+  "Node.js",
+  "NestJS",
+  "GraphQL",
+  "PostgreSQL",
+  "Redis",
+  "AWS",
+  "Docker",
+  "CI/CD",
+  "Microservicios",
+  "Java",
+  "REST APIs",
+  "GCP",
+  "Azure"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

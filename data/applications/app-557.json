@@ -1,0 +1,33 @@
+{
+ "anios": "3+",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Inkeros",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4507091603",
+ "linkedinId": "4507091603",
+ "modalidad": "Presencial (Etobicoke)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "n": 557,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Presencial en Etobicoke. Español o francés deseables; pide SQL y Python fuertes.",
+ "periodo": "año",
+ "publicada": "2026-12-29",
+ "puesto": "Solutions Consultant",
+ "salMax": 80000,
+ "salMin": 70000,
+ "salario": "CA$70,000 - CA$80,000",
+ "solicitantes": "75",
+ "techDes": [],
+ "techReq": [
+  "Python",
+  "SQL"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Etobicoke, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

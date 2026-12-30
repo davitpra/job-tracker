@@ -1,0 +1,107 @@
+{
+ "anios": "No indica",
+ "brechas": "EventBridge, SQS, SNS y DynamoDB 🟡 (usó Lambda, API Gateway y S3). KMS, Secrets Manager, IAM y Cognito 🟡. On-call. Modalidad no indicada.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 20,
+  "pct": 85,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 17,
+  "requisitos": [
+   {
+    "e": "NestJS en Kruger y Greenhouse",
+    "n": 2,
+    "r": "Node.js para servicios en producción"
+   },
+   {
+    "e": "Lambda y API Gateway con SAM; sin EventBridge, SQS ni DynamoDB",
+    "n": 1,
+    "r": "AWS serverless (Lambda, API Gateway, EventBridge, SQS, SNS, DynamoDB)"
+   },
+   {
+    "e": "BullMQ y pg-boss con reintentos; outbox en Greenhouse",
+    "n": 1,
+    "r": "Diseño event-driven idempotente, reintentos y DLQ"
+   },
+   {
+    "e": "RLS, OAuth/OIDC; IAM y KMS no a fondo",
+    "n": 1,
+    "r": "Seguridad: cifrado, secretos, IAM, Cognito"
+   },
+   {
+    "e": "Jest, tests de integración en CI, GitHub Actions",
+    "n": 2,
+    "r": "Tests unitarios e integración y CI/CD"
+   },
+   {
+    "e": "Kruger",
+    "n": 2,
+    "r": "Soporte a producción e incidentes"
+   },
+   {
+    "e": "CloudWatch, Datadog, Sentry",
+    "n": 2,
+    "r": "Logs, métricas y alarmas"
+   },
+   {
+    "e": "Kruger, Delphi",
+    "n": 2,
+    "r": "Code review y colaboración"
+   },
+   {
+    "e": "Jira, backlog priorizado",
+    "n": 2,
+    "r": "Ownership y Jira"
+   },
+   {
+    "e": "Delphi vía Randstad",
+    "n": 2,
+    "r": "Aprender un entorno de cliente"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "CGI (cliente no revelado)",
+ "encaje": "Alto",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493982303",
+ "linkedinId": "4493982303",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Otro"
+ ],
+ "n": 166,
+ "notas": "2026-11-24: run diario. Squad de entrega para un cliente con arquitectura de referencia. También salió Lead AWS Developer (4493985213), que no encaja por nivel.\n2026-11-24: descartada por David: la página de postulación de CGI tiene problemas y no deja completar la aplicación. No se envió CV.",
+ "porQue": "Servicios Node.js serverless en AWS: Lambda y API Gateway con AWS SAM en Claw & Soul (webhooks de Shopify, procesamiento de imágenes); colas con reintentos (BullMQ, pg-boss) y outbox; tests en CI; soporte a producción y monitoreo (CloudWatch, Datadog) en Kruger.",
+ "prioridad": 1,
+ "proximoPaso": "",
+ "publicada": "2026-11-24",
+ "puesto": "AWS Developer",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "Node.js serverless en AWS: Lambda, API Gateway, EventBridge, SQS, SNS, DynamoDB; KMS, Secrets Manager, IAM, Cognito; CI/CD, CloudWatch; on-call",
+ "techDes": [],
+ "techReq": [
+  "Node.js",
+  "AWS",
+  "DynamoDB",
+  "Kafka / colas",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (modalidad no indicada)",
+ "updatedAt": "2026-11-24T14:45:00Z"
+}

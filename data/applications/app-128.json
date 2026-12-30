@@ -78,14 +78,17 @@
  "cvAdaptada": "No",
  "empresa": "Platinum Trailers (All-Equip)",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4493657874",
  "linkedinId": "4493657874",
  "modalidad": "Híbrido",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Duplicada o ya aplicaste en la empresa"
+ ],
  "n": 128,
- "notas": "2026-11-23: run diario. Fabricante familiar de tráilers y reparación de equipo pesado; la plataforma la construye junto a un back-end developer.",
+ "notas": "2026-11-23: run diario. Fabricante familiar de tráilers y reparación de equipo pesado; la plataforma la construye junto a un back-end developer. 2026-11-24: duplicada de app-157 (aplicado el 2026-11-23); descartada al limpiar la cola.",
  "periodo": "año",
  "porQue": "A ~30 min de London (St. Marys), híbrido. Plataforma interna desde cero que reemplaza procesos manuales, como hizo en Greenhouse y Horizon Place; React + NestJS, tests en CI e IA en producción (fal.ai). Requisitos y capacitación con usuarios no técnicos.",
  "prioridad": 1,
@@ -110,5 +113,5 @@
  ],
  "tipo": "Contrato",
  "ubicacion": "St. Marys, ON (híbrido u oficina; ~30 min de London)",
- "updatedAt": "2026-11-23T17:30:00Z"
+ "updatedAt": "2026-11-24T15:08:00Z"
 }

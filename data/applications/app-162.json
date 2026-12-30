@@ -1,0 +1,86 @@
+{
+ "anios": "No indica",
+ "brechas": "Cliente de defensa y gobierno: según el cliente puede exigir habilitación de seguridad (Reliability o Secret). Viajes ~1 semana al mes. Kubernetes y sistemas distribuidos (deseables) 🟡. Sin experiencia en entornos clasificados.",
+ "busqueda": "backend",
+ "clasif": {
+  "max": 10,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "residencia",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 10,
+  "requisitos": [
+   {
+    "e": "TypeScript en todo el CV",
+    "n": 2,
+    "r": "Ingeniería fuerte en Go, Python, TypeScript o similar"
+   },
+   {
+    "e": "Docker, Kubernetes (AKS en Kruger), VPS con Nginx; NestJS + React",
+    "n": 2,
+    "r": "Full stack de infraestructura a aplicaciones"
+   },
+   {
+    "e": "Greenhouse: identificó la conectividad como causa del abandono",
+    "n": 2,
+    "r": "Problemas técnicos abiertos"
+   },
+   {
+    "e": "Requisitos con H&S y RR. HH.; personal de cocina en Horizon Place",
+    "n": 2,
+    "r": "Comunicación con ingenieros y operadores"
+   },
+   {
+    "e": "Sin restricción indicada",
+    "n": 2,
+    "r": "Viajar ~1 semana al mes"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "Sí",
+ "empresa": "Mattermost",
+ "encaje": "Muy alto",
+ "estado": "Aplicado",
+ "fechaAplicacion": "2026-11-24",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4492648652",
+ "linkedinId": "4492648652",
+ "modalidad": "Remoto",
+ "n": 162,
+ "notas": "2026-11-24: run diario. Mattermost Federal (defensa, inteligencia, infraestructura crítica).\n2026-11-24: aplicado con CV adaptado (1 página, título Full-Stack Engineer, ATS 100%), cover letter y respuesta a \"Why are you interested in this role at Mattermost?\".",
+ "porQue": "Remote-first en Ontario. Acepta TypeScript; full stack con infraestructura (Docker, Kubernetes en Kruger, VPS propios); trabaja directo con usuarios para resolver problemas operativos, como en Greenhouse. Plugins e integraciones con IA. Exige autorización de trabajo en Canadá sin patrocinio: la cumple.",
+ "prioridad": 1,
+ "proximoPaso": "Preguntar si el puesto exige habilitación de seguridad (Reliability o Secret) y con qué requisitos. Revisar respuesta a los 7 y 14 días.",
+ "publicada": "2026-11-23",
+ "puesto": "Forward Deployed Engineer",
+ "salario": "",
+ "solicitantes": "49",
+ "stack": "Go, Python o TypeScript; plugins, integraciones y automatizaciones; despliegues en entornos seguros; agentes de IA (resúmenes, SITREPs, retrieval)",
+ "techDes": [
+  "Go",
+  "Python",
+  "Kubernetes",
+  "Microservicios",
+  "REST APIs",
+  "IA / LLM"
+ ],
+ "techReq": [
+  "TypeScript"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Ontario (remote-first; ~1 semana al mes en el cliente)",
+ "updatedAt": "2026-11-24T14:11:00Z"
+}

@@ -1,0 +1,31 @@
+{
+ "anios": "10+",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "BMC Software",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4500261322",
+ "linkedinId": "4500261322",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Francés"
+ ],
+ "n": 560,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). 10+ años en mainframe y francés.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Mainframe Customer Success Specialist (with French)",
+ "salMax": 168250,
+ "salMin": 100950,
+ "salario": "CA$100,950 - CA$168,250",
+ "solicitantes": "28",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

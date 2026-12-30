@@ -1,0 +1,36 @@
+{
+ "anios": "5+",
+ "busqueda": "backend",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Four Seasons",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493696229",
+ "linkedinId": "4493696229",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel",
+  "Senior o 5+ años"
+ ],
+ "n": 190,
+ "notas": "2026-11-24: run diario. Pide 5+ años de diseño UX/UI: más diseñador que ingeniero.",
+ "publicada": "2026-11-23",
+ "puesto": "Senior Software Engineer (Front End / Integration), Hospitality",
+ "salario": "",
+ "solicitantes": "61",
+ "stack": "Diseño UX/UI (Figma, Adobe XD) y front-end con React y TypeScript; Azure, .NET",
+ "techDes": [
+  "Azure",
+  "C# / .NET"
+ ],
+ "techReq": [
+  "Figma",
+  "React",
+  "TypeScript",
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

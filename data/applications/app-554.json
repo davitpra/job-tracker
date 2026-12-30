@@ -1,0 +1,27 @@
+{
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "AppDirect",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4496648129",
+ "linkedinId": "4496648129",
+ "motivoDescarte": [
+  "Francés"
+ ],
+ "n": 554,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Francés e inglés obligatorios, en Montreal.",
+ "publicada": "2026-12-30",
+ "puesto": "Technicien(ne) Cloud",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "Azure",
+  "Microsoft 365"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

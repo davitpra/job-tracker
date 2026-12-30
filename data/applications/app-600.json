@@ -1,0 +1,44 @@
+{
+ "anios": "5",
+ "busqueda": "backend",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "LTM",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4505384580",
+ "linkedinId": "4505384580",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 600,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Pide 5 años, aunque el stack es React, TypeScript y NestJS. Salió también como Senior Specialist con el mismo texto y otro ID.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Specialist - Software Engineering",
+ "salMax": 90000,
+ "salMin": 75000,
+ "salario": "CA$75,000 - CA$90,000",
+ "solicitantes": "25",
+ "techDes": [
+  "Jest",
+  "AWS",
+  "GCP"
+ ],
+ "techReq": [
+  "TypeScript",
+  "React",
+  "Node.js",
+  "NestJS",
+  "IA / LLM",
+  "REST APIs",
+  "JavaScript",
+  "HTML / CSS",
+  "Microservicios",
+  "Azure"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

@@ -1,0 +1,31 @@
+{
+ "anios": "5+",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "BGC Engineering Inc.",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4506266309",
+ "linkedinId": "4506266309",
+ "modalidad": "Híbrido (Vancouver o Calgary)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial"
+ ],
+ "n": 559,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). 5+ años de cara al cliente; híbrido en Vancouver o Calgary.",
+ "periodo": "año",
+ "publicada": "2026-12-29",
+ "puesto": "Customer Solutions Specialist",
+ "salMax": 115000,
+ "salMin": 90000,
+ "salario": "CA$90,000 - CA$115,000",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Vancouver, British Columbia, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

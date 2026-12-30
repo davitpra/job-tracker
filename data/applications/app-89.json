@@ -58,13 +58,16 @@
  "cvAdaptada": "No",
  "empresa": "Stripe",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4482036292",
  "linkedinId": "4482036292",
  "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 89,
- "notas": "2026-11-21: run diario. Otro rol de Stripe (Full Stack, Link) quedó en app-3.",
+ "notas": "2026-11-21: run diario. Otro rol de Stripe (Full Stack, Link) quedó en app-3.\n2026-11-24: descartada a pedido de David (publicada el 20–22 nov).",
  "porQue": "Piden 2+ años y código fuerte en cualquier lenguaje: cumple. Aprende codebases ajenos rápido (migración WordPress→Next.js en Delphi, motor heredado en ClawPuzzle); APIs y conciliación de pagos en Kruger; producto de la idea al lanzamiento con usuarios.",
  "prioridad": 1,
  "proximoPaso": "Aplicar en la web de Stripe y escribir hoy a un recruiter o ingeniero de Radar.",
@@ -82,5 +85,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Toronto, ON (50 % en oficina)",
- "updatedAt": "2026-11-21T14:50:00Z"
+ "updatedAt": "2026-11-24T14:40:00Z"
 }

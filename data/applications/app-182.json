@@ -1,0 +1,34 @@
+{
+ "anios": "6+",
+ "busqueda": "contratos",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "IMCS Group",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4494069790",
+ "linkedinId": "4494069790",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 182,
+ "notas": "2026-11-24: run diario. Pide 6+ años de backend.",
+ "publicada": "2026-11-23",
+ "puesto": "Back End Developer (contrato 6 meses)",
+ "salario": "",
+ "solicitantes": "31",
+ "stack": "Java, Python, Node.js, C# o .NET; APIs REST, SQL/NoSQL, microservicios; AWS (plus)",
+ "techDes": [
+  "AWS"
+ ],
+ "techReq": [
+  "REST APIs",
+  "SQL",
+  "Microservicios",
+  "CI/CD"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

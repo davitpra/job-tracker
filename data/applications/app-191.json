@@ -1,0 +1,30 @@
+{
+ "anios": "No indica (senior)",
+ "busqueda": "nucleo",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "CIBC",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493933887",
+ "linkedinId": "4493933887",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años"
+ ],
+ "n": 191,
+ "notas": "2026-11-24: run diario.",
+ "publicada": "2026-11-24",
+ "puesto": "Senior Fullstack Developer",
+ "salario": "",
+ "solicitantes": "33",
+ "stack": "Java full stack",
+ "techDes": [],
+ "techReq": [
+  "Java"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

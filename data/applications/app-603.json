@@ -1,0 +1,94 @@
+{
+ "anios": "No indica",
+ "brechas": "Red Hat Satellite ❌. RHEL y Ansible 🟡. Es administración de Linux, no help desk. El aviso no trae salario ni años; otro aviso de TD con el mismo cargo en Toronto pedía 3–5 años y pagaba CA$69,700–98,400.",
+ "clasif": {
+  "max": 16,
+  "pct": 69,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "London",
+     "v": 1
+    },
+    {
+     "t": "IT Support",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "Linux en VPS y Docker; RHEL sin evidencia",
+    "n": 1,
+    "r": "Base de Red Hat Enterprise Linux"
+   },
+   {
+    "e": "Confirmado por David el 2026-12-29",
+    "n": 2,
+    "r": "Parches y remediación de vulnerabilidades"
+   },
+   {
+    "e": "Scripts propios y CI/CD; Ansible sin evidencia",
+    "n": 1,
+    "r": "Automatización con Ansible"
+   },
+   {
+    "e": "No tiene",
+    "n": 0,
+    "r": "Red Hat Satellite"
+   },
+   {
+    "e": "Uso diario",
+    "n": 2,
+    "r": "GitHub para versiones y colaboración"
+   },
+   {
+    "e": "Logs y servidores en Kruger y sus VPS",
+    "n": 1,
+    "r": "Diagnóstico de paquetes, repositorios y servidores"
+   },
+   {
+    "e": "Runbooks, guías y ADRs",
+    "n": 2,
+    "r": "Documentación técnica y base de conocimiento"
+   },
+   {
+    "e": "Equipos en Kruger y Delphi",
+    "n": 2,
+    "r": "Coordinación y comunicación"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "TD",
+ "encaje": "Medio",
+ "estado": "Por aplicar",
+ "fuente": "London Tech Jobs",
+ "link": "https://londontechjobs.ca/job.aspx?jid=b8d9c372-8830-4982-ae01-29132795c1cc",
+ "modalidad": "Presencial (London)",
+ "n": 603,
+ "notas": "2026-12-30: London Tech Jobs. Referencia R_1529029.",
+ "perfilSugerido": "IT Support",
+ "porQue": "En London, con parches, vulnerabilidades, documentación y GitHub. El aviso pide base de Linux, no experiencia avanzada, y ofrece capacitación.",
+ "prioridad": 2,
+ "proximoPaso": "Decir si ha usado RHEL o Ansible y aplicar en la web de TD (referencia R_1529029).",
+ "publicada": "2026-12-28",
+ "puesto": "IT Build Analyst II",
+ "salario": "",
+ "solicitantes": "",
+ "stack": "Linux, Ansible",
+ "techDes": [],
+ "techReq": [
+  "Linux",
+  "Ansible"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "London, Ontario",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

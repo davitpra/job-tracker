@@ -1,0 +1,37 @@
+{
+ "anios": "No indica (senior)",
+ "busqueda": "backend",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Brodie Sports Group (Brodie League)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4494104766",
+ "linkedinId": "4494104766",
+ "modalidad": "Presencial",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Senior o 5+ años"
+ ],
+ "n": 189,
+ "notas": "2026-11-24: run diario. Presencial; reporta al CEO y apunta a liderar personas.",
+ "periodo": "año",
+ "publicada": "2026-11-24",
+ "puesto": "Senior Software Engineer",
+ "salMax": 160000,
+ "salMin": 140000,
+ "salario": "$140,000–160,000 CAD/año",
+ "solicitantes": "<25",
+ "stack": "React, React Native y Expo, API en Python; guardrails para apps hechas con Claude por no ingenieros",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "React Native",
+  "Python",
+  "TypeScript"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (en oficina)",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

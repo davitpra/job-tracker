@@ -1,0 +1,32 @@
+{
+ "anios": "1–3",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "DAT Freight & Analytics",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4500074956",
+ "linkedinId": "4500074956",
+ "modalidad": "Híbrido (Mississauga, 2 días)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Francés"
+ ],
+ "n": 562,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Francés obligatorio (Loadlink).",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Bilingual Customer Support Specialist",
+ "salMax": 69000,
+ "salMin": 61000,
+ "salario": "CA$61,000 - CA$69,000",
+ "solicitantes": "35",
+ "techDes": [
+  "Salesforce"
+ ],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Mississauga, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

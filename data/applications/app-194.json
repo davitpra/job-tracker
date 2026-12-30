@@ -1,0 +1,27 @@
+{
+ "anios": "No indica",
+ "busqueda": "contratos",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Hired",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4494345111",
+ "linkedinId": "4494345111",
+ "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel"
+ ],
+ "n": 194,
+ "notas": "2026-11-24: run diario. Gig de IA, como app-73. También Application Engineer (4494343943).",
+ "publicada": "2026-11-24",
+ "puesto": "Software Engineer (Remote)",
+ "salario": "",
+ "solicitantes": "<25",
+ "stack": "Tareas para entrenar modelos de IA",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Contrato",
+ "ubicacion": "Canadá",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

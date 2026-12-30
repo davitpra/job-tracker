@@ -1,0 +1,35 @@
+{
+ "anios": "5–10",
+ "busqueda": "backend",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Manulife",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4485797410",
+ "linkedinId": "4485797410",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 192,
+ "notas": "2026-11-24: run diario.",
+ "publicada": "2026-11-24",
+ "puesto": "Senior Full Stack Engineer",
+ "salario": "",
+ "solicitantes": "108",
+ "stack": "Java o C#/.NET, TypeScript, Node.js, React",
+ "techDes": [
+  "Python"
+ ],
+ "techReq": [
+  "Java",
+  "C# / .NET",
+  "TypeScript",
+  "React"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Waterloo, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

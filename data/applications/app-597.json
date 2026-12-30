@@ -1,0 +1,32 @@
+{
+ "anios": "5+",
+ "busqueda": "backend",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Andromeda Software Inc.",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4505381475",
+ "linkedinId": "4505381475",
+ "modalidad": "Híbrido (Toronto)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 597,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). 5+ años obligatorios. Integración de IA para empresas de Constellation Software.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Forward-Deployed Software Engineer (AI Integration & Modernization)",
+ "salMax": 150000,
+ "salMin": 130000,
+ "salario": "CA$130,000 - CA$150,000",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

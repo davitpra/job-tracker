@@ -1,0 +1,103 @@
+{
+ "anios": "No indica",
+ "brechas": "Más de 200 solicitantes. Días de oficina en Toronto no indicados. Salario amplio: puede apuntar a alguien con más años.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "200+ solicitantes: pasa la excepción (Muy alto y publicada hace 1 día)",
+  "max": 12,
+  "pct": 100,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    },
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 12,
+  "requisitos": [
+   {
+    "e": "Kruger (5.000+ envíos diarios), Delphi, Claw & Soul",
+    "n": 2,
+    "r": "Experiencia práctica diseñando y manteniendo aplicaciones en producción"
+   },
+   {
+    "e": "Stack principal",
+    "n": 2,
+    "r": "Full-stack con React, TypeScript, Node.js y APIs REST"
+   },
+   {
+    "e": "AWS en Claw & Soul; AKS y EC2 en Kruger",
+    "n": 2,
+    "r": "Aplicaciones en la nube (Azure, AWS o GCP)"
+   },
+   {
+    "e": "PostgreSQL, MongoDB, Jest, Cypress, GitHub Actions",
+    "n": 2,
+    "r": "Bases de datos, pruebas automatizadas y CI/CD"
+   },
+   {
+    "e": "Módulo de pedidos de Urbano; RLS y auditoría en Greenhouses",
+    "n": 2,
+    "r": "Arquitectura, diseño de APIs, seguridad y escalabilidad"
+   },
+   {
+    "e": "Trabajo directo con usuarios; ADRs",
+    "n": 2,
+    "r": "Análisis y comunicación"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Manulife",
+ "encaje": "Muy alto",
+ "estado": "Por aplicar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4506248039",
+ "linkedinId": "4506248039",
+ "modalidad": "Híbrido (Toronto, días no indicados)",
+ "moneda": "CAD",
+ "n": 601,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv).",
+ "perfilSugerido": "Full-stack",
+ "periodo": "año",
+ "porQue": "React, TypeScript, Node.js, nube, pruebas y CI/CD son su stack principal; no pide años ni título Senior. IA en el desarrollo y Kubernetes como plus.",
+ "prioridad": 1,
+ "proximoPaso": "Aplicar hoy y escribir a alguien del equipo de Manulife el mismo día (200+ solicitantes).",
+ "publicada": "2026-12-29",
+ "puesto": "Full-Stack Software Engineer",
+ "salMax": 136100,
+ "salMin": 86100,
+ "salario": "CA$86,100 - CA$136,100",
+ "solicitantes": "200",
+ "stack": "React, JavaScript, TypeScript, Node.js, REST APIs, Azure, AWS, GCP, CI/CD",
+ "techDes": [
+  "Microservicios",
+  "Docker",
+  "Kubernetes",
+  "IA / LLM"
+ ],
+ "techReq": [
+  "React",
+  "JavaScript",
+  "TypeScript",
+  "Node.js",
+  "REST APIs",
+  "Azure",
+  "AWS",
+  "GCP",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

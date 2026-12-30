@@ -1,0 +1,32 @@
+{
+ "anios": "3+",
+ "busqueda": "nucleo",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "HOOPP (Healthcare of Ontario Pension Plan)",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493683790",
+ "linkedinId": "4493683790",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 174,
+ "notas": "2026-11-24: run diario. Puesto intermedio, pero las APIs .NET son obligatorias.",
+ "publicada": "2026-11-23",
+ "puesto": "Full-Stack Development Engineer",
+ "salario": "",
+ "solicitantes": "140",
+ "stack": "React y TypeScript, APIs en .NET, Azure, tests automatizados",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "TypeScript",
+  "C# / .NET",
+  "Azure"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

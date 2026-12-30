@@ -1,0 +1,94 @@
+{
+ "anios": "2–4",
+ "brechas": "Probable núcleo C#/ASP.NET 🟡 y configuración de una plataforma existente que el aviso no nombra. Soporte técnico a clientes.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: posible núcleo C#/.NET y plataforma no nombrada",
+  "max": 14,
+  "pct": 93,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "residencia",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 13,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "2–4 años en desarrollo o configuración de software"
+   },
+   {
+    "e": "JS, Angular (Kruger), SQL, HTML/CSS; sin C#",
+    "n": 1,
+    "r": "Lenguajes como C#, ASP.NET, SQL, Python, JS, Angular, HTML/CSS"
+   },
+   {
+    "e": "NestJS, integración con el SRI",
+    "n": 2,
+    "r": "Construir y consumir APIs REST"
+   },
+   {
+    "e": "Kruger, Greenhouse",
+    "n": 2,
+    "r": "Análisis y resolución de problemas"
+   },
+   {
+    "e": "Clientes y equipos",
+    "n": 2,
+    "r": "Comunicación"
+   },
+   {
+    "e": "Desarrollador único, backlog priorizado",
+    "n": 2,
+    "r": "Organización y plazos"
+   },
+   {
+    "e": "Independiente desde 2024; equipos en Kruger y Delphi",
+    "n": 2,
+    "r": "Trabajo independiente y en equipo"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Bursting Silver",
+ "encaje": "Muy alto",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4494088354",
+ "linkedinId": "4494088354",
+ "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 167,
+ "notas": "2026-11-24: run diario. 2026-11-24: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar.",
+ "porQue": "Consultora remota (top 100 lugares de trabajo de Canadá) para asociaciones y sin fines de lucro: pide 2–4 años, APIs REST, integraciones y reportes. JS, Angular, SQL y HTML/CSS; usa Claude con criterio. Exige poder trabajar en Canadá sin restricciones: lo cumple.",
+ "prioridad": 1,
+ "proximoPaso": "Ver en la web de Bursting Silver qué plataforma configuran y si es .NET; si no es el núcleo, aplicar.",
+ "publicada": "2026-11-23",
+ "puesto": "Technical Development Consultant (Software Developer)",
+ "salario": "",
+ "solicitantes": "68",
+ "stack": "C#, ASP.NET, SQL, Python, JavaScript, Angular, HTML/CSS; configurar y extender una plataforma existente para sin fines de lucro; integraciones, reportes y soporte",
+ "techDes": [],
+ "techReq": [
+  "C# / .NET",
+  "SQL",
+  "Python",
+  "JavaScript",
+  "Angular",
+  "HTML / CSS",
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (remoto, híbrido u oficina)",
+ "updatedAt": "2026-11-24T15:05:00Z"
+}

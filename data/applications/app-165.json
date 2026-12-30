@@ -1,0 +1,98 @@
+{
+ "anios": "2–4",
+ "brechas": "RAG (ingesta, embeddings, búsqueda vectorial) y evaluación de calidad conversacional 🟡. Chatbots y voice bots no figuran. Título universitario 🟡 (diploma). Modalidad no indicada.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: Vaughan, modalidad no indicada",
+  "max": 14,
+  "pct": 86,
+  "prioridad": {
+   "ajustes": [],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 12,
+  "requisitos": [
+   {
+    "e": "Diploma Fanshawe",
+    "n": 1,
+    "r": "Título (preferido en CS, ML o IA)"
+   },
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "2–4 años de desarrollo"
+   },
+   {
+    "e": "TypeScript",
+    "n": 2,
+    "r": "Python y/o JavaScript/TypeScript"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "REST, JSON, auth, BD, Git, tests y CI/CD"
+   },
+   {
+    "e": "Prompting dinámico y visión en Claw & Soul; servidor MCP; sin RAG en producción",
+    "n": 1,
+    "r": "Conceptos de LLM: tool calling, embeddings, RAG, agentes"
+   },
+   {
+    "e": "Claw & Soul, Greenhouse",
+    "n": 2,
+    "r": "Llevar un prototipo a producción"
+   },
+   {
+    "e": "Kruger",
+    "n": 2,
+    "r": "Troubleshooting"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "CAA Club Group",
+ "encaje": "Alto",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4492632743",
+ "linkedinId": "4492632743",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Modalidad no indicada",
+  "Otra brecha técnica"
+ ],
+ "n": 165,
+ "notas": "2026-11-24: run diario. CAA South Central Ontario (2,6 M de miembros). 2026-11-24: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar.",
+ "porQue": "Puesto de 2–4 años construyendo apps de IA full stack con Python o TypeScript: pipeline de IA en producción (fal.ai, visión, prompting dinámico), APIs con auth y bases de datos, y del prototipo a producción con usuarios (Greenhouse, Claw & Soul).",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar la modalidad en la web de CAA; si es híbrido, aplicar.",
+ "publicada": "2026-11-23",
+ "puesto": "AI Developer",
+ "salario": "",
+ "solicitantes": "135",
+ "stack": "Python y/o JS/TS; apps de IA full stack, agentes, chatbots y voice bots; RAG (embeddings, búsqueda vectorial), APIs y auth; Azure OpenAI, Copilot Studio, Bedrock, LangChain/LangGraph (deseables)",
+ "techDes": [
+  "Azure",
+  "OpenAI",
+  "LangChain",
+  "LangGraph",
+  "pgvector",
+  "AWS"
+ ],
+ "techReq": [
+  "Python",
+  "TypeScript",
+  "JavaScript",
+  "REST APIs",
+  "IA / LLM",
+  "RAG",
+  "SQL",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Vaughan, ON (GTA; modalidad no indicada)",
+ "updatedAt": "2026-11-24T15:05:00Z"
+}

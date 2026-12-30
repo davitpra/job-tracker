@@ -1,0 +1,37 @@
+{
+ "anios": "8–10",
+ "busqueda": "contratos",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Viva Tech Solutions",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493946012",
+ "linkedinId": "4493946012",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Java/Kotlin, .NET o C#",
+  "Duplicada o ya aplicaste en la empresa"
+ ],
+ "n": 177,
+ "notas": "2026-11-24: run diario. Mismo texto que app-139 (TechDoQuest). También Tekgence (4494032986).",
+ "publicada": "2026-11-23",
+ "puesto": "Full Stack Developer - Angular / Node JS",
+ "salario": "",
+ "solicitantes": "29",
+ "stack": "Angular, TypeScript, Java full stack, Node.js como BFF",
+ "techDes": [
+  "React",
+  "Redux"
+ ],
+ "techReq": [
+  "Angular",
+  "TypeScript",
+  "Java",
+  "Node.js"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, ON (3 días)",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

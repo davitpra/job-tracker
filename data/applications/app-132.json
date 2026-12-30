@@ -51,14 +51,19 @@
  "cvAdaptada": "No",
  "empresa": "PolicyAdvisor",
  "encaje": "Alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4494019028",
  "linkedinId": "4494019028",
  "modalidad": "",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Modalidad no indicada",
+  "Salario bajo",
+  "Otra brecha técnica"
+ ],
  "n": 132,
- "notas": "2026-11-23: run diario. El aviso repite responsabilidades y es poco concreto.",
+ "notas": "2026-11-23: run diario. El aviso repite responsabilidades y es poco concreto. 2026-11-24: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar.",
  "periodo": "año",
  "porQue": "Su stack (React, Next.js, Node.js, AWS) en una insurtech con IA; pipelines de IA en producción (Claw & Soul, ClawPuzzle); diseño de bases de datos (modelo de órdenes y pagos en Kruger).",
  "prioridad": 1,
@@ -83,5 +88,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Oakville, ON (modalidad no indicada)",
- "updatedAt": "2026-11-23T17:30:00Z"
+ "updatedAt": "2026-11-24T15:05:00Z"
 }

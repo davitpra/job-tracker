@@ -1,0 +1,107 @@
+{
+ "anios": "5+",
+ "brechas": "Título Senior y 5+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. Backend en Python o PHP (acepta \"similar\"). Confirmar que es remoto.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior y 5+ años",
+  "max": 18,
+  "pct": 89,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 3
+  },
+  "pts": 16,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años full stack"
+   },
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "React, JavaScript y TypeScript"
+   },
+   {
+    "e": "NestJS",
+    "n": 2,
+    "r": "Backend con Python, PHP o similar"
+   },
+   {
+    "e": "Shopify, SRI, OAuth/OIDC",
+    "n": 2,
+    "r": "APIs REST, auth e integraciones"
+   },
+   {
+    "e": "PostgreSQL; modelo de órdenes en Kruger",
+    "n": 2,
+    "r": "SQL y modelado de datos"
+   },
+   {
+    "e": "Claude Code y Codex a diario",
+    "n": 2,
+    "r": "Agentes de código (Claude Code)"
+   },
+   {
+    "e": "Pipeline de fal.ai en Claw & Soul",
+    "n": 2,
+    "r": "Agentes e IA en el producto"
+   },
+   {
+    "e": "Jest, GitHub Actions, Scrum",
+    "n": 2,
+    "r": "Tests, CI/CD, code review y Agile"
+   },
+   {
+    "e": "ADRs, Lighthouse 45→90, RLS",
+    "n": 2,
+    "r": "Arquitectura, rendimiento y seguridad"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Liferaft",
+ "encaje": "Medio",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493908436",
+ "linkedinId": "4493908436",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Modalidad no indicada"
+ ],
+ "n": 171,
+ "notas": "2026-11-24: run diario. Inteligencia de amenazas. Salió 3 veces (Canadá 4493908436 y 4493912280, Halifax 4493917078). 2026-11-24: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar.",
+ "porQue": "React y TypeScript en todo el CV; APIs REST con auth e integraciones (Shopify, SRI); SQL y modelado de datos (Kruger); Claude Code a diario y features con IA (Claw & Soul).",
+ "prioridad": 3,
+ "proximoPaso": "Aplicar solo si sobra tiempo; confirmar antes que es remoto.",
+ "publicada": "2026-11-23",
+ "puesto": "Senior Software Engineer",
+ "salario": "",
+ "solicitantes": "108",
+ "stack": "React, JavaScript, TypeScript; backend en Python, PHP o similar; APIs REST, SQL; agentes de IA y Claude Code",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "JavaScript",
+  "TypeScript",
+  "Python",
+  "PHP",
+  "REST APIs",
+  "SQL",
+  "IA / LLM",
+  "CI/CD"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canadá (sede en Halifax; confirmar si es remoto)",
+ "updatedAt": "2026-11-24T15:05:00Z"
+}

@@ -1,0 +1,105 @@
+{
+ "anios": "2–5",
+ "brechas": "El stack de la empresa es C#/.NET, C/C++ y JS/TS con React, con sistemas industriales y dispositivos médicos o nucleares: posible núcleo .NET 🟡. Título universitario 🟡 (diploma). Modalidad no indicada.",
+ "busqueda": "contratos",
+ "clasif": {
+  "filtro": "Dudoso: modalidad no indicada y posible núcleo C#/.NET",
+  "max": 18,
+  "pct": 94,
+  "prioridad": {
+   "ajustes": [],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 17,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 2,
+    "r": "2–5 años en desarrollo"
+   },
+   {
+    "e": "Diploma Fanshawe",
+    "n": 1,
+    "r": "Título en ingeniería de software o sistemas"
+   },
+   {
+    "e": "Vive en London",
+    "n": 2,
+    "r": "Trabajar en Canadá y viajar a clientes del sur de Ontario"
+   },
+   {
+    "e": "Desarrollador único de Greenhouse",
+    "n": 2,
+    "r": "Ownership de resultados"
+   },
+   {
+    "e": "Greenhouse: reencuadró el problema",
+    "n": 2,
+    "r": "Resolver con foco en lo que el cliente necesita"
+   },
+   {
+    "e": "Requisitos con H&S y RR. HH.",
+    "n": 2,
+    "r": "Comunicación directa con clientes"
+   },
+   {
+    "e": "Kruger; motor heredado en ClawPuzzle",
+    "n": 2,
+    "r": "Fundamentos: sistemas ajenos y debugging"
+   },
+   {
+    "e": "Claude Code a diario; migración WordPress→Next.js en Delphi",
+    "n": 2,
+    "r": "Adaptabilidad: IA y sistemas heredados"
+   },
+   {
+    "e": "TypeScript",
+    "n": 2,
+    "r": "Programación en cualquier lenguaje"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Prolucid Technologies",
+ "encaje": "Muy alto",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493915686",
+ "linkedinId": "4493915686",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Modalidad no indicada",
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 163,
+ "notas": "2026-11-24: run diario. También salió Junior Software Engineer/Developer (4493923376, 200+, CA$75–95K). 2026-11-24: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar.",
+ "periodo": "año",
+ "porQue": "Consultora de ingeniería que acepta cualquier lenguaje y pide 2–5 años. Trabajo directo con clientes para entender el problema real (Greenhouse, Horizon Place), sistemas heredados (motor de ClawPuzzle, migración en Delphi) y desarrollo asistido por IA con revisión del código. React y TypeScript están en su stack.",
+ "prioridad": 1,
+ "proximoPaso": "Ver en la web de Prolucid cuánto pesa .NET y qué modalidad tienen; si es híbrido, aplicar.",
+ "publicada": "2026-11-23",
+ "puesto": "Intermediate Software Engineer/Developer",
+ "salMax": 125000,
+ "salMin": 95000,
+ "salario": "CA$95,000–125,000/año",
+ "solicitantes": "97",
+ "stack": "Cualquier lenguaje; en la empresa C#/.NET (ASP.NET, WPF), C/C++, JS/TS con React, SQL Server/Postgres; sistemas industriales (PLC/SCADA, LabVIEW) para medtech y nuclear",
+ "techDes": [
+  "C# / .NET",
+  "C/C++",
+  "TypeScript",
+  "React",
+  "SQL",
+  "PostgreSQL",
+  "AWS",
+  "Azure"
+ ],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "Mississauga, ON (modalidad no indicada; viajes a clientes del sur de Ontario)",
+ "updatedAt": "2026-11-24T15:05:00Z"
+}

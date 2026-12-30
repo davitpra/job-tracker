@@ -1,0 +1,35 @@
+{
+ "anios": "3+",
+ "busqueda": "backend",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Felix",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4492642685",
+ "linkedinId": "4492642685",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Otro stack como núcleo"
+ ],
+ "n": 184,
+ "notas": "2026-11-24: run diario. Abierto a nivel intermedio y senior, pero el núcleo es PHP/Laravel y Vue.",
+ "periodo": "año",
+ "publicada": "2026-11-23",
+ "puesto": "Sr. Software Engineer",
+ "salMax": 200000,
+ "salMin": 160000,
+ "salario": "CA$160,000–200,000/año",
+ "solicitantes": "151",
+ "stack": "PHP/Laravel, JavaScript, Vue; salud digital",
+ "techDes": [],
+ "techReq": [
+  "PHP",
+  "JavaScript",
+  "Vue"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto en Canadá (oficina en Toronto)",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

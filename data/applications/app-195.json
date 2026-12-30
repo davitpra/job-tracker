@@ -1,0 +1,31 @@
+{
+ "anios": "No indica",
+ "busqueda": "contratos",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "High Tech Genesis",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493681545",
+ "linkedinId": "4493681545",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Otro stack como núcleo"
+ ],
+ "n": 195,
+ "notas": "2026-11-24: run diario. Backend Ruby on Rails según el título.",
+ "publicada": "2026-11-23",
+ "puesto": "Full Stack AI Developer (React / Ruby on Rails)",
+ "salario": "",
+ "solicitantes": "95",
+ "stack": "React y Ruby on Rails, IA",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "Ruby / Rails",
+  "IA / LLM"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Ottawa, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

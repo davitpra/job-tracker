@@ -1,0 +1,32 @@
+{
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "SAP",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4489797797",
+ "linkedinId": "4489797797",
+ "modalidad": "Presencial (Vancouver)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Híbrido o presencial",
+  "Rol distinto o por debajo del nivel"
+ ],
+ "n": 553,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Pasantía de 8 meses, presencial en Vancouver.",
+ "periodo": "hora",
+ "publicada": "2026-12-29",
+ "puesto": "SAP iXp Intern - Data & Platform, Technical Support",
+ "salMax": 37,
+ "salMin": 26,
+ "salario": "CA$26 - CA$37 por hora",
+ "solicitantes": "139",
+ "techDes": [],
+ "techReq": [
+  "REST APIs"
+ ],
+ "tipo": "Pasantía",
+ "ubicacion": "Vancouver, British Columbia, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

@@ -1,0 +1,33 @@
+{
+ "anios": "5+",
+ "busqueda": "implementation",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Deloitte",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499435814",
+ "linkedinId": "4499435814",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 583,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). 5+ años con SAP TRM. Salió también en Winnipeg (otro ID).",
+ "periodo": "año",
+ "publicada": "2026-12-29",
+ "puesto": "Consultant, SAP Tax and Revenue Management (TRM) - Operate",
+ "salMax": 102000,
+ "salMin": 57000,
+ "salario": "CA$57,000 - CA$102,000",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "SAP"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Edmonton, Alberta, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

@@ -66,13 +66,16 @@
  "cvAdaptada": "No",
  "empresa": "Pivotree",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4491952177",
  "linkedinId": "4491952177",
  "modalidad": "",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 94,
- "notas": "2026-11-21: run diario. Brad McLaughlin publicó el aviso.",
+ "notas": "2026-11-21: run diario. Brad McLaughlin publicó el aviso.\n2026-11-24: descartada a pedido de David (publicada el 20–22 nov).",
  "porQue": "Comercio digital (Shopify headless en Claw & Soul y ClawPuzzle); descubrimiento con el cliente y reencuadre del problema (en Greenhouse identificó la falta de conectividad como causa del abandono de la herramienta anterior); define alcance y resultado.",
  "prioridad": 2,
  "proximoPaso": "Escribir a Brad McLaughlin: modalidad y si consideran ~4 años en empresa; si encaja, aplicar.",
@@ -88,5 +91,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Greater Toronto Area (en sitio del cliente según el caso; modalidad no indicada)",
- "updatedAt": "2026-11-21T14:50:00Z"
+ "updatedAt": "2026-11-24T14:40:00Z"
 }

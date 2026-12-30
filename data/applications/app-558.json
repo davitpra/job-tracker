@@ -1,0 +1,30 @@
+{
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Bilingual Source",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4492184163",
+ "linkedinId": "4492184163",
+ "modalidad": "Presencial (York)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Francés",
+  "Híbrido o presencial"
+ ],
+ "n": 558,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Francés obligatorio y presencial con trabajo en terreno.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Bilingual Product Support Specialist, Industrial Equipment (French Required)",
+ "salMax": 80000,
+ "salMin": 70000,
+ "salario": "CA$70,000 - CA$80,000",
+ "solicitantes": "66",
+ "techDes": [],
+ "techReq": [],
+ "tipo": "Permanente",
+ "ubicacion": "York, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

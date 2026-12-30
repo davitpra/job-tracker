@@ -53,14 +53,17 @@
  "cvAdaptada": "No",
  "empresa": "Mitchell Martin (cliente no revelado)",
  "encaje": "Muy alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4491942036",
  "linkedinId": "4491942036",
  "modalidad": "Remoto",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 84,
- "notas": "2026-11-21: run diario. Agencia: no aplica el Paso 6.",
+ "notas": "2026-11-21: run diario. Agencia: no aplica el Paso 6.\n2026-11-24: descartada a pedido de David (publicada el 20–22 nov).",
  "periodo": "hora",
  "porQue": "Spec-driven development es su forma de trabajo diaria (OpenSpec, ADRs, specs antes del código) y revisa lo que generan Claude Code y Codex; integra APIs (NestJS, Shopify GraphQL); tests automatizados en CI. Contrato remoto.",
  "prioridad": 1,
@@ -79,5 +82,5 @@
  ],
  "tipo": "Contrato",
  "ubicacion": "Toronto, ON (remoto)",
- "updatedAt": "2026-11-21T14:50:00Z"
+ "updatedAt": "2026-11-24T14:40:00Z"
 }

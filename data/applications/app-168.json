@@ -1,0 +1,92 @@
+{
+ "anios": "4–5+",
+ "brechas": "Piden 4–5+ años; en empresa 3,8 → 🟡. Plataformas low-code/no-code ❌. Consultora de servicios financieros; Capco ya salió con Java/.NET (app-59, app-103).",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 12,
+  "pct": 75,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    }
+   ],
+   "base": 2,
+   "final": 1
+  },
+  "pts": 9,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 1,
+    "r": "4–5+ años en entrega de tecnología o prototipos"
+   },
+   {
+    "e": "No figura",
+    "n": 0,
+    "r": "Plataformas low-code/no-code"
+   },
+   {
+    "e": "Shopify GraphQL, SRI, NestJS",
+    "n": 2,
+    "r": "APIs e integración de sistemas"
+   },
+   {
+    "e": "Claw & Soul, Greenhouse",
+    "n": 2,
+    "r": "Scripting y prototipos rápidos"
+   },
+   {
+    "e": "Scrum en Delphi, Kanban en Kruger",
+    "n": 2,
+    "r": "Entornos agile y exploratorios"
+   },
+   {
+    "e": "Profesional",
+    "n": 2,
+    "r": "Inglés fluido"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Capco",
+ "encaje": "Medio",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493949776",
+ "linkedinId": "4493949776",
+ "modalidad": "",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Modalidad no indicada",
+  "Otra brecha técnica"
+ ],
+ "n": 168,
+ "notas": "2026-11-24: run diario. 2026-11-24: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar.",
+ "periodo": "año",
+ "porQue": "Prototipos rápidos con clientes y de la idea a producción (Greenhouse, Horizon Place); portales, reportes (módulo de Idukay) y flujos con IA; integración de APIs (Shopify, SRI).",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar la modalidad y cuánto pesa el low-code; aplicar solo si no es el centro del rol.",
+ "publicada": "2026-11-24",
+ "puesto": "Forward Deployed Engineer – Digital, Data & AI",
+ "salMax": 152000,
+ "salMin": 118000,
+ "salario": "$118,000–152,000 CAD/año",
+ "solicitantes": "36",
+ "stack": "Prototipos rápidos: portales, datos y reportes, automatización de flujos, IA agéntica; plataformas low-code/no-code, APIs y scripting",
+ "techDes": [
+  "IA / LLM"
+ ],
+ "techReq": [
+  "REST APIs",
+  "Low-code / no-code"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (modalidad no indicada)",
+ "updatedAt": "2026-11-24T15:05:00Z"
+}

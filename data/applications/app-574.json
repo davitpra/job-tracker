@@ -1,0 +1,87 @@
+{
+ "anios": "2–4 en QA + 1–3 en videojuegos",
+ "brechas": "Sin experiencia en videojuegos ❌. Pruebas móviles nativas 🟡. Más de 200 solicitantes con encaje Medio.",
+ "busqueda": "qa",
+ "clasif": {
+  "max": 10,
+  "pct": 50,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    },
+    {
+     "t": "200+ solicitantes",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 5,
+  "requisitos": [
+   {
+    "e": "Pruebas dentro de roles de desarrollo",
+    "n": 1,
+    "r": "2–4 años de QA de software"
+   },
+   {
+    "e": "No tiene",
+    "n": 0,
+    "r": "1–3 años en desarrollo de videojuegos"
+   },
+   {
+    "e": "Métodos sí; juegos no",
+    "n": 1,
+    "r": "Teoría y métodos de QA; juegos en vivo"
+   },
+   {
+    "e": "Solo PWA en teléfonos y tablets",
+    "n": 1,
+    "r": "Pruebas en iOS y Android"
+   },
+   {
+    "e": "Jira; planes y casos confirmados",
+    "n": 2,
+    "r": "Jira y Confluence, gestión de casos"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "East Side Games",
+ "encaje": "Medio",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4500220529",
+ "linkedinId": "4500220529",
+ "modalidad": "Remoto (Canadá)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "200+ solicitantes",
+  "Otra brecha técnica"
+ ],
+ "n": 574,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Más de 200 solicitantes y encaje Medio: no pasa la excepción.",
+ "periodo": "año",
+ "porQue": "",
+ "prioridad": 2,
+ "proximoPaso": "",
+ "publicada": "2026-12-30",
+ "puesto": "QA Analyst",
+ "salMax": 65000,
+ "salMin": 58000,
+ "salario": "CA$58,000 - CA$65,000",
+ "solicitantes": "200",
+ "stack": "iOS / Android nativo",
+ "techDes": [],
+ "techReq": [
+  "iOS / Android nativo"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

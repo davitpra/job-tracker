@@ -1,0 +1,33 @@
+{
+ "anios": "10+",
+ "busqueda": "implementation",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "DXC Technology",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4499092960",
+ "linkedinId": "4499092960",
+ "modalidad": "Remoto (Canadá)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 588,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). 10+ años en SAP HCM Payroll.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Lead / Functional SAP HCM Payroll Specialist (Canada)",
+ "salMax": 117800,
+ "salMin": 67800,
+ "salario": "CA$67,800 - CA$117,800",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "SAP"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

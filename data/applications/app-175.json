@@ -1,0 +1,34 @@
+{
+ "anios": "2–3+",
+ "busqueda": "backend",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Accenture",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4478815356",
+ "linkedinId": "4478815356",
+ "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Python como núcleo",
+  "200+ solicitantes"
+ ],
+ "n": 175,
+ "notas": "2026-11-24: run diario. También salió Senior Full Stack AI-Native Engineer (4478801815, 108 solicitantes, 4+ años).",
+ "publicada": "2026-11-24",
+ "puesto": "Full Stack AI-Native Engineer",
+ "salario": "",
+ "solicitantes": "200+",
+ "stack": "Agentes de IA para empresas, cloud-native; 3+ años de Python o Java/Spring Boot; React",
+ "techDes": [
+  "React"
+ ],
+ "techReq": [
+  "Python",
+  "Java",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Mississauga, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

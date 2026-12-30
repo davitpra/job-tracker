@@ -1,0 +1,33 @@
+{
+ "anios": "5–8",
+ "busqueda": "implementation",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Intact",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4490911908",
+ "linkedinId": "4490911908",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 587,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). 5–8 años; especialista en Oracle ERP Fusion.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Finance Application Specialist - Oracle ERP Fusion Cloud",
+ "salMax": 134300,
+ "salMin": 109900,
+ "salario": "CA$109,900 - CA$134,300",
+ "solicitantes": "30",
+ "techDes": [],
+ "techReq": [
+  "Oracle Cloud"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Montreal, Quebec, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

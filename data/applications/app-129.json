@@ -64,14 +64,17 @@
  "cvAdaptada": "No",
  "empresa": "Municipal Property Assessment Corporation (MPAC)",
  "encaje": "Alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4492637313",
  "linkedinId": "4492637313",
  "modalidad": "Híbrido",
  "moneda": "CAD",
+ "motivoDescarte": [
+  "Duplicada o ya aplicaste en la empresa"
+ ],
  "n": 129,
- "notas": "2026-11-23: run diario. Requisition 3258, vacante existente. Cierre: 2026-12-07.",
+ "notas": "2026-11-23: run diario. Requisition 3258, vacante existente. Cierre: 2026-12-07. 2026-11-24: duplicada de app-158 (aplicado el 2026-11-23); descartada al limpiar la cola.",
  "periodo": "año",
  "porQue": "Oficina en Pickering (GTA) con híbrido flexible; sector público de Ontario. Acepta React, Angular y TypeScript; IA integrada en apps (fal.ai, prompting dinámico); traduce requisitos de negocio a sistemas (Greenhouse, Horizon Place); tests, CI/CD y ADRs. Solo piden diploma o 3+ años.",
  "prioridad": 1,
@@ -103,5 +106,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Pickering, ON (híbrido flexible)",
- "updatedAt": "2026-11-23T17:30:00Z"
+ "updatedAt": "2026-11-24T15:08:00Z"
 }

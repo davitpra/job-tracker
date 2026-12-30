@@ -1,0 +1,84 @@
+{
+ "anios": "No indica",
+ "brechas": "Título Senior → tope Medio y prioridad −1. GCP 🟡. Regulación de salud (HIPAA, PIPEDA) 🟡. Parte del backend en Go.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por título Senior",
+  "max": 10,
+  "pct": 80,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "Senior",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 3
+  },
+  "pts": 8,
+  "requisitos": [
+   {
+    "e": "Núcleo del CV",
+    "n": 2,
+    "r": "Full stack con Go y/o Node.js y React con TypeScript"
+   },
+   {
+    "e": "MongoDB sí; GCP no",
+    "n": 1,
+    "r": "MongoDB y una nube como GCP"
+   },
+   {
+    "e": "Audit logs e inmutabilidad alineados con OHSA; RLS",
+    "n": 1,
+    "r": "Software con requisitos de seguridad y regulación"
+   },
+   {
+    "e": "Claude Code y Codex a diario",
+    "n": 2,
+    "r": "IA para programar y revisar código generado"
+   },
+   {
+    "e": "Kruger, Delphi",
+    "n": 2,
+    "r": "Comunicación con producto y diseño"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "No",
+ "empresa": "League",
+ "encaje": "Medio",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493692042",
+ "linkedinId": "4493692042",
+ "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 170,
+ "notas": "2026-11-24: run diario. Plataforma de experiencia de salud (Manulife, Shoppers Drug Mart). 2026-11-24: descartada a pedido de David al limpiar la cola de Por aplicar y Evaluar.",
+ "porQue": "Remote-first. Node.js y React con TypeScript end to end; MongoDB; diseño con seguridad y cumplimiento (logs de auditoría encadenados e inmutabilidad en Greenhouse); Claude Code a diario con revisión del código generado.",
+ "prioridad": 3,
+ "proximoPaso": "Aplicar solo si sobra tiempo o hay contacto en League.",
+ "publicada": "2026-11-23",
+ "puesto": "Senior Software Engineer, Full stack",
+ "salario": "",
+ "solicitantes": "113",
+ "stack": "Go y/o Node.js, React con TypeScript, MongoDB, GCP; salud con HIPAA y PIPEDA; Claude Code o Cursor",
+ "techDes": [],
+ "techReq": [
+  "Go",
+  "Node.js",
+  "React",
+  "TypeScript",
+  "MongoDB",
+  "GCP",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON (remote-first)",
+ "updatedAt": "2026-11-24T15:05:00Z"
+}

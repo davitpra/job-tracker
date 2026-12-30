@@ -63,13 +63,16 @@
  "cvAdaptada": "No",
  "empresa": "MongoDB",
  "encaje": "Alto",
- "estado": "Por aplicar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4493239699",
  "linkedinId": "4493239699",
  "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 86,
- "notas": "2026-11-21: run diario.",
+ "notas": "2026-11-21: run diario.\n2026-11-24: descartada a pedido de David (publicada el 20–22 nov).",
  "porQue": "Acepta TypeScript como lenguaje de backend; diseño de APIs con NestJS (contratos, errores); auth y permisos (OAuth/OIDC, Row-Level Security por sitio en Greenhouse); tests y CI; usa agentes de IA a diario.",
  "prioridad": 1,
  "proximoPaso": "Aplicar en la web de MongoDB; en el CV, destacar auth, permisos y contratos de API.",
@@ -91,5 +94,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Remoto en Canadá",
- "updatedAt": "2026-11-21T14:50:00Z"
+ "updatedAt": "2026-11-24T14:40:00Z"
 }

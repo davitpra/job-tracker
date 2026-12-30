@@ -1,0 +1,32 @@
+{
+ "anios": "No indica",
+ "busqueda": "contratos",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "SCB Global Ltd",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493656431",
+ "linkedinId": "4493656431",
+ "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Otro stack como núcleo"
+ ],
+ "n": 183,
+ "notas": "2026-11-24: run diario. Plataforma low-code de Microsoft como núcleo.",
+ "publicada": "2026-11-23",
+ "puesto": "AI Agentic Developer (contrato)",
+ "salario": "",
+ "solicitantes": "122",
+ "stack": "Microsoft Copilot Studio, Power Automate, Dynamics 365 Contact Center; agentes de voz y chat",
+ "techDes": [],
+ "techReq": [
+  "Copilot Studio",
+  "Power Automate",
+  "Dynamics 365",
+  "REST APIs"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Canadá",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

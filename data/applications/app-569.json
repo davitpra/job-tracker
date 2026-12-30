@@ -1,0 +1,35 @@
+{
+ "anios": "8+",
+ "busqueda": "qa",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Amyantek",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4507087829",
+ "linkedinId": "4507087829",
+ "modalidad": "Presencial (GTA)",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Híbrido o presencial",
+  "Otra brecha técnica"
+ ],
+ "n": 569,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). 8+ años de QA, 5 días en oficina y Oracle Siebel.",
+ "publicada": "2026-12-29",
+ "puesto": "Senior Software QA Tester – Oracle Siebel CRM / COTS Application",
+ "salario": "",
+ "solicitantes": "26",
+ "techDes": [],
+ "techReq": [
+  "Azure",
+  "Selenium",
+  "CI/CD",
+  "Cypress",
+  "JavaScript",
+  "Python"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Greater Toronto Area, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

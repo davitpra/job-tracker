@@ -1,0 +1,86 @@
+{
+ "anios": "No indica",
+ "brechas": "SQL Server 🟡. La agencia no dice cliente, modalidad, duración ni tarifa. Hay que preguntar antes de mandar datos.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: agencia, modalidad no indicada",
+  "max": 10,
+  "pct": 90,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "contrato",
+     "v": 1
+    },
+    {
+     "t": "contacto",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 9,
+  "requisitos": [
+   {
+    "e": "Plataforma MERN en Idukay",
+    "n": 2,
+    "r": "MongoDB, Express, React y Node.js"
+   },
+   {
+    "e": "Kruger, Delphi y proyectos propios",
+    "n": 2,
+    "r": "React y APIs REST a fondo"
+   },
+   {
+    "e": "PostgreSQL y MySQL; SQL Server sin confirmar",
+    "n": 1,
+    "r": "SQL Server 2019 (conocimiento práctico)"
+   },
+   {
+    "e": "Kruger y Greenhouses",
+    "n": 2,
+    "r": "Arquitectura, seguridad y rendimiento"
+   },
+   {
+    "e": "Kruger, Claw & Soul",
+    "n": 2,
+    "r": "Resolución de problemas y depuración"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": "P Brahmanaidu (publicó la oferta) · https://in.linkedin.com/in/p-brahmanaidu-1b3937413",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Apptoza Inc.",
+ "encaje": "Muy alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4505304906",
+ "linkedinId": "4505304906",
+ "modalidad": "No indicada (Toronto)",
+ "n": 599,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv).",
+ "perfilSugerido": "Full-stack",
+ "porQue": "MERN en Idukay, React y Node en todos sus proyectos; contrato por agencia.",
+ "prioridad": 1,
+ "proximoPaso": "Preguntar a P Brahmanaidu por la modalidad, la duración, la tarifa y el cliente.",
+ "publicada": "2026-12-29",
+ "puesto": "MERN Stack Developer",
+ "salario": "",
+ "solicitantes": "60",
+ "stack": "MongoDB, Express, React, Node.js, REST APIs, SQL Server",
+ "techDes": [],
+ "techReq": [
+  "MongoDB",
+  "Express",
+  "React",
+  "Node.js",
+  "REST APIs",
+  "SQL Server"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

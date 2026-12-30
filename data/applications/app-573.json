@@ -1,0 +1,33 @@
+{
+ "busqueda": "qa",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Aspen Technology",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4496488518",
+ "linkedinId": "4496488518",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Francés"
+ ],
+ "n": 573,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Senior; francés profesional.",
+ "publicada": "2026-12-29",
+ "puesto": "Ingénieur(-e) senior en assurance qualité logicielle",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [
+  "IA / LLM"
+ ],
+ "techReq": [
+  "CI/CD",
+  "JavaScript",
+  "Python",
+  "Java",
+  "C# / .NET"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Greater Montreal Metropolitan Area",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

@@ -1,0 +1,32 @@
+{
+ "anios": "3+",
+ "busqueda": "soporte",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Stacktics",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4506517993",
+ "linkedinId": "4506517993",
+ "modalidad": "Remoto (Canadá)",
+ "motivoDescarte": [
+  "Rol distinto o por debajo del nivel"
+ ],
+ "n": 552,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Gestión de cuentas y desarrollo de negocio: pide 3+ años como account manager. Remoto en Canadá.",
+ "publicada": "2026-12-30",
+ "puesto": "Technical Account Manager (Google Stack)",
+ "salario": "",
+ "solicitantes": "25",
+ "techDes": [],
+ "techReq": [
+  "GCP",
+  "IA / LLM",
+  "SQL",
+  "AWS",
+  "Salesforce"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

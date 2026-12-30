@@ -1,0 +1,32 @@
+{
+ "anios": "5+",
+ "busqueda": "backend",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Kake",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4492635802",
+ "linkedinId": "4492635802",
+ "modalidad": "Remoto",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 173,
+ "notas": "2026-11-24: run diario. Mismo criterio que app-11 (Kake Senior, descartada el 19 nov por título Senior y 5+ años).",
+ "publicada": "2026-11-23",
+ "puesto": "Senior Backend Engineer (TypeScript/Python/C#) - Remote",
+ "salario": "",
+ "solicitantes": "59",
+ "stack": "TypeScript, Python o C#; APIs REST o GraphQL; SQL y NoSQL; event-driven",
+ "techDes": [],
+ "techReq": [
+  "TypeScript",
+  "REST APIs",
+  "GraphQL",
+  "SQL"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Canadá",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

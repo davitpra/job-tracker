@@ -1,0 +1,41 @@
+{
+ "busqueda": "backend",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "CrowdStrike",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4505359013",
+ "linkedinId": "4505359013",
+ "modalidad": "Híbrido (Toronto, 2 días)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otro stack como núcleo"
+ ],
+ "n": 595,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Senior; Go como núcleo.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Sr. Backend Engineer - Charlotte AI (Hybrid, Toronto)",
+ "salMax": 210000,
+ "salMin": 150000,
+ "salario": "CA$150,000 - CA$210,000",
+ "solicitantes": "34",
+ "techDes": [],
+ "techReq": [
+  "Go",
+  "IA / LLM",
+  "Microservicios",
+  "CI/CD",
+  "Python",
+  "Docker",
+  "Kubernetes",
+  "AWS",
+  "Redis",
+  "Kafka / colas"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Greater Toronto Area, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

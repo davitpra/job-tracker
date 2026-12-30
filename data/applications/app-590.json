@@ -1,0 +1,36 @@
+{
+ "anios": "5+",
+ "busqueda": "implementation",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "KeyData Cyber",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4491167022",
+ "linkedinId": "4491167022",
+ "modalidad": "Remoto (Canadá)",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Senior o 5+ años",
+  "Otra brecha técnica"
+ ],
+ "n": 590,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). 5+ años en consultoría IAM y Okta Identity Governance.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Okta Technical Consultant",
+ "salMax": 120000,
+ "salMin": 105000,
+ "salario": "CA$105,000 - CA$120,000",
+ "solicitantes": "74",
+ "techDes": [],
+ "techReq": [
+  "Okta",
+  "AWS",
+  "GCP",
+  "Azure"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

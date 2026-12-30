@@ -1,0 +1,43 @@
+{
+ "anios": "2+",
+ "busqueda": "qa",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Motorola Solutions",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4498552569",
+ "linkedinId": "4498552569",
+ "modalidad": "No remoto: exige vivir en Greater Vancouver",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Híbrido o presencial"
+ ],
+ "n": 575,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Exige vivir en Greater Vancouver. El perfil encaja muy bien (React, Node, Playwright, agentes de IA, 2+ años): mirar de nuevo a Motorola Solutions cuando se mude a BC.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Software Engineer in Test II",
+ "salMax": 120000,
+ "salMin": 95000,
+ "salario": "CA$95,000 - CA$120,000",
+ "solicitantes": "145",
+ "techDes": [
+  "AWS",
+  "Docker"
+ ],
+ "techReq": [
+  "React",
+  "Node.js",
+  "CI/CD",
+  "Playwright",
+  "TypeScript",
+  "JavaScript",
+  "REST APIs",
+  "Jest",
+  "Cypress"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Greater Vancouver Metropolitan Area",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

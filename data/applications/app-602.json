@@ -1,0 +1,41 @@
+{
+ "anios": "4",
+ "busqueda": "backend",
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Deel",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4456506342",
+ "linkedinId": "4456506342",
+ "modalidad": "Remoto (solo UTC-6 a UTC-9)",
+ "moneda": "USD",
+ "motivoDescarte": [
+  "Otro",
+  "200+ solicitantes"
+ ],
+ "n": 602,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). Solo zona horaria UTC-6 a UTC-9, y London ON es UTC-5. Pide 4 años y nivel experto en Node.",
+ "periodo": "año",
+ "publicada": "2026-12-30",
+ "puesto": "Backend Engineer, NodeJS | Only UTC-6 to UTC-9 time",
+ "salMax": 91700,
+ "salMin": 60000,
+ "salario": "US$60,000 - US$91,700",
+ "solicitantes": "200",
+ "techDes": [],
+ "techReq": [
+  "Node.js",
+  "JavaScript",
+  "SQL",
+  "PostgreSQL",
+  "Kafka / colas",
+  "AWS",
+  "GCP",
+  "Azure",
+  "Kubernetes"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

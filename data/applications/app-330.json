@@ -75,7 +75,7 @@
   ],
   "rubrica": "2026-12-17"
  },
- "contacto": "",
+ "contacto": null,
  "createdAt": "2026-12-21T15:15:00Z",
  "cvAdaptada": "Sí",
  "empresa": "LBMX",
@@ -94,12 +94,13 @@
  "porQue": "Cumple casi todo lo obligatorio: entiende documentos de requisitos técnicos (specs y 12 ADRs); conoce facturas y órdenes (facturas XML con el SRI en Idukay, cobros y conciliación en Kruger); documenta procesos; usa Excel, Outlook y Word. Atendió clientes en Idukay, lleva tickets en Jira y ha hecho importaciones y exportaciones CSV (deseables). Exige permiso para trabajar en Canadá, que cumple. Puesto de entrada a tiempo completo en London, alineado con su decisión del 19 dic de buscar soporte o implementación.",
  "prioridad": 1,
  "proximoPaso": "Buscar en LinkedIn a alguien de Customer Experience de LBMX (gerente de soporte o recruiter) y escribirle. Revisar el correo a los 7 y 14 días (28 dic y 4 ene).",
- "publicada": "",
+ "publicada": null,
  "puesto": "Customer Support Analyst",
+ "rolObjetivo": "Soporte técnico",
  "salMax": 55000,
  "salMin": 50000,
  "salario": "CA$50,000–55,000/año",
- "solicitantes": "",
+ "solicitantes": null,
  "stack": "Soporte técnico B2B (email, teléfono, video), configuración de cuentas, errores de archivos diarios (EDI), facturas y órdenes de compra, Excel/Outlook/Word, Jira, Salesforce, Zendesk; deseables: CSV/Excel/XML, EDI (X12, EDIFACT), FTP/AS2/VAN, ERPs (Infor SXe, Epicor Eclipse, SAP)",
  "techReq": [
   "Soporte técnico",
@@ -108,5 +109,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "London, ON (oficina, presencial)",
- "updatedAt": "2026-12-21T15:45:00Z"
+ "updatedAt": "2026-12-21T18:24:50.796Z"
 }

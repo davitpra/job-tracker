@@ -1,0 +1,40 @@
+{
+ "anios": "No indica",
+ "busqueda": "contratos",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Trackunit",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4494014051",
+ "linkedinId": "4494014051",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "200+ solicitantes"
+ ],
+ "n": 172,
+ "notas": "2026-11-24: run diario. Oficina en London y desarrollo agéntico, pero el backend es Java todos los días y ya tiene 200+ solicitantes.",
+ "periodo": "año",
+ "publicada": "2026-11-23",
+ "puesto": "Software Engineer",
+ "salMax": 110000,
+ "salMin": 80000,
+ "salario": "$80,000–110,000 CAD/año",
+ "solicitantes": "200+",
+ "stack": "Java (stack diario del equipo), SQL, APIs con el equipo de firmware, servidor MCP; IoT para construcción",
+ "techDes": [
+  "Kafka / colas",
+  "MCP",
+  "IA / LLM"
+ ],
+ "techReq": [
+  "Java",
+  "SQL",
+  "REST APIs"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "London o Kitchener, ON, o remoto en Ontario",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

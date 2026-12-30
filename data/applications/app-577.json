@@ -1,0 +1,94 @@
+{
+ "anios": "3+",
+ "brechas": "No tuvo cargo de QA 🟡. Modalidad no indicada: si es presencial en Toronto, se descarta; si es híbrido, sirve.",
+ "busqueda": "qa",
+ "clasif": {
+  "filtro": "Dudoso: Toronto, modalidad no indicada",
+  "max": 12,
+  "pct": 92,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "salario 50K+",
+     "v": 1
+    }
+   ],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 11,
+  "requisitos": [
+   {
+    "e": "Pruebas dentro de roles de desarrollo, no con cargo de QA",
+    "n": 1,
+    "r": "3+ años de automatización de pruebas o QA"
+   },
+   {
+    "e": "TypeScript y JavaScript",
+    "n": 2,
+    "r": "Un lenguaje de automatización (JS/TS, Python o Java)"
+   },
+   {
+    "e": "Cypress en Delphi; Playwright y pruebas de API confirmados",
+    "n": 2,
+    "r": "Framework web moderno y pruebas de API REST"
+   },
+   {
+    "e": "Claude Code y Codex a diario",
+    "n": 2,
+    "r": "Asistentes de IA a diario, con criterio para verificar"
+   },
+   {
+    "e": "GitHub Actions; integración en CI en Greenhouses",
+    "n": 2,
+    "r": "CI/CD y control de versiones"
+   },
+   {
+    "e": "12 ADRs en Greenhouses",
+    "n": 2,
+    "r": "Comunicación escrita"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Dye & Durham Corporation",
+ "encaje": "Muy alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4505311411",
+ "linkedinId": "4505311411",
+ "modalidad": "No indicada (Toronto)",
+ "moneda": "CAD",
+ "n": 577,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv).",
+ "perfilSugerido": "QA",
+ "periodo": "año",
+ "porQue": "Crear desde cero una suite de Cypress o Playwright con IA sobre una plataforma heredada: Delphi (migración con Cypress y Jest) y uso diario de Claude Code.",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar en la web de Dye & Durham si es híbrido y aplicar.",
+ "publicada": "2026-12-29",
+ "puesto": "Test Engineer",
+ "salMax": 110000,
+ "salMin": 90000,
+ "salario": "CA$90,000 - CA$110,000",
+ "solicitantes": "78",
+ "stack": "TypeScript, JavaScript, Python, Java, REST APIs, CI/CD, Playwright, Cypress, IA / LLM",
+ "techDes": [],
+ "techReq": [
+  "TypeScript",
+  "JavaScript",
+  "Python",
+  "Java",
+  "REST APIs",
+  "CI/CD",
+  "Playwright",
+  "Cypress",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, Ontario, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

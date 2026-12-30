@@ -70,14 +70,17 @@
  "cvAdaptada": "No",
  "empresa": "ClickUp",
  "encaje": "Medio",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4492599521",
  "linkedinId": "4492599521",
  "modalidad": "",
  "moneda": "",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 99,
- "notas": "2026-11-21: run diario.\n2026-11-23: volvió a salir por Jobgether con el mismo texto (4493576415, remoto en Canadá, 25 solicitantes). Confirma que es remoto; si aplica, hacerlo directo en ClickUp y no por Jobgether.",
+ "notas": "2026-11-21: run diario.\n2026-11-23: volvió a salir por Jobgether con el mismo texto (4493576415, remoto en Canadá, 25 solicitantes). Confirma que es remoto; si aplica, hacerlo directo en ClickUp y no por Jobgether.\n2026-11-24: descartada a pedido de David (publicada el 20–22 nov).",
  "periodo": "año",
  "porQue": "Su stack exacto: TypeScript, Node.js, NestJS, PostgreSQL y Redis. Permisos por rol y Row-Level Security por sitio en Greenhouse; mentalidad de seguridad (inmutabilidad, deny-by-default).",
  "prioridad": 2,
@@ -101,5 +104,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Canadá (modalidad no indicada)",
- "updatedAt": "2026-11-23T17:40:00Z"
+ "updatedAt": "2026-11-24T14:40:00Z"
 }

@@ -1,0 +1,107 @@
+{
+ "anios": "3+",
+ "brechas": "El backend pide C#, Java, PHP o Python 🟡. DDD 🟡. Ubicación Calgary: confirmar si aceptan vivir en Ontario. Salario no publicado.",
+ "busqueda": "backend",
+ "clasif": {
+  "filtro": "Dudoso: Calgary, híbrido sin días fijos",
+  "max": 18,
+  "pct": 89,
+  "prioridad": {
+   "ajustes": [],
+   "base": 1,
+   "final": 1
+  },
+  "pts": 16,
+  "requisitos": [
+   {
+    "e": "Diploma Fanshawe + experiencia",
+    "n": 2,
+    "r": "Título en computación o experiencia equivalente"
+   },
+   {
+    "e": "~3,8 años en empresa",
+    "n": 2,
+    "r": "3+ años de desarrollo full-stack"
+   },
+   {
+    "e": "POO con TypeScript y NestJS; ninguno de esos lenguajes a fondo",
+    "n": 1,
+    "r": "3+ años con POO y C#, Java, PHP o Python"
+   },
+   {
+    "e": "React en Kruger, Idukay y Delphi",
+    "n": 2,
+    "r": "3+ años con Vue, Angular o React"
+   },
+   {
+    "e": "Subagentes y skills propios; AI-DLC confirmado",
+    "n": 2,
+    "r": "Varios agentes de IA de propósito único"
+   },
+   {
+    "e": "AWS",
+    "n": 2,
+    "r": "Servicios en la nube"
+   },
+   {
+    "e": "NestJS y PostgreSQL",
+    "n": 2,
+    "r": "APIs REST y manejo de datos"
+   },
+   {
+    "e": "Monolito modular y outbox; DDD sin evidencia",
+    "n": 1,
+    "r": "API-first, sistemas desacoplados y DDD"
+   },
+   {
+    "e": "Migración de WordPress a Next.js con Jest y Cypress",
+    "n": 2,
+    "r": "Calidad, pruebas y código heredado"
+   }
+  ],
+  "rubrica": "2026-12-21"
+ },
+ "contacto": null,
+ "createdAt": "2026-12-30T16:37:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Benevity",
+ "encaje": "Alto",
+ "estado": "Evaluar",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4506269161",
+ "linkedinId": "4506269161",
+ "modalidad": "Híbrido flexible (Calgary, sin días fijos)",
+ "n": 596,
+ "notas": "2026-12-30: run diario (Apify ofoZyOD6t4s1JWFRv). El aviso dice que no hay días fijos de oficina para quienes viven cerca de una.",
+ "perfilSugerido": "Full-stack",
+ "porQue": "Nivel intermedio, React, nube y desarrollo con agentes de IA (AI-DLC), que David ya usa.",
+ "prioridad": 1,
+ "proximoPaso": "Confirmar con Benevity si aceptan vivir en Ontario y aplicar.",
+ "publicada": "2026-12-29",
+ "puesto": "Software Developer II",
+ "salario": "",
+ "solicitantes": "70",
+ "stack": "C# / .NET, Java, PHP, Python, Vue, Angular, React, AWS, Azure, GCP, REST APIs, CI/CD, IA / LLM",
+ "techDes": [
+  "SQL Server",
+  "OpenAPI"
+ ],
+ "techReq": [
+  "C# / .NET",
+  "Java",
+  "PHP",
+  "Python",
+  "Vue",
+  "Angular",
+  "React",
+  "AWS",
+  "Azure",
+  "GCP",
+  "REST APIs",
+  "CI/CD",
+  "IA / LLM"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Calgary, Alberta, Canada",
+ "updatedAt": "2026-12-30T16:37:00Z"
+}

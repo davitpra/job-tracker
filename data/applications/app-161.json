@@ -1,0 +1,115 @@
+{
+ "anios": "5+",
+ "brechas": "Piden 5+ años; en empresa 3,8 → ❌, tope Medio y prioridad −1. Python es el lenguaje principal de los servicios nuevos 🟡 (lo piden junto con TypeScript). Agentes con retrieval y evals 🟡. Datos de salud (PHI, HIPAA). Dice \"remote and based in Toronto\": confirmar que no exigen vivir en Toronto.",
+ "busqueda": "backend",
+ "clasif": {
+  "ajusteEncaje": "Tope Medio por 5+ años",
+  "max": 20,
+  "pct": 80,
+  "prioridad": {
+   "ajustes": [
+    {
+     "t": "<3 días y <50 solicitantes",
+     "v": 1
+    },
+    {
+     "t": "5+ años",
+     "v": -1
+    }
+   ],
+   "base": 2,
+   "final": 2
+  },
+  "pts": 16,
+  "requisitos": [
+   {
+    "e": "~3,8 en empresa",
+    "n": 0,
+    "r": "5+ años con software en producción"
+   },
+   {
+    "e": "Servidor MCP de Claw Puzzle; Claude Code y Codex con specs y ADRs",
+    "n": 2,
+    "r": "Harness de IA propio (instrucciones, MCP, skills, hooks, evals)"
+   },
+   {
+    "e": "Claw & Soul y clawpuzzle.com en producción con Shopify",
+    "n": 2,
+    "r": "Proyecto personal publicado, idealmente SaaS con pagos"
+   },
+   {
+    "e": "Greenhouse, Claw & Soul",
+    "n": 2,
+    "r": "Productos end to end, de problema difuso a sistema usado"
+   },
+   {
+    "e": "TypeScript sí; Python básico",
+    "n": 1,
+    "r": "Full stack fuerte en Python y TypeScript"
+   },
+   {
+    "e": "Pipeline de fal.ai; sin retrieval ni evals",
+    "n": 1,
+    "r": "LLMs con tools, agentes, retrieval y evals"
+   },
+   {
+    "e": "Claude Code y Codex a diario",
+    "n": 2,
+    "r": "Agentes de código a diario, bien configurados"
+   },
+   {
+    "e": "Interfaces de sus productos",
+    "n": 2,
+    "r": "Criterio de producto y UI sin diseñador"
+   },
+   {
+    "e": "Kruger, Delphi",
+    "n": 2,
+    "r": "Codebase grande y establecido"
+   },
+   {
+    "e": "12 ADRs, specs antes del código",
+    "n": 2,
+    "r": "Comunicación escrita (specs, PRs)"
+   }
+  ],
+  "rubrica": "2026-11-19"
+ },
+ "createdAt": "2026-11-24T13:50:00Z",
+ "cvAdaptada": "Sí",
+ "empresa": "3Y Health",
+ "encaje": "Medio",
+ "estado": "Aplicado",
+ "fechaAplicacion": "2026-11-24",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493976747",
+ "linkedinId": "4493976747",
+ "modalidad": "Remoto",
+ "moneda": "CAD",
+ "n": 161,
+ "notas": "2026-11-24: run diario. MSO con software de IA para clínicas (ABA y terapias). El mismo texto salió con 5 títulos: Full Stack Engineer (4493976747), Full Stack AI Engineer (4493984198, 53 solicitantes), Member of Technical Staff (4493968928), Founding Engineer (4493973767) y Senior Software Engineer (4493988095).\n2026-11-24: aplicado con CV adaptado (2 páginas, título Full-Stack Engineer, AI Agents & Workflows; ATS 34/34 = 100%; harness: CLAUDE.md/AGENTS.md, skills, hooks, subagentes, MCP server). Respuestas del formulario: AI tools (spec first, harness, revisión de diffs, endpoint sin auth), proyecto en vivo clawpuzzle.com, feature end to end (Meal Ordering, Horizon Place), experiencia LLM (MCP, pipeline BullMQ; admite que no tiene retrieval, structured outputs ni evals). Expectativa salarial: USD 10,000/mes (≈ CA$165–170K/año). Brechas no agregadas: evals, structured outputs, retrieval, React Native, Kotlin/Hasura, Go, Temporal, gRPC, Terraform, pgvector, Snowflake, HIPAA/PHI.",
+ "periodo": "año",
+ "porQue": "Cumple los dos requisitos duros raros: un harness de IA propio (servidor MCP de Claw Puzzle, Claude Code y Codex con specs) y un SaaS publicado con pagos (Claw & Soul). Stack TypeScript/NestJS, React/Next.js, PostgreSQL, AWS y GitHub Actions. Producto end to end con usuarios no técnicos (Greenhouse).",
+ "prioridad": 2,
+ "proximoPaso": "Revisar respuesta a los 7 y 14 días. No aplicar a los otros 4 avisos con el mismo texto.",
+ "publicada": "2026-11-24",
+ "puesto": "Full Stack Engineer (Member of Technical Staff)",
+ "salMax": 200000,
+ "salMin": 150000,
+ "salario": "CA$150K–200K/año",
+ "solicitantes": "36",
+ "stack": "Python (servicios nuevos), TypeScript (NestJS), Kotlin/Hasura, Go; React, Next.js, React Native; PostgreSQL (pgvector), Snowflake; Temporal; AWS (ECS, RDS), Terraform, GitHub Actions, Datadog; Claude/OpenAI, MCP, skills y bots de code review; plataforma de IA para clínicas",
+ "techDes": [
+  "React Native",
+  "Temporal"
+ ],
+ "techReq": [
+  "Python",
+  "TypeScript",
+  "IA / LLM",
+  "MCP"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Remoto, con base en Toronto",
+ "updatedAt": "2026-11-24T14:25:00Z"
+}

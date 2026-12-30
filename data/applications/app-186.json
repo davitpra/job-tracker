@@ -1,0 +1,42 @@
+{
+ "anios": "3+",
+ "busqueda": "contratos",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Merrithew",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4404377870",
+ "linkedinId": "4404377870",
+ "modalidad": "Híbrido",
+ "moneda": "CAD",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "200+ solicitantes"
+ ],
+ "n": 186,
+ "notas": "2026-11-24: run diario.",
+ "periodo": "año",
+ "publicada": "2026-11-23",
+ "puesto": "Web Developer (.NET, cobertura de 19 meses)",
+ "salMax": 75000,
+ "salMin": 70000,
+ "salario": "$70,000–75,000/año",
+ "solicitantes": "200+",
+ "stack": "C#, ASP.NET, Web API, SQL Server; Sitefinity; React y TypeScript como plus",
+ "techDes": [
+  "React",
+  "TypeScript",
+  "WordPress"
+ ],
+ "techReq": [
+  "C# / .NET",
+  "SQL",
+  "REST APIs",
+  "HTML / CSS",
+  "JavaScript"
+ ],
+ "tipo": "Contrato",
+ "ubicacion": "Scarborough, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

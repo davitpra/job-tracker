@@ -1,0 +1,34 @@
+{
+ "anios": "5+",
+ "busqueda": "nucleo",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Foresters Financial",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4449860881",
+ "linkedinId": "4449860881",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#",
+  "Senior o 5+ años",
+  "200+ solicitantes"
+ ],
+ "n": 188,
+ "notas": "2026-11-24: run diario.",
+ "publicada": "2026-11-23",
+ "puesto": "Web Developer",
+ "salario": "",
+ "solicitantes": "200+",
+ "stack": "Sitecore, C#, ASP.NET MVC, SQL Server, Azure DevOps",
+ "techDes": [],
+ "techReq": [
+  "C# / .NET",
+  "Sitecore",
+  "SQL",
+  "JavaScript"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

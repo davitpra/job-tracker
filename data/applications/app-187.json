@@ -1,0 +1,31 @@
+{
+ "anios": "No indica",
+ "busqueda": "backend",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Resonaite",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4494092496",
+ "linkedinId": "4494092496",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Java/Kotlin, .NET o C#"
+ ],
+ "n": 187,
+ "notas": "2026-11-24: run diario. Backend en C# según el título.",
+ "publicada": "2026-11-24",
+ "puesto": "Full Stack Engineer (React/C#/Azure)",
+ "salario": "",
+ "solicitantes": "49",
+ "stack": "React, C#, Azure",
+ "techDes": [],
+ "techReq": [
+  "React",
+  "C# / .NET",
+  "Azure"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

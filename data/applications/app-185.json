@@ -1,0 +1,31 @@
+{
+ "anios": "4+",
+ "busqueda": "backend",
+ "createdAt": "2026-11-24T13:55:00Z",
+ "cvAdaptada": "No",
+ "empresa": "Samsara",
+ "estado": "Descartada",
+ "fuente": "LinkedIn (Apify)",
+ "link": "https://www.linkedin.com/jobs/view/4493977031",
+ "linkedinId": "4493977031",
+ "modalidad": "",
+ "motivoDescarte": [
+  "Senior o 5+ años"
+ ],
+ "n": 185,
+ "notas": "2026-11-24: run diario. Se prioriza el Software Engineer II de Samsara (app-160), que encaja mejor por nivel.",
+ "publicada": "2026-11-24",
+ "puesto": "Sr. Software Engineer I",
+ "salario": "",
+ "solicitantes": "29",
+ "stack": "Go, TypeScript, React; sistemas IoT a escala",
+ "techDes": [],
+ "techReq": [
+  "Go",
+  "TypeScript",
+  "React"
+ ],
+ "tipo": "Permanente",
+ "ubicacion": "Toronto, ON",
+ "updatedAt": "2026-11-24T13:55:00Z"
+}

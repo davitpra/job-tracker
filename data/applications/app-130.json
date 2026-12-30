@@ -85,13 +85,16 @@
  "cvAdaptada": "No",
  "empresa": "Digy4",
  "encaje": "Muy alto",
- "estado": "Evaluar",
+ "estado": "Descartada",
  "fuente": "LinkedIn (Apify)",
  "link": "https://www.linkedin.com/jobs/view/4493525978",
  "linkedinId": "4493525978",
  "modalidad": "Híbrido",
+ "motivoDescarte": [
+  "Otro"
+ ],
  "n": 130,
- "notas": "2026-11-23: run diario. SaaS canadiense de inteligencia de riesgos con IA (Ask RITA, Risk Center). Se aplica por email.",
+ "notas": "2026-11-23: run diario. SaaS canadiense de inteligencia de riesgos con IA (Ask RITA, Risk Center). Se aplica por email.\n2026-11-24: descartada a pedido de David (publicada el 20–22 nov).",
  "porQue": "Puesto de nivel intermedio (3–6 años) con su stack: React, TypeScript y Node.js, APIs REST, SQL y NoSQL, AWS. IA generativa en producción (pipeline de fal.ai con visión y prompting dinámico); features end to end en solitario (Greenhouse); background jobs con BullMQ y pg-boss; roles y permisos con Row-Level Security.",
  "prioridad": 1,
  "proximoPaso": "Decidir si aplica pese al requisito de vivir en el GTA; si sí, enviar CV a contactus@digy4.com (asunto: Application – Full Stack AI Engineer – GTA) y aclarar cómo cubre el híbrido.",
@@ -126,5 +129,5 @@
  ],
  "tipo": "Permanente",
  "ubicacion": "Greater Toronto Area (híbrido; exigen vivir en el GTA)",
- "updatedAt": "2026-11-23T17:30:00Z"
+ "updatedAt": "2026-11-24T14:40:00Z"
 }
